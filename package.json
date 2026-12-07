@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-type",
-  "version": "1.4.2",
+  "version": "1.5.0",
   "description": "Typing effects, companions and sounds for DSH.",
   "icon": "icon.png",
   "keywords": [
@@ -36,9 +36,6 @@
     "THIRD_PARTY_NOTICES.md",
     "CHANGELOG.md"
   ],
-  "engines": {
-    "dsh": ">=0.2.1-rc.3"
-  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"

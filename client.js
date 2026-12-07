@@ -17,14 +17,15 @@ window.__ModuleLoader__.load({
         themeHint: '以底部特效为主角，一键搭配打字与连击。',
         themeBuddies: '奶油手帐', themeWhale: 'DeepSeek',
         themeWhaleGirl: '大肥鱼', themeWhaleGirlNote: '追键陪伴 · 爱心连击', whaleGirl: '大肥鱼', girlExpressions: ['挥手加油', '害羞啦', '开心跃动', '撒花庆祝'],
-        themeFlow: '极光流星', themeMatrix: '点阵节奏',
+        themeFlow: '极光流星', themeMatrix: '点阵节奏', themeWinter: '凛冬落雪',
         themeBuddiesNote: '骨头饼干 · 可爱连击', themeWhaleNote: 'DeepSeek 气泡 · 连击',
-        themeFlowNote: '流光烟花 · 彩虹光晕', themeMatrixNote: '蓝绿粒子 · 经典计数',
+        themeFlowNote: '流光烟花 · 彩虹光晕', themeMatrixNote: '蓝绿粒子 · 经典计数', themeWinterNote: '输入框积雪 · 铲雪车清扫',
+        clearSnow: '清扫', clearSnowAria: '清扫输入框积雪',
         customTheme: '自定义', customHint: '保留你的独立设置，也可以重新选择主题。',
         restoreTheme: '恢复主题',
         advanced: '高级设置', advancedHint: '按主题系列独立搭配',
         enabled: '已开启', disabled: '已关闭', currentEffect: '当前独立效果',
-        warmGlow: '暖色光晕', blueGlow: '浅蓝光晕', rainbowGlow: '彩虹光晕', tealGlow: '蓝绿光晕',
+        warmGlow: '暖色光晕', blueGlow: '浅蓝光晕', frostGlow: '冰霜光晕', rainbowGlow: '彩虹光晕', tealGlow: '蓝绿光晕',
         auroraHeat: '青紫热力', pixelCombo: '像素计数',
         typing: '打字特效', typingShort: '打字',
         sound: '打字音效', soundShort: '音效',
@@ -46,13 +47,14 @@ window.__ModuleLoader__.load({
         preview: '预览',
         particles: '粒子',
         cookies: '骨头饼干',
-        bubbles: '气泡', hearts: '红色爱心',
+        bubbles: '气泡', hearts: '红色爱心', snowflakes: '飘落雪花',
         fireworks: '烟花',
         magic: '魔法',
         buddies: '追键萌宠',
         whale: 'DeepSeek',
         flow: '流光',
         matrix: '点阵',
+        winter: '输入框落雪',
         hint: '萌宠与蓝鲸沿页面底边追随键位；支持中文输入法。设置仅保存在本机。',
       },
       en: {
@@ -62,14 +64,15 @@ window.__ModuleLoader__.load({
         themeHint: 'Start with a bottom effect. Match the typing and combo in one click.',
         themeBuddies: 'Cream journal', themeWhale: 'DeepSeek',
         themeWhaleGirl: 'Big chonky fish', themeWhaleGirlNote: 'Key-chasing buddy · Hearts', whaleGirl: 'Big chonky fish', girlExpressions: ['HELLO!', 'A LITTLE SHY', 'SO HAPPY', 'HOORAY!'],
-        themeFlow: 'Aurora meteors', themeMatrix: 'Pixel rhythm',
+        themeFlow: 'Aurora meteors', themeMatrix: 'Pixel rhythm', themeWinter: 'Winter snow',
         themeBuddiesNote: 'Bone cookies · Cozy combo', themeWhaleNote: 'Whale bubbles · DeepSeek',
-        themeFlowNote: 'Fireworks · Rainbow glow', themeMatrixNote: 'Teal particles · Classic count',
+        themeFlowNote: 'Fireworks · Rainbow glow', themeMatrixNote: 'Teal particles · Classic count', themeWinterNote: 'Input snowfall · Snowplow clear',
+        clearSnow: 'Clear', clearSnowAria: 'Clear snow on input box',
         customTheme: 'Custom mix', customHint: 'Your individual settings are preserved. Pick a theme to start fresh.',
         restoreTheme: 'Restore theme',
         advanced: 'Advanced settings', advancedHint: 'Mix parts from each theme',
         enabled: 'On', disabled: 'Off', currentEffect: 'Current effect',
-        warmGlow: 'Warm glow', blueGlow: 'Light-blue glow', rainbowGlow: 'Rainbow glow', tealGlow: 'Teal glow',
+        warmGlow: 'Warm glow', blueGlow: 'Light-blue glow', frostGlow: 'Frost glow', rainbowGlow: 'Rainbow glow', tealGlow: 'Teal glow',
         auroraHeat: 'Aurora combo', pixelCombo: 'Pixel counter',
         typing: 'Typing effects', typingShort: 'Typing',
         sound: 'Typing sounds', soundShort: 'Sound',
@@ -91,13 +94,14 @@ window.__ModuleLoader__.load({
         preview: 'Preview',
         particles: 'Particles',
         cookies: 'Bone cookies',
-        bubbles: 'Bubbles', hearts: 'Red hearts',
+        bubbles: 'Bubbles', hearts: 'Red hearts', snowflakes: 'Snowflakes',
         fireworks: 'Fireworks',
         magic: 'Magic',
         buddies: 'Buddies',
         whale: 'DeepSeek',
         flow: 'Flow',
         matrix: 'Matrix',
+        winter: 'Input snowfall',
         hint: 'Buddies and a blue whale follow physical keys along the page bottom, including IME typing. Settings stay in this browser.',
       },
     };
@@ -107,18 +111,19 @@ window.__ModuleLoader__.load({
       return TEXTS[choice];
     }
 
-    const TYPING_PRESETS = ['particles', 'fireworks', 'magic', 'bubbles', 'cookies', 'hearts'];
-    const BOTTOM_PRESETS = ['buddies', 'whale', 'flow', 'matrix', 'whaleGirl'];
+    const TYPING_PRESETS = ['particles', 'fireworks', 'magic', 'bubbles', 'cookies', 'hearts', 'snowflakes'];
+    const BOTTOM_PRESETS = ['buddies', 'whale', 'flow', 'matrix', 'whaleGirl', 'winter'];
     const COMBO_PRESETS = ['classic', 'heat', 'cute', 'deepseek', 'whaleGirl'];
     const LEGACY_DEFAULTS = { typingEnabled: false, typingPreset: 'particles', bottomEnabled: true,
       bottomPreset: 'buddies', fullscreenEnabled: true, combo: true, comboPreset: 'classic', soundEnabled: false, lang: 'auto' };
-    const THEME_IDS = ['buddies', 'whale', 'flow', 'matrix', 'whaleGirl'];
+    const THEME_IDS = ['buddies', 'whale', 'flow', 'matrix', 'whaleGirl', 'winter'];
     const THEME_PROFILES = {
       whaleGirl: { bottomEnabled: true, bottomPreset: 'whaleGirl', typingEnabled: true, typingPreset: 'hearts', combo: true, comboPreset: 'whaleGirl', fullscreenEnabled: true },
       buddies: { bottomEnabled: true, bottomPreset: 'buddies', typingEnabled: true, typingPreset: 'cookies', combo: true, comboPreset: 'cute', fullscreenEnabled: true },
       whale: { bottomEnabled: true, bottomPreset: 'whale', typingEnabled: true, typingPreset: 'bubbles', combo: true, comboPreset: 'deepseek', fullscreenEnabled: true },
       flow: { bottomEnabled: true, bottomPreset: 'flow', typingEnabled: true, typingPreset: 'fireworks', combo: true, comboPreset: 'heat', fullscreenEnabled: true },
       matrix: { bottomEnabled: true, bottomPreset: 'matrix', typingEnabled: true, typingPreset: 'particles', combo: true, comboPreset: 'classic', fullscreenEnabled: true },
+      winter: { bottomEnabled: true, bottomPreset: 'winter', typingEnabled: true, typingPreset: 'snowflakes', combo: false, comboPreset: 'classic', fullscreenEnabled: true },
     };
     const PART_GROUPS = {
       typing: { enabled: 'typingEnabled', preset: 'typingPreset', scene: 'typingScene' },
@@ -126,7 +131,7 @@ window.__ModuleLoader__.load({
       fullscreen: { enabled: 'fullscreenEnabled', scene: 'fullscreenScene' },
       combo: { enabled: 'combo', preset: 'comboPreset', scene: 'comboScene' },
     };
-    const GLOW_LABELS = { whaleGirl: 'blueGlow', buddies: 'warmGlow', whale: 'blueGlow', flow: 'rainbowGlow', matrix: 'rainbowGlow' };
+    const GLOW_LABELS = { whaleGirl: 'blueGlow', buddies: 'warmGlow', whale: 'blueGlow', flow: 'rainbowGlow', matrix: 'rainbowGlow', winter: 'frostGlow' };
     function normalizeParts(state, patch = {}) {
       for (const [part, keys] of Object.entries(PART_GROUPS)) {
         let id = state[keys.scene];
@@ -161,6 +166,7 @@ window.__ModuleLoader__.load({
       whaleGirl: ['themeWhaleGirl', 'themeWhaleGirlNote'],
       buddies: ['themeBuddies', 'themeBuddiesNote'], whale: ['themeWhale', 'themeWhaleNote'],
       flow: ['themeFlow', 'themeFlowNote'], matrix: ['themeMatrix', 'themeMatrixNote'],
+      winter: ['themeWinter', 'themeWinterNote'],
     };
     function applyTheme(state, id) {
       return Object.assign({}, state, THEME_PROFILES[id], { theme: id, themeBase: id, typingScene: id, fullscreenScene: id, comboScene: id });
@@ -181,6 +187,7 @@ window.__ModuleLoader__.load({
       whale: ['#9edcff', '#bcecff', '#88cfff'],
       flow: ['#ff9fc5', '#ffd18b', '#f0e58c', '#9ce7bd', '#93d6ff', '#b5afff', '#e3b2f3'],
       matrix: ['#83d6bd', '#69c9d1', '#63b9c9'],
+      winter: ['#e4f2ff', '#a9d6ff', '#ffffff'],
     };
     function sceneId(part = 'typing') {
       const key = PART_GROUPS[part] && PART_GROUPS[part].scene;
@@ -292,7 +299,7 @@ window.__ModuleLoader__.load({
       '.wtt-trigger:hover{background:var(--dsw-alias-bg-layer-2);color:var(--dsw-alias-label-primary);}',
       '.wtt-trigger-on{background:var(--dsw-alias-bg-layer-2);color:var(--dsw-alias-brand-primary);}',
       '.wtt-panel{pointer-events:auto;background:var(--dsw-alias-bg-overlay);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border:1px solid var(--dsw-alias-border-l1);border-radius:12px;padding:14px;box-shadow:0 12px 32px rgba(0,0,0,.28);animation:wtt-panel-in 120ms ease-out;}',
-      '@keyframes wtt-panel-in{0%{opacity:0;transform:translateY(6px) scale(.98)}100%{opacity:1;transform:none}}',
+      '@keyframes wtt-panel-in{0%{opacity:0}100%{opacity:1}}',
       '.wtt-sprite{position:absolute;pointer-events:none;opacity:0;background-size:contain;background-repeat:no-repeat;background-position:center;will-change:transform,opacity;}',
       '.wtt-combo{position:absolute;pointer-events:none;display:flex;flex-direction:column;align-items:flex-end;width:max-content;gap:6px;opacity:0;transition:opacity .16s linear;transform:translateX(-100%);color:#ffffff;overflow:visible;isolation:isolate;}',
       '.wtt-combo-row{display:flex;align-items:baseline;gap:6px;font-style:italic;white-space:nowrap;flex-shrink:0;overflow:visible;}',
@@ -319,7 +326,7 @@ window.__ModuleLoader__.load({
       "\n/* iOS-style inset groups, compact state values, and wallpaper-like previews. */\n.wtt-panel *,.wtt-settings *{box-sizing:border-box;}\n.wtt-panel,.wtt-settings{--wtt-accent:#0a84ff;--wtt-group:color-mix(in srgb,var(--wtt-ink) 5%,var(--dsw-alias-bg-base,#1c1c1e));--wtt-separator:color-mix(in srgb,var(--wtt-ink) 9%,transparent);font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','PingFang SC',sans-serif;}\n.wtt-panel{border-radius:20px;padding:18px;box-shadow:0 16px 48px #0002,0 2px 8px #0001;}\n.wtt-settings{max-width:460px;}.wtt-controls-settings{padding:0;border:0;background:transparent;border-radius:0;gap:22px;}\n.wtt-controls-compact{gap:18px;}.wtt-heading h3{font-size:17px!important;font-weight:600;letter-spacing:-.4px;}\n.wtt-preview{color:var(--wtt-accent);background:color-mix(in srgb,var(--wtt-accent) 10%,transparent);min-height:30px;padding:5px 11px;gap:5px;font-size:12px!important;}\n.wtt-preview:hover{color:var(--wtt-accent);background:color-mix(in srgb,var(--wtt-accent) 16%,transparent);}\n.wtt-theme-picker{gap:12px;}.wtt-theme-intro strong{font-size:12px;font-weight:500;color:var(--wtt-muted);padding-left:2px;}\n.wtt-themes{gap:14px 12px;}.wtt-theme{gap:8px;min-height:0;padding:0;border:0;border-radius:0;background:transparent;align-items:stretch;text-align:center;color:var(--wtt-ink);}\n.wtt-theme:hover,.wtt-theme[aria-pressed=true]{background:transparent;border-color:transparent;box-shadow:none;}\n.wtt-theme-preview{display:block;position:relative;overflow:hidden;height:82px;width:100%;border-radius:10px;border:1px solid #0000000d;box-sizing:border-box;}\n.wtt-controls-settings .wtt-theme-preview{height:112px;}\n.wtt-theme[aria-pressed=true] .wtt-theme-preview{outline:2px solid var(--wtt-accent);outline-offset:3px;}\n.wtt-theme:hover .wtt-theme-preview{filter:brightness(1.04);}\n.wtt-theme-name{font-size:12px;font-weight:500;line-height:1.4;letter-spacing:-.1px;}\n.wtt-theme-check{display:none;position:absolute;right:7px;bottom:7px;top:auto;width:18px;height:18px;border-radius:50%;background:var(--wtt-accent);color:white;font:700 11px/18px -apple-system,BlinkMacSystemFont,sans-serif;text-align:center;box-shadow:0 0 0 2px #fff9;}\n.wtt-theme[aria-pressed=true] .wtt-theme-check{display:block;}\n.wtt-art-buddies{background:repeating-linear-gradient(0deg,transparent 0 13px,#cba47712 13px 14px),linear-gradient(130deg,#fff6e3,#f2d9bd);}\n.wtt-art-buddies:before{content:'';position:absolute;width:28px;height:13px;top:13px;left:24%;background:#c5d9cbb3;transform:rotate(-16deg);}\n.wtt-art-pet{position:absolute;background-size:600% 400%;background-position:0% 66.6666667%;background-repeat:no-repeat;width:49px;height:49px;bottom:8px;left:calc(50% - 43px);}\n.wtt-art-dog{width:44px;height:44px;left:calc(50% + 1px);bottom:9px;}\n.wtt-art-cookie{position:absolute;width:18px;height:12px;top:18px;right:22%;background-size:contain;background-repeat:no-repeat;transform:rotate(22deg);}\n.wtt-art-whale{background:linear-gradient(145deg,#d8f2ff,#aac8ff);}\n.wtt-art-whale:before,.wtt-art-whale:after{content:'';position:absolute;left:-12%;right:-12%;height:38px;bottom:-19px;background:#ffffff61;border-radius:50%;transform:rotate(-5deg);}\n.wtt-art-whale:after{bottom:-25px;transform:rotate(7deg);background:#ffffff78;}\n.wtt-art-whale-shape{position:absolute;width:64px;height:54px;left:calc(50% - 32px);top:20%;background-size:contain;background-repeat:no-repeat;background-position:center;transform:rotate(-8deg);}\n.wtt-art-bubble{position:absolute;width:5px;height:5px;border:1px solid #4d6bfe88;border-radius:50%;left:28%;top:28%;background:#fff4;}\n.wtt-art-bubble-1{width:3px;height:3px;left:34%;top:19%;}.wtt-art-bubble-2{width:4px;height:4px;left:74%;top:42%;}\n.wtt-art-flow{background:radial-gradient(ellipse at 15% 100%,#2d697b,transparent 65%),linear-gradient(135deg,#131b35,#3c3167);}\n.wtt-art-flow:before{content:'';position:absolute;left:-25%;top:25%;width:150%;height:52%;border-radius:50%;background:linear-gradient(0deg,transparent,#6dddce77,#a6a9ff77,transparent);filter:blur(7px);transform:rotate(-17deg);}\n.wtt-art-star{position:absolute;right:19%;top:28%;height:1px;width:28px;background:linear-gradient(90deg,transparent,#eff6ff);transform:rotate(-32deg);}\n.wtt-art-star-1{right:57%;top:63%;width:18px;opacity:.6;}.wtt-art-star-2{right:30%;top:74%;width:11px;opacity:.45;}\n.wtt-art-matrix{background:radial-gradient(ellipse at 50% 100%,#173c43,#112832 70%);}\n.wtt-art-leds{position:absolute;left:12%;right:12%;bottom:17%;height:65%;display:flex;align-items:flex-end;justify-content:center;gap:4px;}\n.wtt-art-leds i{width:7px;max-width:6%;background:repeating-linear-gradient(0deg,var(--wtt-led-color) 0 4px,transparent 4px 7px);filter:drop-shadow(0 0 3px #85dec12b);}\n.wtt-quick-switches{display:flex;flex-direction:column;gap:0;margin-top:8px;overflow:hidden;border-radius:13px;background:var(--wtt-group);}\n.wtt-quick-switch{position:relative;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:12px;min-height:48px;padding:11px 14px;border:0;border-radius:0;background:none;}\n.wtt-quick-switch+.wtt-quick-switch:before{content:'';position:absolute;left:14px;right:0;top:0;height:.5px;background:var(--wtt-separator);}\n.wtt-quick-copy{display:block;font-size:13px;font-weight:400;line-height:1.5;}\n.wtt-quick-value{font-size:11px;line-height:1.5;color:var(--wtt-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:140px;}\n.wtt-switch{width:36px;height:22px;background:color-mix(in srgb,var(--wtt-ink) 17%,transparent);}\n.wtt-switch:after{width:18px;height:18px;left:2px;top:2px;box-shadow:0 1px 3px #0002;}\n.wtt-switch:checked{background:var(--wtt-accent);}.wtt-switch:checked:after{transform:translateX(14px);}\n.wtt-theme-custom{border:0;background:none;border-radius:0;padding:0 2px;flex-direction:row;align-items:center;justify-content:space-between;gap:8px;font-size:11px;color:var(--wtt-muted);}\n.wtt-theme-restore{text-decoration:none;color:var(--wtt-accent);font-size:11px!important;}\n.wtt-advanced{border:0;}.wtt-advanced>summary{padding:13px 14px;min-height:48px;border-radius:13px;background:var(--wtt-group);font-size:13px;font-weight:400;}\n.wtt-advanced-label{display:block;}.wtt-advanced-chevron{width:6px;height:6px;transform:rotate(-45deg);margin:0 2px 0 0;color:var(--wtt-muted);}\n.wtt-advanced[open] .wtt-advanced-chevron{transform:rotate(45deg);margin-top:-4px;}.wtt-advanced-body{gap:20px;margin-top:20px;}\n.wtt-effect-group{border:0;border-radius:0;padding:0;}.wtt-group-heading{min-height:0;padding:0 14px;font-size:12px;font-weight:400;color:var(--wtt-muted);}\n.wtt-group-choices{margin-top:8px;}.wtt-group-choices>.wtt-presets{display:flex;flex-direction:column;gap:0;border-radius:13px;overflow:hidden;background:var(--wtt-group);}\n.wtt-part-option,.wtt-controls-settings .wtt-part-option{position:relative;display:flex;align-items:center;gap:11px;min-height:48px;padding:12px 14px;border:0;border-radius:0;background:none!important;color:var(--wtt-ink);box-shadow:none;}\n.wtt-part-option+.wtt-part-option:before{content:'';position:absolute;top:0;left:43px;right:0;height:.5px;background:var(--wtt-separator);}\n.wtt-part-option svg{width:18px;height:18px;color:var(--wtt-muted);}.wtt-part-buddies svg{color:#b88d6d;}.wtt-part-whale svg{color:#688fe7;}.wtt-part-flow svg{color:#9b88cc;}.wtt-part-matrix svg{color:#69ae99;}\n.wtt-part-copy{flex:1;min-width:0;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;}\n.wtt-part-option .wtt-part-name{font-size:12px;font-weight:400;line-height:1.5;}\n.wtt-part-effect{font-size:10px;line-height:1.5;color:var(--wtt-muted);text-align:right;}\n.wtt-part-check{position:static;flex-shrink:0;width:12px;min-width:12px;font-size:13px!important;color:var(--wtt-accent);}\n.wtt-part-option:focus-within{outline:2px solid var(--wtt-accent);outline-offset:-2px;}\n.wtt-options{background:var(--wtt-group);border-radius:13px;padding:0 14px;}.wtt-option{min-height:48px;}.wtt-option>span{font-size:13px;}\n.wtt-segments{background:color-mix(in srgb,var(--wtt-ink) 6%,transparent);border-radius:7px;}.wtt-segments button{font-size:11px;min-height:26px;padding:3px 8px;}\n.wtt-segments button[aria-pressed=true]{background:var(--wtt-surface);color:var(--wtt-ink);box-shadow:0 1px 3px #0002;}\n@media(max-width:380px){.wtt-quick-value{max-width:100px}.wtt-theme-name{font-size:11px}.wtt-part-effect{font-size:9px}}\n",
       "\n/* Compact layout: short labels and switches, with no secondary descriptions. */\n.wtt-settings{max-width:420px;}.wtt-controls-settings{gap:14px;}.wtt-controls-compact{gap:12px;}.wtt-panel{padding:14px;border-radius:18px;}\n.wtt-theme-picker{gap:8px;}.wtt-themes{gap:10px 8px;}.wtt-theme{gap:6px;}.wtt-theme-preview{height:58px;border-radius:8px;}\n.wtt-controls-settings .wtt-themes{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;}.wtt-controls-settings .wtt-theme-preview{height:64px;}\n.wtt-theme-name{font-size:11px;}.wtt-theme-check{width:15px;height:15px;right:5px;bottom:5px;font-size:10px;line-height:15px;}\n.wtt-art-pet{width:36px;height:36px;left:calc(50% - 31px);bottom:5px;}.wtt-art-dog{width:33px;height:33px;left:calc(50% + 1px);bottom:6px;}\n.wtt-art-buddies:before{width:20px;height:9px;top:8px;}.wtt-art-cookie{width:13px;height:9px;top:10px;right:19%;}\n.wtt-art-whale-shape{width:44px;height:37px;left:calc(50% - 22px);top:16%;}.wtt-art-leds{gap:2px;}.wtt-art-leds i{width:4px;}\n.wtt-quick-switches{margin-top:4px;border-radius:11px;}.wtt-quick-switch{grid-template-columns:1fr auto;gap:10px;min-height:42px;padding:8px 12px;}.wtt-quick-copy{font-size:12px;}\n.wtt-switch{width:32px;height:20px;}.wtt-switch:after{width:16px;height:16px;}.wtt-switch:checked:after{transform:translateX(12px);}\n.wtt-preview{min-height:27px;padding:4px 9px;font-size:11px!important;}.wtt-heading h3{font-size:16px!important;}\n.wtt-advanced>summary{min-height:42px;padding:11px 12px;border-radius:11px;font-size:12px;}.wtt-advanced-body{gap:14px;margin-top:14px;}\n.wtt-group-heading{padding:0 12px;font-size:11px;}.wtt-group-choices{margin-top:6px;}.wtt-group-choices>.wtt-presets{border-radius:11px;}\n.wtt-part-option,.wtt-controls-settings .wtt-part-option{min-height:42px;padding:9px 12px;gap:9px;}.wtt-part-copy{display:block;}.wtt-part-option .wtt-part-name{font-size:12px;}\n.wtt-options{border-radius:11px;padding:0 12px;}.wtt-option,.wtt-controls-settings .wtt-option{min-height:42px;}.wtt-option>span{font-size:12px;}.wtt-segments button{min-height:24px;font-size:10px;}\n@media(max-width:360px){.wtt-controls-settings .wtt-themes{grid-template-columns:repeat(2,minmax(0,1fr));}}\n",
       "\n/* One-line toolbar, one-line theme gallery, and a compact 2\u00d72 switch group. */\n.wtt-settings{max-width:400px;padding:12px 0 16px;}.wtt-controls-settings,.wtt-controls-compact{gap:10px;}.wtt-panel{padding:12px;border-radius:16px;}\n.wtt-heading{gap:8px;}.wtt-heading h3{font-size:14px!important;}.wtt-header-actions{display:flex;align-items:center;gap:8px;}.wtt-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;}.wtt-sound-toggle{display:flex;align-items:center;gap:10px;font-size:12px;cursor:pointer;}.wtt-language-inline{display:flex;align-items:center;align-self:flex-end;}\n.wtt-visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}\n.wtt-language-inline .wtt-segments{padding:2px;gap:1px;}.wtt-language-inline .wtt-segments button{min-height:22px;padding:2px 6px;font-size:10px;}\n.wtt-preview{min-height:25px;padding:3px 7px;font-size:10px!important;}.wtt-preview svg{width:10px;height:10px;}\n.wtt-theme-picker{gap:10px;}.wtt-themes,.wtt-controls-settings .wtt-themes{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;}.wtt-theme{gap:5px;}\n.wtt-theme-preview{height:46px;border-radius:7px;}.wtt-controls-settings .wtt-theme-preview{height:52px;}.wtt-theme-name{font-size:10px;line-height:1.3;white-space:nowrap;}.wtt-controls-compact .wtt-theme-name{font-size:9px;}\n.wtt-art-pet{width:29px;height:29px;left:calc(50% - 25px);bottom:4px;}.wtt-art-dog{width:27px;height:27px;left:calc(50% + 1px);bottom:5px;}.wtt-art-cookie{width:11px;height:8px;top:7px;}.wtt-art-whale-shape{width:36px;height:31px;left:calc(50% - 18px);top:14%;}\n.wtt-art-leds{gap:2px;}.wtt-art-leds i{max-height:90%;}.wtt-theme-check{width:13px;height:13px;font-size:9px;line-height:13px;right:4px;bottom:4px;}\n.wtt-quick-switches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:0;border-radius:10px;}\n.wtt-quick-switch{min-height:40px;padding:8px 10px;gap:8px;}.wtt-quick-copy{font-size:12px;}.wtt-quick-switches{overflow:visible;}.wtt-fullscreen-copy{flex-direction:row;align-items:center;gap:8px;line-height:1.2;}.wtt-fullscreen-help svg{display:block;transform:translateY(2px);}.wtt-fullscreen-help{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;width:14px;height:14px;color:var(--wtt-muted);cursor:help;outline-offset:3px;}.wtt-fullscreen-help:after{content:attr(data-tooltip);position:absolute;left:-24px;bottom:calc(100% + 8px);z-index:3;white-space:nowrap;pointer-events:none;padding:7px 9px;border:1px solid var(--wtt-line);border-radius:7px;background:var(--wtt-surface);color:var(--wtt-ink);box-shadow:0 3px 12px #0002;font:400 11px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;opacity:0;visibility:hidden;transition:opacity 120ms ease-out;}.wtt-fullscreen-help:hover:after,.wtt-fullscreen-help:focus-visible:after{opacity:1;visibility:visible;}\n.wtt-quick-switch:before{display:none;}.wtt-quick-switch:nth-child(n+3):before{display:block;left:10px;right:10px;}\n.wtt-quick-switch:nth-child(odd):after{content:'';position:absolute;top:9px;bottom:9px;right:0;width:.5px;background:var(--wtt-separator);}\n",
-      ".wtt-themes,.wtt-controls-settings .wtt-themes{grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;}\n.wtt-theme-name{overflow:hidden;text-overflow:ellipsis;}\n.wtt-art-whaleGirl{background:radial-gradient(ellipse at 50% 100%,#fcf7ff,#cce6ff 75%);}\n.wtt-art-girl{display:block;position:absolute;inset:0;background-size:auto 112%;background-position:center 45%;background-repeat:no-repeat;}\n.wtt-girl-track{position:absolute;bottom:0;height:120px;overflow:hidden;pointer-events:none;}\n.wtt-girl-sprite{display:block;width:110px;height:116.47px;background-repeat:no-repeat;pointer-events:none;}\n.wtt-combo-whaleGirl{min-width:174px;}\n.wtt-combo-whaleGirl>.wtt-combo-row,.wtt-combo-whaleGirl>.wtt-combo-bar{visibility:hidden;}\n.wtt-girl-card{display:none;position:absolute;right:0;bottom:0;width:174px;height:86px;box-sizing:border-box;border:1px solid #c9dcf4;border-radius:18px;background:linear-gradient(130deg,#f2fafff5,#e8ebfff5);box-shadow:0 4px 18px #233b7820;color:#344d81;}\n.wtt-combo-whaleGirl .wtt-girl-card{display:flex;align-items:center;justify-content:flex-end;padding:10px 12px;}\n.wtt-girl-card .wtt-girl-sprite{position:absolute;left:-7px;bottom:0;width:99px;height:104.82px;}\n.wtt-girl-copy{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:69px;}\n.wtt-girl-word{font:600 10px/1.2 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.12em;color:#667db0;}\n.wtt-girl-num{font:800 28px/1 ui-rounded,-apple-system,sans-serif;font-variant-numeric:tabular-nums;}\n.wtt-girl-caption{font:500 9px/1.3 -apple-system,BlinkMacSystemFont,sans-serif;white-space:nowrap;color:#64759d;}\n.wtt-girl-trackbar{width:58px;height:3px;border-radius:3px;background:#c5d6ef;overflow:hidden;}\n.wtt-girl-fill{height:100%;background:#769de0;transform-origin:left;}\n",
+      ".wtt-panel{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;contain:layout style;}\n.wtt-themes,.wtt-controls-settings .wtt-themes{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;}\n.wtt-art-winter{background:linear-gradient(180deg,#131b26 0%,#1d2b3c 68%,#26384d 100%);overflow:hidden;}\n.wtt-art-winter-drift{position:absolute;left:7px;right:7px;bottom:14px;height:10px;border-radius:10px 10px 0 0;background:radial-gradient(ellipse at 28% 100%,#ffffff 56%,transparent 59%),radial-gradient(ellipse at 72% 100%,#e6f3ff 62%,transparent 65%);}\n.wtt-art-winter-bar{position:absolute;left:7px;right:7px;bottom:4px;height:12px;border-radius:5px;border:1px solid #82a9cc66;background:#1a2430cc;}\n.wtt-art-winter-dot{position:absolute;border-radius:50%;background:#ffffff;opacity:.9;}\n.wtt-art-winter-dot-0{left:18%;top:18%;width:3px;height:3px;}\n.wtt-art-winter-dot-1{left:46%;top:30%;width:2.5px;height:2.5px;opacity:.72;}\n.wtt-art-winter-dot-2{left:74%;top:16%;width:3px;height:3px;opacity:.85;}\n.wtt-art-winter-dot-3{left:32%;top:50%;width:2px;height:2px;opacity:.65;}\n.wtt-snowflake{border-radius:0;background:center/contain no-repeat;filter:drop-shadow(0 0 4px #b8e0ff88);}\n.wtt-snow-clear-btn{position:fixed;left:0;top:0;z-index:11;display:inline-flex;align-items:center;justify-content:center;height:24px;padding:0 11px;border-radius:999px;border:1px solid rgba(186,220,252,.36);background:rgba(22,30,41,.9);color:#eaf5ff;font:500 11px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;letter-spacing:.03em;box-shadow:0 3px 10px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.12);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .16s ease,background .15s ease,border-color .15s ease;will-change:opacity;}\n.wtt-snow-clear-btn.visible{opacity:1;pointer-events:auto;}\n.wtt-snow-clear-btn:hover{background:rgba(34,48,66,.96);border-color:rgba(212,235,255,.72);color:#ffffff;}\n.wtt-theme-name{overflow:hidden;text-overflow:ellipsis;}\n.wtt-art-whaleGirl{background:radial-gradient(ellipse at 50% 100%,#fcf7ff,#cce6ff 75%);}\n.wtt-art-girl{display:block;position:absolute;inset:0;background-size:auto 112%;background-position:center 45%;background-repeat:no-repeat;}\n.wtt-girl-track{position:absolute;bottom:0;height:120px;overflow:hidden;pointer-events:none;}\n.wtt-girl-sprite{display:block;width:110px;height:116.47px;background-repeat:no-repeat;pointer-events:none;}\n.wtt-combo-whaleGirl{min-width:174px;}\n.wtt-combo-whaleGirl>.wtt-combo-row,.wtt-combo-whaleGirl>.wtt-combo-bar{visibility:hidden;}\n.wtt-girl-card{display:none;position:absolute;right:0;bottom:0;width:174px;height:86px;box-sizing:border-box;border:1px solid #c9dcf4;border-radius:18px;background:linear-gradient(130deg,#f2fafff5,#e8ebfff5);box-shadow:0 4px 18px #233b7820;color:#344d81;}\n.wtt-combo-whaleGirl .wtt-girl-card{display:flex;align-items:center;justify-content:flex-end;padding:10px 12px;}\n.wtt-girl-card .wtt-girl-sprite{position:absolute;left:-7px;bottom:0;width:99px;height:104.82px;}\n.wtt-girl-copy{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:69px;}\n.wtt-girl-word{font:600 10px/1.2 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.12em;color:#667db0;}\n.wtt-girl-num{font:800 28px/1 ui-rounded,-apple-system,sans-serif;font-variant-numeric:tabular-nums;}\n.wtt-girl-caption{font:500 9px/1.3 -apple-system,BlinkMacSystemFont,sans-serif;white-space:nowrap;color:#64759d;}\n.wtt-girl-trackbar{width:58px;height:3px;border-radius:3px;background:#c5d6ef;overflow:hidden;}\n.wtt-girl-fill{height:100%;background:#769de0;transform-origin:left;}\n",
       "\n/* Big chonky fish: a small, transparent expression and count. */\n.wtt-heart{border-radius:0;background-size:contain;background-position:center;background-repeat:no-repeat;}\n.wtt-combo-whaleGirl{min-width:116px;}\n.wtt-girl-card{width:116px;height:56px;border:0;border-radius:0;background:none;box-shadow:none;color:#6883bc;}\n.wtt-combo-whaleGirl .wtt-girl-card{padding:3px 0;}\n.wtt-girl-card .wtt-girl-sprite{left:-2px;bottom:0;width:66px;height:69.88px;}\n.wtt-girl-copy{min-width:48px;gap:3px;}\n.wtt-girl-word{font-size:8px;letter-spacing:.06em;color:inherit;}\n.wtt-girl-num{font-size:22px;color:inherit;text-shadow:0 1px 1px #ffffff50;}\n.wtt-girl-caption{display:none;}\n.wtt-girl-trackbar{width:36px;height:2px;background:#8da7ce30;}\n.wtt-girl-fill{background:#8da7ce;}\n",
     ].join('');
 
@@ -954,6 +961,1479 @@ window.__ModuleLoader__.load({
     }
     let spectrumOverlay = null;
 
+    /* Antigravity-style localized snowfall overlay on top of the DSH input box:
+       soft pillowy snowbank neatly inset inside rounded corners, hover text-only
+       Clear button, larger high-craft SVG snowplow truck, and smooth 60fps send-drop. */
+    const SNOWPLOW_SVG =
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 68" fill="none">' +
+      '<defs>' +
+      '<linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffd55a"/><stop offset="55%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#d97706"/></linearGradient>' +
+      '<linearGradient id="bed" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#b45309"/></linearGradient>' +
+      '<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#93c5fd"/><stop offset="45%" stop-color="#334155"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>' +
+      '<linearGradient id="blade" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fde047"/><stop offset="65%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#b45309"/></linearGradient>' +
+      '<linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e2e8f0"/><stop offset="100%" stop-color="#64748b"/></linearGradient>' +
+      '<linearGradient id="chassis" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#475569"/><stop offset="100%" stop-color="#1e293b"/></linearGradient>' +
+      '</defs>' +
+      '<rect x="8" y="25" width="42" height="22" rx="4" fill="url(#bed)" stroke="#92400e" stroke-width="1.2"/>' +
+      '<path d="M12 25 L46 25 L42 18 L16 18 Z" fill="#e2e8f0" opacity="0.9"/>' +
+      '<path d="M15 21 Q29 14 43 21" fill="#ffffff"/>' +
+      '<path d="M14 40 L20 33 M23 40 L29 33 M32 40 L38 33" stroke="#1e293b" stroke-width="2.6" stroke-linecap="round" opacity="0.55"/>' +
+      '<rect x="6" y="34" width="3.5" height="7" rx="1.5" fill="#ef4444"/>' +
+      '<rect x="10" y="45" width="76" height="8" rx="3" fill="url(#chassis)"/>' +
+      '<path d="M52 46 V18 C52 14.5 54.8 12 58.2 12 H74.5 C77.2 12 79.5 13.6 80.7 16 L88.5 29 C89.5 30.8 90 32.8 90 34.8 V46 Z" fill="url(#cab)" stroke="#92400e" stroke-width="1.2"/>' +
+      '<rect x="62" y="9" width="10" height="3.5" rx="1.5" fill="#334155"/>' +
+      '<path d="M58 17 H74.2 C75.8 17 77.2 17.9 78 19.3 L83.8 29.5 H58 Z" fill="url(#glass)"/>' +
+      '<path d="M61 18.8 L67 18.8 L63 27.8 L59.5 27.8 Z" fill="#ffffff" opacity="0.22"/>' +
+      '<line x1="71.5" y1="17" x2="71.5" y2="29.5" stroke="#d97706" stroke-width="1.6"/>' +
+      '<rect x="62" y="34" width="5.5" height="2" rx="1" fill="#78350f"/>' +
+      '<rect x="86.5" y="35" width="4" height="5.5" rx="1.5" fill="#fef08a" stroke="#ca8a04" stroke-width="0.8"/>' +
+      '<path d="M84 44 L101 41 M85 49 L100 52" stroke="url(#steel)" stroke-width="3.2" stroke-linecap="round"/>' +
+      '<circle cx="93" cy="43" r="1.8" fill="#cbd5e1"/>' +
+      '<path d="M100 22 C111 31 114 45 109 59 L101 59 C105 46 102 33 94 25 Z" fill="url(#blade)" stroke="#92400e" stroke-width="1.2"/>' +
+      '<path d="M100.5 24 C108 32 110.5 44 107 56" stroke="#fef9c3" stroke-width="1.4" stroke-linecap="round" opacity="0.75"/>' +
+      '<path d="M100.5 56.5 H110.2 L109.2 60 H99.8 Z" fill="url(#steel)"/>' +
+      '<path d="M18 53 A11 11 0 0 1 40 53 Z" fill="#0f172a"/>' +
+      '<path d="M61 53 A11 11 0 0 1 83 53 Z" fill="#0f172a"/>' +
+      '</svg>';
+
+    /* Self-contained simulation + renderer factory shared by both the OffscreenCanvas
+       Web Worker (0ms main-thread render cost) and the direct fallback engine.
+       Uses native integer DPR, 1px fine-grain powder accumulation with angle-of-repose
+       physics, exact CSS superellipse(K) corner frost, zero-GC typed-array drop pools,
+       and continuous floating-point snowplow blade clipping for silky 60fps motion. */
+    function createWinterEngine(canvas, makeSurface, onStateChange) {
+      const ctx = canvas.getContext('2d', { alpha: true });
+      const clampVal = (v, lo, hi) => (v < lo ? lo : v > hi ? hi : v);
+      const BAND_H = 104;
+      const PAD_X = 64;
+      const BELOW_H = 116;
+      const MAX_DROPS = 128;
+
+      let active = false;
+      let reduced = false;
+      let suspended = false;
+      let spanWidth = 0;
+      let spanOffsetX = PAD_X;
+      let boxOffsetX = PAD_X;
+      let boxOffsetY = BAND_H;
+      let boxW = 0;
+      let boxH = 0;
+      let boxRadii = [16, 16, 16, 16];
+      let boxBorder = 0;
+      let cornerK = 1;
+      let frostAlpha = 0;
+      let frostBitmap = null;
+      let canvasW = 0;
+      let canvasH = 0;
+      let dpr = 1;
+      const maxHeight = 8.5;
+      let bins = 0;
+      let heights = new Float32Array(0);
+      let capProfile = new Float32Array(0);
+      let relaxSteps = 0;
+      let relaxDir = false;
+      let hasAccCached = false;
+      let busyCached = false;
+
+      let raf = 0;
+      let lastTime = 0;
+      let lastDrawAt = 0;
+      let elapsed = 0;
+      let wind = 0;
+      let windTarget = 0;
+
+      let flakes = [];
+      let plow = null;
+
+      // Zero-allocation fixed typed-array drop pool (swap-remove on expiry -> zero GC!).
+      let dropCount = 0;
+      const dX = new Float32Array(MAX_DROPS);
+      const dY = new Float32Array(MAX_DROPS);
+      const dVx = new Float32Array(MAX_DROPS);
+      const dVy = new Float32Array(MAX_DROPS);
+      const dR = new Float32Array(MAX_DROPS);
+      const dAge = new Float32Array(MAX_DROPS);
+      const dLife = new Float32Array(MAX_DROPS);
+
+      let plowBitmap = null;
+      let grads = {};
+
+      // Pre-render soft drop particle sprite once inside the engine's own thread.
+      const flakeSprite = makeSurface(16, 16);
+      const fctx = flakeSprite && flakeSprite.getContext ? flakeSprite.getContext('2d') : null;
+      if (fctx && typeof fctx.createRadialGradient === 'function') {
+        const g = fctx.createRadialGradient(8, 8, 0.5, 8, 8, 8);
+        g.addColorStop(0, 'rgba(255,255,255,0.98)');
+        g.addColorStop(0.45, 'rgba(235,246,255,0.75)');
+        g.addColorStop(1, 'rgba(205,232,255,0)');
+        fctx.fillStyle = g;
+        fctx.fillRect(0, 0, 16, 16);
+      }
+
+      function buildGradients() {
+        if (!ctx || typeof ctx.createLinearGradient !== 'function') return;
+        const topY = boxOffsetY;
+        const snow = ctx.createLinearGradient(0, topY - 8.5, 0, topY + 1);
+        snow.addColorStop(0, '#ffffff');
+        snow.addColorStop(0.48, '#edf4fc');
+        snow.addColorStop(0.84, '#c6d8ec');
+        snow.addColorStop(1, 'rgba(164, 188, 214, 0.62)');
+
+        const plowSnow = ctx.createLinearGradient(0, -24, 0, 2);
+        plowSnow.addColorStop(0, '#ffffff');
+        plowSnow.addColorStop(0.65, '#edf6ff');
+        plowSnow.addColorStop(1, '#c8dff4');
+
+        grads = { snow, plowSnow };
+      }
+
+      /* Pre-render Antigravity-style crystalline frost needles & frost dust, clipped
+         mathematically to the exact CSS border-radius + corner-shape superellipse(K)
+         boundary of DSH's [data-composer-card] (DSH uses radius 28px + superellipse(1.5)). */
+      function buildFrostBitmap() {
+        if (boxW < 40 || boxH < 24) { frostBitmap = null; return; }
+        const w = Math.ceil(boxW), h = Math.ceil(boxH);
+        const surf = makeSurface(Math.max(1, Math.round(w * dpr)), Math.max(1, Math.round(h * dpr)));
+        const g = surf && surf.getContext ? surf.getContext('2d') : null;
+        if (!g || typeof g.createRadialGradient !== 'function') { frostBitmap = null; return; }
+        g.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const bw = clampVal(boxBorder, 0, 3);
+        const x0 = bw, y0 = bw, x1 = boxW - bw, y1 = boxH - bw;
+        const iw = Math.max(10, x1 - x0), ih = Math.max(10, y1 - y0);
+        const maxR = Math.min(iw, ih) * 0.5;
+        const rTL = clampVal((boxRadii[0] || 16) - bw, 0, maxR);
+        const rTR = clampVal((boxRadii[1] || 16) - bw, 0, maxR);
+        const rBR = clampVal((boxRadii[2] || 16) - bw, 0, maxR);
+        const rBL = clampVal((boxRadii[3] || 16) - bw, 0, maxR);
+
+        // Exact CSS Borders Level 4 superellipse(K): |u|^p + |v|^p = 1 where p = 2^K (K=1 -> circle, K=1.5 -> DSH smooth corner).
+        const pExp = Math.pow(2, clampVal(cornerK, 0.2, 4));
+        const invP = 2 / pExp;
+        const sPow = v => (v <= 0 ? 0 : Math.pow(v, invP));
+        const trPt = f => {
+          const t = f * Math.PI * 0.5;
+          return [(x1 - rTR) + rTR * sPow(Math.sin(t)), (y0 + rTR) - rTR * sPow(Math.cos(t))];
+        };
+        const brPt = f => {
+          const t = f * Math.PI * 0.5;
+          return [(x1 - rBR) + rBR * sPow(Math.cos(t)), (y1 - rBR) + rBR * sPow(Math.sin(t))];
+        };
+        const blPt = f => {
+          const t = f * Math.PI * 0.5;
+          return [(x0 + rBL) - rBL * sPow(Math.sin(t)), (y1 - rBL) + rBL * sPow(Math.cos(t))];
+        };
+        const tlPt = f => {
+          const t = f * Math.PI * 0.5;
+          return [(x0 + rTL) - rTL * sPow(Math.cos(t)), (y0 + rTL) - rTL * sPow(Math.sin(t))];
+        };
+
+        // Clip strictly to the exact inner superellipse boundary of [data-composer-card].
+        const STEPS = 18;
+        g.beginPath();
+        g.moveTo(x0 + rTL, y0);
+        g.lineTo(x1 - rTR, y0);
+        if (rTR > 0.5) for (let i = 1; i <= STEPS; i++) { const pt = trPt(i / STEPS); g.lineTo(pt[0], pt[1]); }
+        g.lineTo(x1, y1 - rBR);
+        if (rBR > 0.5) for (let i = 1; i <= STEPS; i++) { const pt = brPt(i / STEPS); g.lineTo(pt[0], pt[1]); }
+        g.lineTo(x0 + rBL, y1);
+        if (rBL > 0.5) for (let i = 1; i <= STEPS; i++) { const pt = blPt(i / STEPS); g.lineTo(pt[0], pt[1]); }
+        g.lineTo(x0, y0 + rTL);
+        if (rTL > 0.5) for (let i = 1; i <= STEPS; i++) { const pt = tlPt(i / STEPS); g.lineTo(pt[0], pt[1]); }
+        g.closePath();
+        g.clip();
+
+        // Deterministic PRNG for organic, repeatable crystalline frost geometry.
+        let seed = 48271;
+        const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+
+        // Draw a delicate frost crystal needle anchored on the glass edge: crisp at root,
+        // tapering smoothly to transparent at tip, with hexagonal ~56-degree side ice barbs.
+        const drawNeedle = (sx, sy, angle, len, alpha, barbPairs) => {
+          const ex = sx + Math.cos(angle) * len;
+          const ey = sy + Math.sin(angle) * len;
+          const grad = g.createLinearGradient(sx, sy, ex, ey);
+          grad.addColorStop(0, `rgba(226, 240, 255, ${alpha.toFixed(3)})`);
+          grad.addColorStop(0.65, `rgba(214, 232, 250, ${(alpha * 0.58).toFixed(3)})`);
+          grad.addColorStop(1, 'rgba(206, 226, 248, 0)');
+
+          const mx = (sx + ex) * 0.5 + Math.cos(angle + Math.PI * 0.5) * (rnd() - 0.5) * 1.4;
+          const my = (sy + ey) * 0.5 + Math.sin(angle + Math.PI * 0.5) * (rnd() - 0.5) * 1.4;
+          g.strokeStyle = grad;
+          g.lineWidth = len > 20 ? 0.9 : 0.75;
+          g.lineCap = 'round';
+          g.beginPath();
+          g.moveTo(sx, sy);
+          g.quadraticCurveTo(mx, my, ex, ey);
+          g.stroke();
+
+          if (barbPairs <= 0) return;
+          for (let k = 0; k < barbPairs; k++) {
+            const frac = 0.24 + (k / Math.max(1, barbPairs)) * 0.58 + (rnd() - 0.5) * 0.05;
+            const t = clampVal(frac, 0.16, 0.86);
+            const omt = 1 - t;
+            const bx = omt * omt * sx + 2 * omt * t * mx + t * t * ex;
+            const by = omt * omt * sy + 2 * omt * t * my + t * t * ey;
+            const baseLen = len * (0.30 - t * 0.14);
+            for (const side of [-1, 1]) {
+              if (k > 0 && rnd() < 0.22) continue;
+              const bAng = angle + side * (0.86 + rnd() * 0.22);
+              const bLen = Math.max(2.6, baseLen * (0.72 + rnd() * 0.52));
+              const bex = bx + Math.cos(bAng) * bLen;
+              const bey = by + Math.sin(bAng) * bLen;
+              const bAlpha = alpha * (1 - t * 0.45) * 0.82;
+              const bGrad = g.createLinearGradient(bx, by, bex, bey);
+              bGrad.addColorStop(0, `rgba(224, 238, 255, ${bAlpha.toFixed(3)})`);
+              bGrad.addColorStop(1, 'rgba(210, 228, 248, 0)');
+              g.strokeStyle = bGrad;
+              g.lineWidth = 0.65;
+              g.beginPath();
+              g.moveTo(bx, by);
+              g.lineTo(bex, bey);
+              g.stroke();
+            }
+          }
+        };
+
+        // 1. Top-right corner: delicate frosted mist + exact-border rime edge sheen + intersecting crystal needles.
+        const trSpanX = Math.min(188, iw * 0.30);
+        const trSpanY = Math.min(82, ih * 0.78);
+        const trApex = trPt(0.5);
+        const trMist = g.createRadialGradient(trApex[0], trApex[1], 1, trApex[0] - 8, trApex[1] + 8, trSpanX * 0.92);
+        trMist.addColorStop(0, 'rgba(222, 238, 255, 0.12)');
+        trMist.addColorStop(0.38, 'rgba(212, 230, 248, 0.05)');
+        trMist.addColorStop(1, 'rgba(208, 226, 246, 0)');
+        g.fillStyle = trMist;
+        g.fillRect(x1 - trSpanX, y0, trSpanX, trSpanY);
+
+        if (rTR > 2) {
+          const rimGrad = g.createRadialGradient(trApex[0], trApex[1], 1, trApex[0], trApex[1], rTR * 1.65);
+          rimGrad.addColorStop(0, 'rgba(228, 242, 255, 0.24)');
+          rimGrad.addColorStop(0.65, 'rgba(214, 232, 252, 0.10)');
+          rimGrad.addColorStop(1, 'rgba(210, 228, 250, 0)');
+          g.strokeStyle = rimGrad;
+          g.lineWidth = 1.5;
+          g.beginPath();
+          g.moveTo(x1 - rTR - 24, y0 + 0.5);
+          g.lineTo(x1 - rTR, y0 + 0.5);
+          for (let i = 1; i <= STEPS; i++) { const pt = trPt(i / STEPS); g.lineTo(pt[0], pt[1]); }
+          g.lineTo(x1 - 0.5, Math.min(y1 - rBR, y0 + rTR + 22));
+          g.stroke();
+        }
+
+        const trCurveNeedles = [
+          [0.06, Math.PI * 0.59, 34, 0.34, 3],
+          [0.24, Math.PI * 0.67, 38, 0.32, 3],
+          [0.48, Math.PI * 0.81, 35, 0.35, 3],
+          [0.68, Math.PI * 0.89, 28, 0.30, 2],
+          [0.88, Math.PI * 0.96, 22, 0.25, 2],
+        ];
+        for (const [f, ang, len, a, bp] of trCurveNeedles) {
+          const pt = trPt(f);
+          drawNeedle(pt[0], pt[1], ang, len, a, bp);
+        }
+
+        const topEdgeNeedles = [
+          [8,   23, 0.56, 0.27, 2],
+          [26,  18, 0.58, 0.23, 2],
+          [48,  15, 0.54, 0.19, 1],
+          [72,  13, 0.57, 0.15, 1],
+          [98,  11, 0.52, 0.12, 0],
+          [124,  9, 0.56, 0.09, 0],
+          [152,  8, 0.53, 0.07, 0],
+        ];
+        for (const [dx, len, ang, a, bp] of topEdgeNeedles) {
+          const nx = x1 - rTR - dx;
+          if (nx > x0 + rTL + 20) drawNeedle(nx, y0, Math.PI * ang, len, a, bp);
+        }
+
+        const rightEdgeNeedles = [
+          [9,  19, 1.01, 0.21, 1],
+          [25, 14, 1.04, 0.15, 0],
+          [42, 10, 1.03, 0.10, 0],
+        ];
+        for (const [dy, len, ang, a, bp] of rightEdgeNeedles) {
+          const ny = y0 + rTR + dy;
+          if (ny < y1 - rBR - 8) drawNeedle(x1, ny, Math.PI * ang, len, a, bp);
+        }
+
+        for (let i = 0; i < 72; i++) {
+          const d = Math.pow(rnd(), 1.55);
+          const fx = x1 - 2 - d * trSpanX;
+          const fy = y0 + 2 + Math.pow(rnd(), 1.45) * trSpanY;
+          const a = (1 - d) * (0.04 + rnd() * 0.15);
+          g.fillStyle = `rgba(226, 240, 255, ${a.toFixed(3)})`;
+          const sz = 0.65 + rnd() * 0.85;
+          g.fillRect(fx, fy, sz, sz);
+        }
+
+        // 2. Bottom-left corner: understated crystalline ice needles anchored on exact bottom-left curve.
+        const blSpanX = Math.min(88, iw * 0.16);
+        const blSpanY = Math.min(58, ih * 0.62);
+        const blApex = blPt(0.5);
+        const blMist = g.createRadialGradient(blApex[0], blApex[1], 1, blApex[0] + 6, blApex[1] - 6, blSpanX);
+        blMist.addColorStop(0, 'rgba(222, 238, 255, 0.10)');
+        blMist.addColorStop(0.45, 'rgba(212, 230, 248, 0.038)');
+        blMist.addColorStop(1, 'rgba(208, 226, 246, 0)');
+        g.fillStyle = blMist;
+        g.fillRect(x0, y1 - blSpanY, blSpanX, blSpanY);
+
+        if (rBL > 2) {
+          const blRim = g.createRadialGradient(blApex[0], blApex[1], 1, blApex[0], blApex[1], rBL * 1.45);
+          blRim.addColorStop(0, 'rgba(226, 240, 255, 0.20)');
+          blRim.addColorStop(0.65, 'rgba(214, 232, 252, 0.08)');
+          blRim.addColorStop(1, 'rgba(210, 228, 250, 0)');
+          g.strokeStyle = blRim;
+          g.lineWidth = 1.4;
+          g.beginPath();
+          g.moveTo(x0 + rBL + 16, y1 - 0.5);
+          g.lineTo(x0 + rBL, y1 - 0.5);
+          for (let i = 1; i <= STEPS; i++) { const pt = blPt(i / STEPS); g.lineTo(pt[0], pt[1]); }
+          g.lineTo(x0 + 0.5, Math.max(y0 + rTL, y1 - rBL - 16));
+          g.stroke();
+        }
+
+        const blCurveNeedles = [
+          [0.16, -Math.PI * 0.36, 21, 0.24, 2],
+          [0.46, -Math.PI * 0.23, 27, 0.28, 2],
+          [0.74, -Math.PI * 0.12, 22, 0.23, 2],
+        ];
+        for (const [f, ang, len, a, bp] of blCurveNeedles) {
+          const pt = blPt(f);
+          drawNeedle(pt[0], pt[1], ang, len, a, bp);
+        }
+        if (x0 + rBL + 10 < x1 - rBR - 20) drawNeedle(x0 + rBL + 10, y1, -Math.PI * 0.43, 12, 0.14, 0);
+        if (x0 + rBL + 28 < x1 - rBR - 20) drawNeedle(x0 + rBL + 28, y1, -Math.PI * 0.46, 9, 0.09, 0);
+        if (y1 - rBL - 10 > y0 + rTL + 10) drawNeedle(x0, y1 - rBL - 10, -Math.PI * 0.06, 13, 0.15, 0);
+        if (y1 - rBL - 26 > y0 + rTL + 10) drawNeedle(x0, y1 - rBL - 26, -Math.PI * 0.04, 9, 0.09, 0);
+
+        for (let i = 0; i < 30; i++) {
+          const d = Math.pow(rnd(), 1.5);
+          const fx = x0 + 2 + d * blSpanX;
+          const fy = y1 - 2 - Math.pow(rnd(), 1.45) * blSpanY;
+          const a = (1 - d) * (0.04 + rnd() * 0.13);
+          g.fillStyle = `rgba(226, 240, 255, ${a.toFixed(3)})`;
+          const sz = 0.65 + rnd() * 0.75;
+          g.fillRect(fx, fy, sz, sz);
+        }
+
+        frostBitmap = surf;
+      }
+
+      function computeHasAcc() {
+        if (!bins) return false;
+        for (let i = 0; i < bins; i++) if (heights[i] > 0.55) return true;
+        return false;
+      }
+
+      function notifyState() {
+        const acc = computeHasAcc();
+        const busy = !!plow;
+        if (acc !== hasAccCached || busy !== busyCached) {
+          hasAccCached = acc;
+          busyCached = busy;
+          onStateChange({ hasAcc: acc, busy });
+        }
+      }
+
+      function spawnDrop(x, y, vx, vy, r, life) {
+        if (dropCount >= MAX_DROPS) return;
+        const i = dropCount++;
+        dX[i] = x; dY[i] = y; dVx[i] = vx; dVy[i] = vy;
+        dR[i] = r; dAge[i] = 0; dLife[i] = life;
+      }
+
+      function buildCapProfile() {
+        capProfile = new Float32Array(bins);
+        if (!bins) return;
+        const p1 = Math.random() * Math.PI * 2;
+        const p2 = Math.random() * Math.PI * 2;
+        const p3 = Math.random() * Math.PI * 2;
+        const p4 = Math.random() * Math.PI * 2;
+        const taperPx = Math.min(20, Math.max(8, bins * 0.08));
+        for (let i = 0; i < bins; i++) {
+          const edgeDist = Math.min(i, bins - 1 - i);
+          const e = Math.min(1, edgeDist / taperPx);
+          const smoothEdge = e * e * (3 - 2 * e);
+          const t = i / Math.max(1, bins - 1);
+          const wave = 0.5
+            + 0.24 * Math.sin(t * 23.0 + p1)
+            + 0.16 * Math.sin(t * 53.0 + p2)
+            + 0.12 * Math.sin(t * 107.0 + p3)
+            + 0.08 * Math.cos(t * 189.0 + p4);
+          capProfile[i] = clampVal(2.8 + wave * 5.2, 2.4, maxHeight) * smoothEdge;
+        }
+      }
+
+      function createFlake(randomY) {
+        const sw = spanWidth || 520;
+        const topY = boxOffsetY;
+        const layer = Math.random();
+        const r = layer < 0.55 ? 0.8 + Math.random() * 0.5 : layer < 0.88 ? 1.25 + Math.random() * 0.45 : 1.65 + Math.random() * 0.35;
+        return {
+          x: spanOffsetX + Math.random() * sw,
+          y: randomY ? Math.random() * topY : Math.random() * 14,
+          r,
+          vy: 20 + r * 12 + Math.random() * 11,
+          swayAmp: 3.5 + Math.random() * 7.5,
+          swayFreq: 0.55 + Math.random() * 0.9,
+          phase: Math.random() * Math.PI * 2,
+          alpha: 0.3 + Math.random() * 0.62,
+          deposit: 0.48 + r * 0.48,
+        };
+      }
+
+      function seedFlakes() {
+        const sw = spanWidth || 520;
+        const count = Math.min(48, Math.max(24, Math.round(sw * 0.056)));
+        flakes = Array.from({ length: count }, () => createFlake(true));
+      }
+
+      function resetSnow() {
+        if (!bins) return;
+        // Start completely bare (0) so snow visibly builds up right where each flake lands.
+        heights.fill(0);
+        relaxSteps = 0;
+        notifyState();
+      }
+
+      function deposit(localX, amount) {
+        const center = Math.floor(localX);
+        if (center < 1 || center >= bins - 1) return;
+        if (capProfile.length !== bins) buildCapProfile();
+        const spread = Math.round(3 + amount * 3.0);
+        const sigma2 = Math.max(3.2, spread * spread * 0.34);
+        const jitter = 0.85 + Math.random() * 0.3;
+        for (let d = -spread; d <= spread; d++) {
+          const idx = center + d;
+          if (idx < 1 || idx >= bins - 1) continue;
+          const cap = capProfile[idx] || 0;
+          if (cap <= 0.05) continue;
+          const headroom = Math.max(0, cap - heights[idx]);
+          if (headroom <= 0.01) continue;
+          const weight = Math.exp(-(d * d) / sigma2);
+          const damp = Math.min(1, headroom / Math.max(1.2, cap * 0.45));
+          heights[idx] = Math.min(cap, heights[idx] + amount * jitter * weight * damp);
+        }
+        relaxSteps = 3;
+        notifyState();
+      }
+
+      function relaxHeights() {
+        if (relaxSteps <= 0) return;
+        relaxSteps--;
+        // True symmetric powder angle-of-repose: ONLY slump steep overhangs (> 0.38px per 1px).
+        const repose = 0.38;
+        relaxDir = !relaxDir;
+        if (relaxDir) {
+          for (let i = 1; i < bins - 1; i++) {
+            const dl = heights[i] - heights[i - 1];
+            if (dl > repose) { const m = (dl - repose) * 0.30; heights[i] -= m; heights[i - 1] += m; }
+            const dr = heights[i] - heights[i + 1];
+            if (dr > repose) { const m = (dr - repose) * 0.30; heights[i] -= m; heights[i + 1] += m; }
+          }
+        } else {
+          for (let i = bins - 2; i >= 1; i--) {
+            const dr = heights[i] - heights[i + 1];
+            if (dr > repose) { const m = (dr - repose) * 0.30; heights[i] -= m; heights[i + 1] += m; }
+            const dl = heights[i] - heights[i - 1];
+            if (dl > repose) { const m = (dl - repose) * 0.30; heights[i] -= m; heights[i - 1] += m; }
+          }
+        }
+        heights[0] = 0;
+        heights[bins - 1] = 0;
+      }
+
+      function updatePlow(dt) {
+        const s = plow;
+        if (!s || spanWidth <= 0) return;
+        const prevX = s.x;
+        s.x += s.speed * dt;
+        s.wheelRot += (s.speed * dt) / 6.2;
+
+        const bladeX = s.x + 35;
+        const prevBladeX = prevX + 35;
+        const rightEdge = spanOffsetX + spanWidth - 2;
+        const topY = boxOffsetY;
+
+        if (bins && bladeX > spanOffsetX && prevBladeX < rightEdge + 4) {
+          const sampleBin = clampVal(Math.floor(bladeX - spanOffsetX), 0, bins - 1);
+          const localH = heights[sampleBin];
+          if (localH > 0.05) {
+            s.targetPile = Math.min(28, s.targetPile + localH * (bladeX - prevBladeX) * 0.065);
+          }
+          const clearTo = Math.min(bins - 1, Math.floor(bladeX - spanOffsetX - 2));
+          const clearFrom = Math.max(0, Math.floor(prevBladeX - spanOffsetX - 4));
+          for (let i = clearFrom; i <= clearTo; i++) {
+            const h = heights[i];
+            if (h > 0.05) {
+              heights[i] = 0;
+              if (Math.random() < 0.14) {
+                spawnDrop(bladeX + 2 + Math.random() * 6, topY - Math.min(h, 10), 26 + Math.random() * 42, -22 - Math.random() * 30, 2.1, 0.7);
+              }
+            }
+          }
+        }
+
+        s.pile += (s.targetPile - s.pile) * Math.min(1, dt * 14);
+
+        if (bladeX >= rightEdge && s.pile > 0.35) {
+          const spill = Math.min(s.pile, 46 * dt + 0.9);
+          s.pile = Math.max(0, s.pile - spill);
+          s.targetPile = s.pile;
+          const count = Math.max(1, Math.ceil(spill * 1.1));
+          for (let i = 0; i < count; i++) {
+            spawnDrop(rightEdge + 4 + Math.random() * 10, topY - 2 - Math.random() * Math.max(5, s.pile * 0.6), 34 + Math.random() * 54, -6 + Math.random() * 42, 2.2, 0.75);
+          }
+        }
+
+        if (s.x > spanOffsetX + spanWidth + 74) {
+          plow = null;
+          notifyState();
+        }
+      }
+
+      function step(dt) {
+        elapsed += dt;
+        const topY = boxOffsetY;
+        frostAlpha += (1 - frostAlpha) * Math.min(1, dt * 1.4);
+        if (Math.random() < dt * 0.25) windTarget = (Math.random() - 0.5) * 14;
+        wind += (windTarget - wind) * Math.min(1, dt * 0.7);
+
+        if (spanWidth > 0) {
+          const minX = spanOffsetX, maxX = spanOffsetX + spanWidth;
+          for (let i = 0; i < flakes.length; i++) {
+            const f = flakes[i];
+            const sway = Math.sin(elapsed * f.swayFreq + f.phase) * f.swayAmp;
+            f.x += (wind + sway) * dt;
+            f.y += f.vy * dt;
+            if (bins && f.x >= minX + 2 && f.x <= maxX - 2) {
+              const lx = f.x - minX, bin = clampVal(Math.floor(lx), 0, bins - 1);
+              if (f.y >= topY - heights[bin] && f.y <= topY + 6) {
+                if (!plow || f.x > plow.x + 38) deposit(lx, f.deposit);
+                flakes[i] = createFlake(false); continue;
+              }
+            }
+            if (f.y > topY + 6 || f.x < minX - 16 || f.x > maxX + 16) flakes[i] = createFlake(false);
+          }
+          if (bins) relaxHeights();
+        }
+
+        if (plow) updatePlow(dt);
+
+        const grav = 480;
+        const drag = Math.pow(0.55, dt);
+        const maxY = Math.max(canvasH, topY + BELOW_H);
+        for (let i = dropCount - 1; i >= 0; i--) {
+          dAge[i] += dt;
+          if (dAge[i] >= dLife[i] || dY[i] > maxY) {
+            const last = --dropCount;
+            if (i !== last) {
+              dX[i] = dX[last]; dY[i] = dY[last]; dVx[i] = dVx[last]; dVy[i] = dVy[last];
+              dR[i] = dR[last]; dAge[i] = dAge[last]; dLife[i] = dLife[last];
+            }
+            continue;
+          }
+          dVy[i] += grav * dt;
+          dVx[i] *= drag;
+          dX[i] += dVx[i] * dt;
+          dY[i] += dVy[i] * dt;
+        }
+      }
+
+      function drawSnowBank() {
+        if (!bins || !hasAccCached || typeof ctx.lineTo !== 'function') return;
+        const left = spanOffsetX, top = boxOffsetY, width = spanWidth;
+        const clipLeft = plow ? (plow.x + 35) : 0;
+
+        ctx.save();
+        if (clipLeft > left) {
+          ctx.beginPath();
+          ctx.rect(clipLeft, 0, canvasW - clipLeft, top + 6);
+          ctx.clip();
+        }
+
+        const smoothH = i => (i <= 0 || i >= bins - 1)
+          ? heights[i]
+          : (heights[i - 1] * 0.2 + heights[i] * 0.6 + heights[i + 1] * 0.2);
+
+        ctx.fillStyle = grads.snow || '#edf5fc';
+        ctx.beginPath();
+        let inRun = false;
+        for (let i = 0; i < bins; i++) {
+          const h = smoothH(i);
+          const x = left + i;
+          if (h > 0.06) {
+            if (!inRun) { ctx.moveTo(x - 0.5, top + 0.3); inRun = true; }
+            ctx.lineTo(x, top - h);
+          } else if (inRun) {
+            ctx.lineTo(x + 0.5, top + 0.3);
+            ctx.closePath();
+            inRun = false;
+          }
+        }
+        if (inRun) { ctx.lineTo(left + width, top + 0.3); ctx.closePath(); }
+        ctx.fill();
+
+        if (typeof ctx.stroke === 'function') {
+          ctx.strokeStyle = 'rgba(255, 255, 255, 0.86)';
+          ctx.lineWidth = 0.95;
+          ctx.lineJoin = 'round';
+          ctx.lineCap = 'round';
+          ctx.beginPath();
+          let inCrust = false;
+          for (let i = 1; i < bins - 1; i++) {
+            const h = smoothH(i);
+            const x = left + i;
+            if (h > 0.35) {
+              if (!inCrust) { ctx.moveTo(x, top - h + 0.35); inCrust = true; }
+              else ctx.lineTo(x, top - h + 0.35);
+            } else if (inCrust) {
+              inCrust = false;
+            }
+          }
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+
+      function drawPlow() {
+        const s = plow;
+        if (!s || typeof ctx.arc !== 'function') return;
+        const y = boxOffsetY, rightEnd = spanOffsetX + spanWidth;
+        const fadeIn = clampVal((s.x - (spanOffsetX - 52)) / 28, 0, 1);
+        const fadeOut = s.x > rightEnd - 6 ? clampVal(1 - (s.x - (rightEnd - 6)) / 64, 0, 1) : 1;
+
+        ctx.save();
+        ctx.globalAlpha = fadeIn * fadeOut;
+        ctx.translate(s.x, y);
+        if (s.pile > 0.5) {
+          const mh = clampVal(6 + s.pile * 0.78, 6, 26);
+          const mw = clampVal(12 + s.pile * 1.05, 12, 34);
+          ctx.beginPath();
+          ctx.moveTo(31, 1);
+          ctx.quadraticCurveTo(34 + mw * 0.35, -mh * 1.18, 32 + mw, 1);
+          ctx.closePath();
+          ctx.fillStyle = grads.plowSnow || '#edf6ff';
+          ctx.fill();
+        }
+        if (plowBitmap) ctx.drawImage(plowBitmap, -39, -39, 78, 44);
+        const pulse = 0.45 + 0.55 * Math.sin(elapsed * 14);
+        ctx.fillStyle = `rgba(255, 152, 38, ${pulse.toFixed(2)})`;
+        ctx.beginPath(); ctx.arc(4.5, -35.5, 2.6, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = `rgba(255, 196, 92, ${(pulse * 0.3).toFixed(2)})`;
+        ctx.beginPath(); ctx.arc(4.5, -35.5, 6.0, 0, Math.PI * 2); ctx.fill();
+        const cos = Math.cos(s.wheelRot) * 2.2, sin = Math.sin(s.wheelRot) * 2.2;
+        for (let k = 0; k < 2; k++) {
+          const wx = k === 0 ? -20 : 8, wy = -4.8;
+          ctx.fillStyle = '#0f172a'; ctx.beginPath(); ctx.arc(wx, wy, 5.6, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#cbd5e1'; ctx.beginPath(); ctx.arc(wx, wy, 2.5, 0, Math.PI * 2); ctx.fill();
+          ctx.strokeStyle = '#475569'; ctx.lineWidth = 1.1; ctx.beginPath();
+          ctx.moveTo(wx - cos, wy - sin); ctx.lineTo(wx + cos, wy + sin);
+          ctx.moveTo(wx + sin, wy - cos); ctx.lineTo(wx - sin, wy + cos);
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+
+      function draw() {
+        if (!ctx || !canvasW || !canvasH) return;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, canvasW, canvasH);
+        if (!active || suspended) return;
+
+        if (frostBitmap && frostAlpha > 0.02 && boxW > 0 && boxH > 0) {
+          ctx.globalAlpha = frostAlpha;
+          ctx.drawImage(frostBitmap, boxOffsetX, boxOffsetY, boxW, boxH);
+          ctx.globalAlpha = 1;
+        }
+        drawSnowBank();
+        drawPlow();
+
+        if (!reduced) {
+          if (typeof ctx.arc === 'function') {
+            ctx.fillStyle = '#eef6ff';
+            for (let i = 0; i < flakes.length; i++) {
+              const f = flakes[i];
+              const alpha = f.alpha * (f.y < 28 ? f.y / 28 : 1);
+              if (alpha <= 0.02) continue;
+              ctx.globalAlpha = alpha;
+              ctx.beginPath();
+              ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          }
+          for (let i = 0; i < dropCount; i++) {
+            ctx.globalAlpha = (1 - dAge[i] / dLife[i]) * 0.92;
+            const s = dR[i] * 2.2;
+            ctx.drawImage(flakeSprite, dX[i] - s * 0.5, dY[i] - s * 0.5, s, s);
+          }
+          ctx.globalAlpha = 1;
+        }
+      }
+
+      const scope = typeof self !== 'undefined' ? self : (typeof window !== 'undefined' ? window : globalThis);
+      const scheduleFrame = typeof scope.requestAnimationFrame === 'function'
+        ? (fn => scope.requestAnimationFrame(fn))
+        : (fn => scope.setTimeout(() => fn(performance.now()), 16));
+      const cancelFrame = typeof scope.cancelAnimationFrame === 'function'
+        ? (id => scope.cancelAnimationFrame(id))
+        : (id => scope.clearTimeout(id));
+
+      function tick(now) {
+        raf = 0;
+        if (suspended || !active || spanWidth <= 0) return;
+        const highFps = !!plow || dropCount > 0;
+        if (!highFps && lastDrawAt && now - lastDrawAt < 32) {
+          raf = scheduleFrame(tick);
+          return;
+        }
+        const dt = Math.min(0.05, Math.max(0.001, (now - lastTime) / 1000));
+        lastTime = now;
+        lastDrawAt = now;
+        step(dt);
+        draw();
+        raf = scheduleFrame(tick);
+      }
+
+      function startLoop() {
+        if (raf || suspended || !active || spanWidth <= 0) return;
+        lastTime = performance.now();
+        lastDrawAt = 0;
+        if (reduced) { draw(); return; }
+        raf = scheduleFrame(tick);
+      }
+
+      function stopLoop() {
+        if (raf) cancelFrame(raf);
+        raf = 0;
+      }
+
+      return {
+        handle(msg) {
+          switch (msg.type) {
+            case 'init':
+              reduced = !!msg.reduced;
+              break;
+            case 'bitmap':
+              if (msg.name === 'plow') plowBitmap = msg.bitmap;
+              break;
+            case 'mode': {
+              const nextActive = msg.mode === 'winter';
+              const changed = nextActive !== active;
+              active = nextActive;
+              if (!active) {
+                stopLoop();
+                flakes = []; dropCount = 0; plow = null;
+                heights = new Float32Array(0); bins = 0;
+                if (ctx && canvasW && canvasH) { ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, canvasW, canvasH); }
+                notifyState();
+              } else if (changed && spanWidth > 0) {
+                flakes = []; dropCount = 0; plow = null; frostAlpha = 0;
+                bins = Math.max(16, Math.ceil(spanWidth));
+                heights = new Float32Array(bins);
+                buildCapProfile();
+                resetSnow();
+                seedFlakes();
+                buildGradients();
+                notifyState();
+                if (!suspended) startLoop();
+              }
+              break;
+            }
+            case 'resize': {
+              const prevBoxOffsetY = boxOffsetY;
+              const prevBoxW = boxW, prevBoxH = boxH, prevRKey = boxRadii.join(',');
+              const prevBoxBorder = boxBorder, prevCornerK = cornerK;
+              spanWidth = msg.spanWidth;
+              if (msg.spanOffsetX !== undefined) spanOffsetX = msg.spanOffsetX;
+              if (msg.boxW) {
+                boxOffsetX = msg.boxOffsetX !== undefined ? msg.boxOffsetX : PAD_X;
+                boxOffsetY = msg.boxOffsetY !== undefined ? msg.boxOffsetY : BAND_H;
+                boxW = msg.boxW;
+                boxH = msg.boxH;
+                if (Array.isArray(msg.boxRadii)) boxRadii = msg.boxRadii;
+                if (msg.boxBorder !== undefined) boxBorder = msg.boxBorder;
+                if (msg.cornerK !== undefined) cornerK = msg.cornerK;
+              }
+              canvasW = msg.width;
+              canvasH = msg.height;
+              dpr = msg.dpr;
+              const pw = Math.max(1, Math.round(canvasW * dpr));
+              const ph = Math.max(1, Math.round(canvasH * dpr));
+              if (canvas.width !== pw || canvas.height !== ph || Math.abs(prevBoxOffsetY - boxOffsetY) > 0.1) {
+                if (canvas.width !== pw || canvas.height !== ph) {
+                  canvas.width = pw;
+                  canvas.height = ph;
+                }
+                buildGradients();
+              }
+              if (boxW > 0 && (!frostBitmap || Math.abs(prevBoxW - boxW) > 0.5 || Math.abs(prevBoxH - boxH) > 0.5 || prevRKey !== boxRadii.join(',') || Math.abs(prevBoxBorder - boxBorder) > 0.1 || Math.abs(prevCornerK - cornerK) > 0.05)) {
+                buildFrostBitmap();
+              }
+              const nextBins = Math.max(16, Math.ceil(spanWidth));
+              if (!heights.length || msg.reseed) {
+                bins = nextBins;
+                heights = new Float32Array(nextBins);
+                buildCapProfile();
+                if (active) resetSnow();
+              } else if (nextBins !== bins) {
+                const resampled = new Float32Array(nextBins);
+                for (let i = 0; i < nextBins; i++) resampled[i] = heights[Math.min(bins - 1, Math.floor((i / nextBins) * bins))];
+                bins = nextBins; heights = resampled;
+                buildCapProfile();
+              }
+              if (active && (!flakes.length || msg.reseed)) seedFlakes();
+              notifyState();
+              if (!suspended && active) startLoop();
+              break;
+            }
+            case 'suspend':
+              suspended = !!msg.value;
+              if (suspended) {
+                stopLoop();
+                if (msg.clearVisual && ctx && canvasW && canvasH) {
+                  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                  ctx.clearRect(0, 0, canvasW, canvasH);
+                }
+              } else if (active && spanWidth > 0) {
+                startLoop();
+              }
+              break;
+            case 'hit': {
+              if (!active || suspended || reduced || spanWidth <= 0 || !bins) break;
+              const lx = clampVal(msg.x, 0.05, 0.95) * spanWidth;
+              const cx = spanOffsetX + lx;
+              const bin = clampVal(Math.floor(lx), 0, bins - 1);
+              const h = heights[bin] || 0;
+              if (h > 1.2) {
+                heights[bin] = Math.max(0, h - 0.18);
+                relaxSteps = 2;
+                spawnDrop(cx + (Math.random() - 0.5) * 6, boxOffsetY - h, (Math.random() - 0.5) * 20, -16 - Math.random() * 14, 1.5, 0.5);
+              }
+              break;
+            }
+            case 'clearAction': {
+              if (!active || suspended || spanWidth <= 0 || plow) break;
+              if (reduced) { heights.fill(0); draw(); notifyState(); break; }
+              plow = { x: spanOffsetX - 52, speed: clampVal(spanWidth * 0.16, 88, 128), pile: 0, targetPile: 0, wheelRot: 0 };
+              notifyState();
+              startLoop();
+              break;
+            }
+            case 'send': {
+              if (!active || suspended || spanWidth <= 0 || !bins) break;
+              if (reduced) { heights.fill(0); draw(); notifyState(); break; }
+              const topY = boxOffsetY;
+              const minSpacing = Math.max(8, spanWidth / 48);
+              let lastDropX = -999;
+              for (let i = 0; i < bins; i++) {
+                const h = heights[i];
+                if (h > 0.35 && (i - lastDropX) >= minSpacing) {
+                  lastDropX = i;
+                  const cx = spanOffsetX + i;
+                  const chunks = h > 5.5 ? 2 : 1;
+                  for (let c = 0; c < chunks; c++) {
+                    const cy = topY - (h * (c + 0.45)) / chunks;
+                    const r = clampVal(1.8 + h * 0.16 + Math.random() * 1.1, 1.8, 4.0);
+                    spawnDrop(cx + (Math.random() - 0.5) * 4, cy, (Math.random() - 0.5) * 18, 22 + Math.random() * 52, r, 0.65 + Math.random() * 0.4);
+                  }
+                }
+                heights[i] = 0;
+              }
+              notifyState();
+              startLoop();
+              break;
+            }
+            case 'step':
+              step(msg.dt || 0.016);
+              draw();
+              break;
+            case 'destroy':
+              stopLoop();
+              break;
+          }
+        },
+      };
+    }
+
+    /* Main-thread coordinator: owns ONLY DOM layout observation, host-modal layering/suspension,
+       hover Clear button, Config-UI suspension ref-count, and thin IPC to the OffscreenCanvas Worker. */
+    class TypingWinterSnow {
+      constructor(root, reduced) {
+        this.root = root;
+        this.reduced = reduced;
+        this.destroyed = false;
+        this.active = false;
+        this.editor = null;
+        this.cachedEditor = null;
+        this.container = null;
+        this.cachedRadius = 16;
+        this.cachedRadii = [16, 16, 16, 16];
+        this.cachedBorder = 0;
+        this.cachedCornerK = 1;
+        this.resumeTimer = 0;
+        this.watchTimer = 0;
+        this.bandHeight = 104;
+        this.padX = 64;
+        this.belowHeight = 116;
+        this.box = null;
+        this.canvasRect = { left: 0, top: 0, width: 0, height: 0 };
+        this.canvasShown = false;
+        this.hasAcc = false;
+        this.engineBusy = false;
+        this.suspendLocks = new Set();
+        this.pointer = { x: -999, y: -999, active: false };
+        this.btnHovered = false;
+        this.btnVisible = false;
+        this.btnWidth = 46;
+        this.dpr = Math.min(2, Math.round(window.devicePixelRatio || 1));
+        this.ro = null;
+        this.modalObserver = null;
+
+        // Mount independent GPU canvas layer on document.body at z-index 10:
+        // right above DSH's composer seat (z-index 9) and cleanly BELOW every DSH popup,
+        // dropdown menu (100), sidebar drawer (70..71), Settings modal (1000), and toast (1100).
+        this.canvas = document.createElement('canvas');
+        this.canvas.className = 'wtt-snow-canvas';
+        this.canvas.setAttribute('aria-hidden', 'true');
+        this.canvas.style.cssText = 'position:fixed;left:0;top:0;width:0;height:0;display:none;z-index:10;pointer-events:none;contain:strict;will-change:transform;';
+        (document.body || root).appendChild(this.canvas);
+
+        this.worker = null;
+        this.workerUrl = null;
+        this.localEngine = null;
+        this.initEngine();
+        this.loadPlowBitmap();
+
+        // Hover-reveal text-only button directly on document.body at z-index 11 (above snow, below all DSH menus/modals).
+        this.clearBtn = document.createElement('button');
+        this.clearBtn.type = 'button';
+        this.clearBtn.className = 'wtt-snow-clear-btn';
+        this.clearBtn.addEventListener('pointerenter', () => { this.btnHovered = true; this.syncClearButtonVisibility(); });
+        this.clearBtn.addEventListener('pointerleave', () => { this.btnHovered = false; this.syncClearButtonVisibility(); });
+        this.clearBtn.addEventListener('click', event => {
+          event.preventDefault();
+          event.stopPropagation();
+          this.triggerClearAction();
+        });
+        (document.body || root).appendChild(this.clearBtn);
+
+        this.onResize = () => { if (this.active && !this.isSuspended()) this.scheduleResume(80, true); };
+        this.onPointerMove = this.onPointerMove.bind(this);
+        this.onPointerLeave = () => { this.pointer.active = false; this.syncClearButtonVisibility(); };
+        this.onClick = this.onClick.bind(this);
+        this.onFocusIn = event => {
+          if (!this.active || this.isSuspended()) return;
+          const target = event.target;
+          if (target && isEditor(target) && target !== this.editor) {
+            this.editor = target;
+            this.scheduleResume(100, true);
+          }
+        };
+        this.onBlur = () => {
+          this.pointer.active = false;
+          this.btnHovered = false;
+          this.syncClearButtonVisibility();
+          this.suspend('blur', false);
+        };
+        this.onFocus = () => {
+          this.resume('blur', 140);
+        };
+        this.onHide = () => {
+          if (document.hidden) this.suspend('hidden', false);
+          else this.resume('hidden', 140);
+        };
+        this.sync = () => this.syncState();
+
+        document.addEventListener('visibilitychange', this.onHide);
+        window.addEventListener('blur', this.onBlur);
+        window.addEventListener('focus', this.onFocus);
+        window.addEventListener('resize', this.onResize, { passive: true });
+        window.addEventListener('focusin', this.onFocusIn, true);
+        window.addEventListener('pointermove', this.onPointerMove, { passive: true });
+        window.addEventListener('pointerleave', this.onPointerLeave, { passive: true });
+        window.addEventListener('click', this.onClick, true);
+        listeners.add(this.sync);
+        this.observeHostModals();
+        this.syncState();
+      }
+
+      initEngine() {
+        const canWorker = typeof Worker === 'function'
+          && typeof OffscreenCanvas === 'function'
+          && typeof this.canvas.transferControlToOffscreen === 'function'
+          && typeof Blob === 'function'
+          && typeof URL !== 'undefined' && typeof URL.createObjectURL === 'function';
+        if (canWorker) {
+          try {
+            const offscreen = this.canvas.transferControlToOffscreen();
+            const workerSrc = 'const createWinterEngine = ' + createWinterEngine.toString() + ';\n' +
+              'let engine = null;\n' +
+              'self.onmessage = e => {\n' +
+              '  const d = e.data;\n' +
+              '  if (d.type === "canvas") {\n' +
+              '    engine = createWinterEngine(d.canvas, (w, h) => new OffscreenCanvas(w, h), st => self.postMessage(st));\n' +
+              '    engine.handle({ type: "init", reduced: d.reduced });\n' +
+              '    return;\n' +
+              '  }\n' +
+              '  if (engine) engine.handle(d);\n' +
+              '};';
+            this.workerUrl = URL.createObjectURL(new Blob([workerSrc], { type: 'text/javascript' }));
+            this.worker = new Worker(this.workerUrl);
+            this.worker.onmessage = e => {
+              if (!e.data) return;
+              this.hasAcc = !!e.data.hasAcc;
+              this.engineBusy = !!e.data.busy;
+              this.syncClearButtonVisibility();
+            };
+            this.worker.postMessage({ type: 'canvas', canvas: offscreen, reduced: this.reduced }, [offscreen]);
+            return;
+          } catch (_) {
+            if (this.worker) { try { this.worker.terminate(); } catch (__) {} this.worker = null; }
+            if (this.workerUrl) { try { URL.revokeObjectURL(this.workerUrl); } catch (__) {} this.workerUrl = null; }
+          }
+        }
+        this.localEngine = createWinterEngine(this.canvas, (w, h) => {
+          const c = document.createElement('canvas'); c.width = w; c.height = h; return c;
+        }, st => {
+          this.hasAcc = !!st.hasAcc;
+          this.engineBusy = !!st.busy;
+          this.syncClearButtonVisibility();
+        });
+        this.localEngine.handle({ type: 'init', reduced: this.reduced });
+      }
+
+      sendToEngine(msg, transfer) {
+        if (this.worker) {
+          if (transfer) this.worker.postMessage(msg, transfer);
+          else this.worker.postMessage(msg);
+        } else if (this.localEngine) {
+          this.localEngine.handle(msg);
+        }
+      }
+
+      loadPlowBitmap() {
+        if (typeof Image !== 'function') return;
+        const img = new Image();
+        img.onload = () => {
+          if (this.destroyed) return;
+          const w = 156, h = 88;
+          if (this.worker && typeof createImageBitmap === 'function') {
+            const off = document.createElement('canvas');
+            off.width = w; off.height = h;
+            const octx = off.getContext('2d');
+            if (octx) {
+              octx.drawImage(img, 0, 0, w, h);
+              createImageBitmap(off).then(bmp => {
+                if (this.destroyed) { bmp.close(); return; }
+                this.sendToEngine({ type: 'bitmap', name: 'plow', bitmap: bmp }, [bmp]);
+              }).catch(() => {});
+            }
+          } else if (this.localEngine) {
+            const off = document.createElement('canvas');
+            off.width = w; off.height = h;
+            const octx = off.getContext('2d');
+            if (octx) { octx.drawImage(img, 0, 0, w, h); this.sendToEngine({ type: 'bitmap', name: 'plow', bitmap: off }); }
+          }
+        };
+        img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(SNOWPLOW_SVG);
+      }
+
+      hasHostModal() {
+        if (this.container && this.container.closest && this.container.closest('[inert]')) return true;
+        if (typeof document === 'undefined' || typeof document.querySelectorAll !== 'function') return false;
+        const modals = document.querySelectorAll('[aria-modal="true"],dialog[open]');
+        for (const el of modals) {
+          if (el.closest && el.closest('.wtt-root')) continue;
+          return true;
+        }
+        return false;
+      }
+
+      syncHostModalState() {
+        if (this.destroyed) return;
+        if (this.hasHostModal()) {
+          if (!this.suspendLocks.has('host-modal')) this.suspend('host-modal', true);
+        } else if (this.suspendLocks.has('host-modal')) {
+          this.resume('host-modal', 120);
+        }
+      }
+
+      observeHostModals() {
+        if (typeof MutationObserver !== 'function' || !document.body) return;
+        this.disconnectModalObserver();
+        this.modalObserver = new MutationObserver(() => this.syncHostModalState());
+        // Watch direct body portals (Settings/Onboarding/Modal overlays) and inert toggles on top-level roots
+        // with zero deep subtree overhead during chat streaming.
+        this.modalObserver.observe(document.body, { childList: true });
+        for (const child of Array.from(document.body.children || [])) {
+          if (child === this.canvas || child === this.clearBtn || child === this.root) continue;
+          this.modalObserver.observe(child, { attributes: true, attributeFilter: ['inert', 'aria-hidden'] });
+        }
+      }
+
+      disconnectModalObserver() {
+        if (this.modalObserver) { this.modalObserver.disconnect(); this.modalObserver = null; }
+      }
+
+      isSuspended() {
+        return this.suspendLocks.size > 0;
+      }
+
+      suspend(reason, hideVisual = true) {
+        this.suspendLocks.add(reason);
+        if (this.resumeTimer) { window.clearTimeout(this.resumeTimer); this.resumeTimer = 0; }
+        if (hideVisual) {
+          this.pointer.active = false;
+          this.btnHovered = false;
+          this.setCanvasVisible(false);
+          this.syncClearButtonVisibility();
+        }
+        this.sendToEngine({ type: 'suspend', value: true, clearVisual: hideVisual });
+      }
+
+      resume(reason, delayMs = 110) {
+        this.suspendLocks.delete(reason);
+        if (this.isSuspended() || !this.active || this.destroyed) return;
+        this.scheduleResume(delayMs, false);
+      }
+
+      isWinterActive() {
+        return !this.destroyed && !!config.bottomEnabled && config.bottomPreset === 'winter';
+      }
+
+      setCanvasVisible(show) {
+        if (show === this.canvasShown) return;
+        this.canvasShown = show;
+        this.canvas.style.display = show ? 'block' : 'none';
+      }
+
+      disconnectObserver() {
+        if (this.ro) { this.ro.disconnect(); this.ro = null; }
+      }
+
+      observeContainer(el) {
+        if (typeof ResizeObserver !== 'function') return;
+        this.disconnectObserver();
+        if (!el) return;
+        this.ro = new ResizeObserver(() => {
+          if (this.active && !this.isSuspended() && !this.engineBusy) {
+            this.measureLayout(false);
+          }
+        });
+        this.ro.observe(el);
+        const parent = el.parentElement;
+        if (parent && parent !== el) this.ro.observe(parent);
+        const main = el.closest ? el.closest('main,[role="main"]') : null;
+        if (main && main !== el && main !== parent) this.ro.observe(main);
+      }
+
+      updateButtonCopy() {
+        const copy = texts();
+        const label = copy.clearSnow;
+        this.clearBtn.textContent = label;
+        this.clearBtn.setAttribute('aria-label', copy.clearSnowAria);
+        this.btnWidth = Math.max(46, Array.from(label).length * 12 + 24);
+      }
+
+      syncState() {
+        const nextActive = this.isWinterActive();
+        const changed = nextActive !== this.active;
+        this.updateButtonCopy();
+        if (nextActive) {
+          this.active = true;
+          this.syncHostModalState();
+          if (changed) this.sendToEngine({ type: 'mode', mode: 'winter' });
+          if (!this.isSuspended()) {
+            this.scheduleResume(changed ? 24 : 60, changed);
+          }
+        } else if (this.active) {
+          this.active = false;
+          this.clear();
+        }
+        this.syncClearButtonVisibility();
+      }
+
+      resolveComposerContainer() {
+        let editor = this.editor && this.editor.isConnected ? this.editor : null;
+        if (!editor && typeof document.querySelectorAll === 'function') {
+          const candidates = document.querySelectorAll('textarea,[contenteditable="true"]');
+          for (const el of candidates) {
+            const r = el.getBoundingClientRect();
+            if (r.width >= 120 && r.height >= 18 && r.bottom > 0 && r.top < window.innerHeight) {
+              editor = el; this.editor = el; break;
+            }
+          }
+        }
+        if (!editor) {
+          if (this.container) this.disconnectObserver();
+          this.container = null; this.cachedEditor = null;
+          return null;
+        }
+        if (editor === this.cachedEditor && this.container && this.container.isConnected) return this.container;
+
+        // 1. Prefer DSH's exact visible rounded composer card ([data-composer-card]).
+        let container = editor.closest ? editor.closest('[data-composer-card]') : null;
+        if (!container) {
+          const main = editor.closest ? editor.closest('main,[role="main"]') : null;
+          const paneW = main ? main.getBoundingClientRect().width : window.innerWidth;
+          let cur = editor.parentElement;
+          let best = null;
+          for (let depth = 0; cur && depth < 7; depth++, cur = cur.parentElement) {
+            if (cur === document.body || cur === main) break;
+            const r = cur.getBoundingClientRect();
+            if (r.height > 320 || r.width > paneW * 0.98 || r.width < 160 || r.top < 40) break;
+            const cs = typeof window.getComputedStyle === 'function' ? window.getComputedStyle(cur) : {};
+            const radius = parseFloat(cs.borderTopLeftRadius) || 0;
+            const hasBorder = (parseFloat(cs.borderTopWidth) || 0) > 0 && cs.borderTopStyle !== 'none';
+            const hasBg = cs.backgroundColor && cs.backgroundColor !== 'rgba(0, 0, 0, 0)' && cs.backgroundColor !== 'transparent';
+            if (radius >= 8 && (hasBorder || hasBg)) best = cur;
+            else if (!best && (hasBorder || hasBg)) best = cur;
+          }
+          container = best || (editor.closest && editor.closest('form')) || editor;
+        }
+
+        const cs = typeof window.getComputedStyle === 'function' ? window.getComputedStyle(container) : {};
+        const rTL = parseFloat(cs.borderTopLeftRadius) || 16;
+        const rTR = parseFloat(cs.borderTopRightRadius) || rTL;
+        const rBR = parseFloat(cs.borderBottomRightRadius) || rTL;
+        const rBL = parseFloat(cs.borderBottomLeftRadius) || rTL;
+        const rawBorder = parseFloat(cs.borderTopWidth);
+        const csCorner = ((typeof cs.getPropertyValue === 'function' ? (cs.getPropertyValue('corner-shape') || cs.getPropertyValue('corner-top-right-shape')) : (cs.cornerShape || '')) || '').trim().toLowerCase();
+        let cornerK = 1;
+        const sm = csCorner.match(/superellipse\(\s*([0-9.+-]+)\s*\)/);
+        if (sm) cornerK = clamp(parseFloat(sm[1]) || 1, 0.2, 4);
+        else if (csCorner === 'squircle') cornerK = 2;
+        else if (csCorner === 'bevel') cornerK = 0;
+        else if (typeof CSS !== 'undefined' && typeof CSS.supports === 'function' && CSS.supports('corner-shape', 'superellipse(1.5)') && container.hasAttribute && container.hasAttribute('data-composer-card')) {
+          cornerK = 1.5;
+        }
+        this.cachedEditor = editor;
+        this.container = container;
+        this.cachedRadius = rTL;
+        this.cachedRadii = [rTL, rTR, rBR, rBL];
+        this.cachedBorder = Number.isFinite(rawBorder) ? rawBorder : 0;
+        this.cachedCornerK = cornerK;
+        this.observeContainer(container);
+        return container;
+      }
+
+      measureLayout(forceReseed = false) {
+        if (this.isSuspended()) return false;
+        if (this.hasHostModal()) { this.suspend('host-modal', true); return false; }
+        const container = this.resolveComposerContainer();
+        if (!container) {
+          this.box = null;
+          this.setCanvasVisible(false);
+          this.syncClearButtonVisibility();
+          this.sendToEngine({ type: 'suspend', value: true, clearVisual: false });
+          this.ensureWatcher();
+          return false;
+        }
+        this.stopWatcher();
+
+        const br = container.getBoundingClientRect();
+        if (br.width < 100 || br.height < 16 || br.top > window.innerHeight || br.bottom < 0) {
+          this.box = null;
+          this.setCanvasVisible(false);
+          this.syncClearButtonVisibility();
+          this.sendToEngine({ type: 'suspend', value: true, clearVisual: false });
+          this.ensureWatcher();
+          return false;
+        }
+
+        const radii = this.cachedRadii || [this.cachedRadius, this.cachedRadius, this.cachedRadius, this.cachedRadius];
+        const cornerK = this.cachedCornerK || 1;
+        const maxTopR = Math.max(radii[0], radii[1]);
+        const inset = Math.min(br.width * 0.14, Math.max(Math.round(maxTopR * (cornerK > 1.2 ? 0.72 : 0.92)), 18));
+        const spanLeft = br.left + inset;
+        const spanWidth = Math.max(40, br.width - inset * 2);
+        const nextBox = { left: br.left, top: br.top, width: br.width, height: br.height, inset, spanLeft, spanWidth };
+
+        const prev = this.box;
+        const posChanged = !prev || Math.abs(prev.left - nextBox.left) > 0.5 || Math.abs(prev.top - nextBox.top) > 0.5;
+        const boxSizeChanged = !prev || Math.abs(prev.width - nextBox.width) > 0.5 || Math.abs(prev.height - nextBox.height) > 0.5;
+        this.box = nextBox;
+
+        const vw = Math.max(1, window.innerWidth || 1);
+        const vh = Math.max(1, window.innerHeight || 1);
+        const dpr = Math.min(2, Math.round(window.devicePixelRatio || 1));
+        const cLeft = Math.floor(nextBox.left - this.padX);
+        const cTop = Math.floor(nextBox.top - this.bandHeight);
+        const cWidth = Math.ceil(nextBox.width + this.padX * 2);
+        const belowH = Math.max(this.belowHeight, Math.ceil(nextBox.height + 16));
+        const cHeight = Math.ceil(this.bandHeight + belowH);
+        const boxOffsetX = nextBox.left - cLeft;
+        const boxOffsetY = nextBox.top - cTop;
+        const spanOffsetX = nextBox.spanLeft - cLeft;
+
+        if (posChanged || boxSizeChanged || forceReseed || this.canvasRect.width === 0) {
+          this.canvas.style.transform = `translate3d(${cLeft}px,${cTop}px,0)`;
+          this.canvasRect.left = cLeft;
+          this.canvasRect.top = cTop;
+
+          const btnW = this.btnWidth || 46;
+          const bx = clamp(Math.round(nextBox.spanLeft + nextBox.spanWidth - btnW), 8, Math.max(8, vw - btnW - 8));
+          const by = clamp(Math.round(nextBox.top - 30), 8, Math.max(8, vh - 32));
+          this.clearBtn.style.transform = `translate3d(${bx}px,${by}px,0)`;
+        }
+
+        if (boxSizeChanged || posChanged || Math.abs(this.canvasRect.width - cWidth) > 1 || Math.abs(this.canvasRect.height - cHeight) > 1 || this.dpr !== dpr || forceReseed) {
+          this.dpr = dpr;
+          this.canvasRect.width = cWidth;
+          this.canvasRect.height = cHeight;
+          this.canvas.style.width = cWidth + 'px';
+          this.canvas.style.height = cHeight + 'px';
+          this.sendToEngine({
+            type: 'resize', spanWidth, spanOffsetX, width: cWidth, height: cHeight, dpr,
+            reseed: forceReseed, boxOffsetX, boxOffsetY,
+            boxW: nextBox.width, boxH: nextBox.height, boxRadii: radii,
+            boxBorder: this.cachedBorder != null ? this.cachedBorder : 0,
+            cornerK,
+          });
+        }
+
+        this.setCanvasVisible(true);
+        this.sendToEngine({ type: 'mode', mode: 'winter' });
+        this.sendToEngine({ type: 'suspend', value: false, clearVisual: false });
+        this.syncClearButtonVisibility();
+        return true;
+      }
+
+      ensureWatcher() {
+        if (this.watchTimer || !this.active || this.destroyed || typeof window.setInterval !== 'function') return;
+        this.watchTimer = window.setInterval(() => {
+          if (!this.active || this.destroyed || this.isSuspended()) return;
+          this.measureLayout(false);
+        }, 700);
+      }
+
+      stopWatcher() {
+        if (this.watchTimer && typeof window.clearInterval === 'function') { window.clearInterval(this.watchTimer); this.watchTimer = 0; }
+      }
+
+      scheduleResume(delayMs = 110, forceReseed = false) {
+        if (this.resumeTimer) window.clearTimeout(this.resumeTimer);
+        this.resumeTimer = window.setTimeout(() => {
+          this.resumeTimer = 0;
+          if (!this.active || this.destroyed || this.isSuspended()) return;
+          this.measureLayout(forceReseed);
+        }, delayMs);
+      }
+
+      syncClearButtonVisibility() {
+        const box = this.box;
+        const hoveringBox = this.pointer.active && !this.isSuspended() && box
+          && this.pointer.x >= box.left - 6 && this.pointer.x <= box.left + box.width + 6
+          && this.pointer.y >= box.top - 52 && this.pointer.y <= box.top + box.height;
+        const show = this.active && !this.isSuspended() && !!box && this.canvasShown && !this.engineBusy && this.hasAcc && (hoveringBox || this.btnHovered);
+        if (show !== this.btnVisible) {
+          this.btnVisible = show;
+          if (this.clearBtn.classList) this.clearBtn.classList.toggle('visible', show);
+        }
+      }
+
+      hit(x, editor) {
+        if (!this.active || this.isSuspended() || this.reduced) return;
+        if (editor && editor !== this.editor) {
+          this.editor = editor;
+          this.measureLayout(false);
+        }
+        if (!this.box) return;
+        this.sendToEngine({ type: 'hit', x });
+      }
+
+      previewBurst() {
+        if (!this.isWinterActive() || this.isSuspended()) return;
+        if (!this.box) this.measureLayout(false);
+        if (!this.box) return;
+        this.triggerClearAction();
+      }
+
+      triggerClearAction() {
+        if (!this.active || this.isSuspended() || !this.box) return;
+        this.btnHovered = false;
+        this.syncClearButtonVisibility();
+        this.sendToEngine({ type: 'clearAction' });
+      }
+
+      onSend() {
+        if (!this.active || this.isSuspended() || !this.box) return;
+        this.sendToEngine({ type: 'send' });
+      }
+
+      onPointerMove(event) {
+        if (!this.active || this.isSuspended()) return;
+        const target = event.target;
+        // If pointer is inside a floating DSH dialog, menu, or autocomplete listbox above the composer,
+        // do not reveal the snow clear button.
+        if (target && target.closest && target !== this.clearBtn && !this.clearBtn.contains(target)) {
+          const floating = target.closest('[role="dialog"],[role="menu"],[role="listbox"],[aria-modal="true"]');
+          if (floating && (!this.container || !this.container.contains(floating))) {
+            this.pointer.active = false;
+            this.syncClearButtonVisibility();
+            return;
+          }
+        }
+        this.pointer.x = event.clientX;
+        this.pointer.y = event.clientY;
+        this.pointer.active = true;
+        this.syncClearButtonVisibility();
+      }
+
+      onClick(event) {
+        if (!this.active || this.isSuspended() || !this.box) return;
+        const target = event.target;
+        if (!this.container || !target || !target.closest) return;
+        const btn = target.closest('button');
+        if (!btn || btn === this.clearBtn || (btn.classList && btn.classList.contains('wtt-trigger'))) return;
+        if (!this.container.contains(btn)) return;
+        const label = ((btn.getAttribute('aria-label') || '') + ' ' + (btn.getAttribute('title') || '') + ' ' + (btn.textContent || '')).trim();
+        if (btn.type === 'submit' || /^(发送|send)\b/i.test(label) || /发送|send/i.test(btn.getAttribute('aria-label') || '')) {
+          this.onSend();
+        }
+      }
+
+      clear() {
+        if (this.resumeTimer) { window.clearTimeout(this.resumeTimer); this.resumeTimer = 0; }
+        this.stopWatcher();
+        this.disconnectObserver();
+        this.sendToEngine({ type: 'mode', mode: null });
+        this.box = null;
+        this.cachedEditor = null;
+        this.container = null;
+        this.hasAcc = false;
+        this.engineBusy = false;
+        this.btnHovered = false;
+        this.btnVisible = false;
+        if (this.clearBtn.classList) this.clearBtn.classList.remove('visible');
+        this.setCanvasVisible(false);
+      }
+
+      destroy() {
+        this.destroyed = true;
+        this.active = false;
+        this.clear();
+        this.disconnectModalObserver();
+        this.sendToEngine({ type: 'destroy' });
+        if (this.worker) { try { this.worker.terminate(); } catch (_) {} this.worker = null; }
+        if (this.workerUrl) { try { URL.revokeObjectURL(this.workerUrl); } catch (_) {} this.workerUrl = null; }
+        listeners.delete(this.sync);
+        document.removeEventListener('visibilitychange', this.onHide);
+        window.removeEventListener('blur', this.onBlur);
+        window.removeEventListener('focus', this.onFocus);
+        window.removeEventListener('resize', this.onResize);
+        window.removeEventListener('focusin', this.onFocusIn, true);
+        window.removeEventListener('pointermove', this.onPointerMove);
+        window.removeEventListener('pointerleave', this.onPointerLeave);
+        window.removeEventListener('click', this.onClick, true);
+        this.clearBtn.remove();
+        this.canvas.remove();
+      }
+    }
+    let winterSnowOverlay = null;
+
 
 
     /* ---------- effects ---------- */
@@ -1147,8 +2627,27 @@ window.__ModuleLoader__.load({
         '--wtt-cookie-end:translate(' + dx + 'px,-' + rise + 'px) rotate(' + angle + 'deg) scale(.8);animation:wtt-cookie-float 680ms ease-out both;');
     }
 
+    const SNOWFLAKE_IMAGE = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#e8f5ff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4.93 6.5l14.14 11M19.07 6.5L4.93 17.5M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5M4.5 9.5L7 12l-2.5 2.5M19.5 9.5L17 12l2.5 2.5"/></svg>') + '")';
+    let lastSnowflakeAt = -Infinity;
+    function burstSnowflakes(n, point, scale) {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const now = performance.now();
+      if (now - lastSnowflakeAt < 110) return;
+      lastSnowflakeAt = now;
+      const count = n >= 15 ? 2 : 1;
+      for (let i = 0; i < count; i++) {
+        const size = (13 + Math.random() * 6) * scale;
+        const dx = (Math.random() - .5) * 42, rise = 24 + Math.random() * 22;
+        const angle = (Math.random() - .5) * 90;
+        make('wtt-spark wtt-snowflake', 'left:' + (point.x - size / 2) + 'px;top:' + (point.y - size) + 'px;width:' + size + 'px;height:' + size + 'px;background-image:' + SNOWFLAKE_IMAGE + ';' +
+          '--wtt-cookie-start:translate(0,0) scale(.55) rotate(0deg);--wtt-cookie-peak:translate(' + (dx * .35) + 'px,-10px) scale(1) rotate(' + (angle * .5) + 'deg);' +
+          '--wtt-cookie-end:translate(' + dx + 'px,-' + rise + 'px) rotate(' + angle + 'deg) scale(.7);animation:wtt-cookie-float ' + Math.round(680 + Math.random() * 240) + 'ms ease-out ' + (i * 40) + 'ms both;');
+      }
+    }
+
     const BURSTS = {
       hearts: burstHearts,
+      snowflakes: burstSnowflakes,
       particles: burstParticles,
       fireworks: burstFireworks,
       magic: burstMagic,
@@ -1194,6 +2693,7 @@ window.__ModuleLoader__.load({
     /* ---------- overlay ---------- */
 
     function comboInk(n) {
+      if (sceneId('combo') === 'winter') return n >= 25 ? '#ffffff' : n >= 10 ? '#bfe6ff' : '#8ed0ff';
       if (sceneId('combo') === 'flow') return n >= 25 ? '#d4b8ff' : n >= 10 ? '#baa9ff' : '#8fe6ff';
       if (sceneId('combo') === 'matrix') return n >= 25 ? '#e2c68d' : n >= 10 ? '#b7abea' : '#83d6bd';
       if (n >= 40) return '#ff5b3a';
@@ -1457,7 +2957,7 @@ window.__ModuleLoader__.load({
       play(scene, keyX = .5, preview = false, keyCode = null) {
         if (this.disposed || !config.soundEnabled || document.hidden) return;
         const now = performance.now();
-        const isPiano = !['whale', 'whaleGirl', 'matrix', 'flow'].includes(scene);
+        const isPiano = !['whale', 'whaleGirl', 'matrix', 'flow', 'winter'].includes(scene);
         if (!isPiano && now - this.lastAt < 28) return;
         try {
           const ctx = this.ensureContext();
@@ -1497,6 +2997,12 @@ window.__ModuleLoader__.load({
             this.tone(voice, 'sine', 260 * vary, 480 * vary, .065, .018, .008);
           } else if (scene === 'matrix') {
             this.keyboard(voice, keyX, keyCode);
+          } else if (scene === 'winter') {
+            // Crisp crystalline celesta chime for snowfall typing.
+            const notes = [1046.5, 1174.66, 1318.51, 1567.98, 1760];
+            const note = notes[Math.min(notes.length - 1, Math.floor(clamp(keyX, 0, 1) * notes.length))];
+            this.tone(voice, 'sine', note * vary, null, .24, .034);
+            this.tone(voice, 'triangle', note * 2, null, .09, .008, .005);
           } else if (scene === 'flow') {
             // A soft arcade laser: biu, with a faint bright overtone.
             this.tone(voice, 'triangle', 1500 * vary, 230 * vary, .10, .042);
@@ -1614,6 +3120,8 @@ window.__ModuleLoader__.load({
         whaleOverlay = this.whale;
         this.whaleGirl = new TypingWhaleGirl(root, this.reduced);
         whaleGirlOverlay = this.whaleGirl;
+        this.winterSnow = new TypingWinterSnow(root, this.reduced);
+        winterSnowOverlay = this.winterSnow;
 
         const box = document.createElement('div');
         box.className = 'wtt-combo';
@@ -1796,6 +3304,8 @@ window.__ModuleLoader__.load({
         window.removeEventListener('keydown', this.onKeyDown, true);
         if (this.whaleGirl) this.whaleGirl.destroy();
         if (whaleGirlOverlay === this.whaleGirl) whaleGirlOverlay = null;
+        if (this.winterSnow) this.winterSnow.destroy();
+        if (winterSnowOverlay === this.winterSnow) winterSnowOverlay = null;
         if (this.girlSprite) this.girlSprite.destroy();
         if (this.whale) this.whale.destroy();
         if (whaleOverlay === this.whale) whaleOverlay = null;
@@ -1922,7 +3432,7 @@ window.__ModuleLoader__.load({
         }
         this.box.className = 'wtt-combo' + (girl ? ' wtt-combo-whaleGirl' : heat ? ' wtt-combo-heat' : cute ? ' wtt-combo-cute' : water ? ' wtt-combo-deepseek' : '') + (pixelBar ? ' wtt-combo-pixel' : '');
         if (this.comboLabel) this.comboLabel.textContent = 'COMBO';
-        if (!config.combo || this.combo < 2) {
+        if (!config.combo || this.combo < 2 || (config.bottomEnabled && config.bottomPreset === 'winter')) {
           // Combo counting still expires at 1 second; let the original 1.35-second
           // artwork finish its exit rather than cutting off the last 350ms.
           if (config.combo && this.combo === 0 && !this.reduced && ((heat && this.heatAnim) || (cute && this.cuteAnim) || (water && this.waterAnim))) return;
@@ -2239,6 +3749,9 @@ window.__ModuleLoader__.load({
         if (event.repeat || event.metaKey || event.ctrlKey || event.altKey || document.hidden) return;
         const editor = event.target;
         if (!isEditor(editor)) return;
+        if (event.key === 'Enter' && !event.shiftKey && !event.isComposing && config.bottomEnabled && config.bottomPreset === 'winter' && this.winterSnow) {
+          this.winterSnow.onSend();
+        }
         const x = physicalKeyX(event.code);
         if (x === null) return;
         this.recordTypingSpeed();
@@ -2247,6 +3760,7 @@ window.__ModuleLoader__.load({
         if (config.bottomPreset === 'buddies') this.pets.hit(x, editor);
         else if (config.bottomPreset === 'whale') this.whale.hit(x, editor);
         else if (config.bottomPreset === 'whaleGirl') this.whaleGirl.hit(x, editor);
+        else if (config.bottomPreset === 'winter') this.winterSnow.hit(x, editor);
         else if (EDGE_PRESETS.includes(config.bottomPreset)) this.spectrum.hit(x, editor);
       }
 
@@ -2319,6 +3833,8 @@ window.__ModuleLoader__.load({
         bubbles: 'M12 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm9 8a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM19 3a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM6 7l1-1m7 9 1-1',
         fireworks: 'M12 2v5m0 10v5M2 12h5m10 0h5M5 5l3.5 3.5m7 7L19 19M5 19l3.5-3.5m7-7L19 5',
         magic: 'm5 20 11-11 3 3L8 23M14 3v3m-1.5-1.5h3M5 7v4m-2-2h4M20 17v4m-2-2h4',
+        winter: 'M12 2v20M4.93 6.5l14.14 11M19.07 6.5L4.93 17.5M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5',
+        snowflakes: 'M12 2v20M4.93 6.5l14.14 11M19.07 6.5L4.93 17.5M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5',
       };
       return h('svg', { viewBox: '0 0 24 24', width: 20, height: 20, fill: 'none',
         stroke: 'currentColor', strokeWidth: 1.5, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true },
@@ -2327,13 +3843,50 @@ window.__ModuleLoader__.load({
 
 
     let themeArtImages = null;
-    function themeArtwork(id, checked) {
-      if (!themeArtImages) {
-        const svgPath = commands => commands.map(c => c[0] === 'C' ? 'C' + c.slice(3).join(' ') + ' ' + c[1] + ' ' + c[2] : c[0] + c.slice(1).join(' ')).join(' ');
-        const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 27 23"><path fill="#4d6bfe" d="' + svgPath(WHALE_OUTLINE) + '"/><path fill="#fff" d="' + svgPath(WHALE_BELLY) + '"/></svg>';
-        themeArtImages = { cat: 'url("' + PET_ATLASES[0] + '")', dog: 'url("' + PET_ATLASES[1] + '")',
-          whale: 'url("data:image/svg+xml,' + encodeURIComponent(svg) + '")' };
+    function dataUriToBlobUrl(uri) {
+      if (typeof atob !== 'function' || typeof Blob !== 'function' || typeof URL === 'undefined' || typeof URL.createObjectURL !== 'function') {
+        return uri;
       }
+      try {
+        const comma = uri.indexOf(',');
+        if (comma === -1) return uri;
+        const meta = uri.slice(5, comma);
+        const isBase64 = meta.endsWith(';base64');
+        const mime = (isBase64 ? meta.slice(0, -7) : meta) || 'application/octet-stream';
+        if (isBase64) {
+          const bin = atob(uri.slice(comma + 1));
+          const bytes = new Uint8Array(bin.length);
+          for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+          return URL.createObjectURL(new Blob([bytes], { type: mime }));
+        }
+        return URL.createObjectURL(new Blob([decodeURIComponent(uri.slice(comma + 1))], { type: mime }));
+      } catch (_) {
+        return uri;
+      }
+    }
+    function ensureThemeArtImages() {
+      if (themeArtImages) return themeArtImages;
+      const svgPath = commands => commands.map(c => c[0] === 'C' ? 'C' + c.slice(3).join(' ') + ' ' + c[1] + ' ' + c[2] : c[0] + c.slice(1).join(' ')).join(' ');
+      const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 27 23"><path fill="#4d6bfe" d="' + svgPath(WHALE_OUTLINE) + '"/><path fill="#fff" d="' + svgPath(WHALE_BELLY) + '"/></svg>';
+      const svgUrl = text => 'url("' + dataUriToBlobUrl('data:image/svg+xml,' + encodeURIComponent(text)) + '")';
+      themeArtImages = {
+        cat: 'url("' + dataUriToBlobUrl(PET_ATLASES[0]) + '")',
+        dog: 'url("' + dataUriToBlobUrl(PET_ATLASES[1]) + '")',
+        girlIdle: 'url("' + dataUriToBlobUrl(WHALE_GIRL_ART.idle) + '")',
+        whale: svgUrl(svg),
+      };
+      return themeArtImages;
+    }
+    if (typeof window !== 'undefined' && typeof Blob === 'function' && typeof URL !== 'undefined' && typeof URL.createObjectURL === 'function') {
+      // Pre-convert large base64 preview images to tiny blob: URLs while idle so first popover open is instant.
+      if (typeof window.requestIdleCallback === 'function') {
+        window.requestIdleCallback(() => { try { ensureThemeArtImages(); } catch (_) {} }, { timeout: 1500 });
+      } else if (typeof window.setTimeout === 'function') {
+        window.setTimeout(() => { try { ensureThemeArtImages(); } catch (_) {} }, 1200);
+      }
+    }
+    function themeArtwork(id, checked) {
+      ensureThemeArtImages();
       let content;
       if (id === 'buddies') content = [
         h('i', { key: 'cat', className: 'wtt-art-pet wtt-art-cat', style: { backgroundImage: themeArtImages.cat } }),
@@ -2344,7 +3897,12 @@ window.__ModuleLoader__.load({
         h('i', { key: 'whale', className: 'wtt-art-whale-shape', style: { backgroundImage: themeArtImages.whale } }),
         ...[0, 1, 2].map(i => h('i', { key: 'bubble' + i, className: 'wtt-art-bubble wtt-art-bubble-' + i })),
       ];
-      else if (id === 'whaleGirl') content = h('i', { className: 'wtt-art-girl', style: { backgroundImage: 'url("' + WHALE_GIRL_ART.idle + '")' } });
+      else if (id === 'whaleGirl') content = h('i', { className: 'wtt-art-girl', style: { backgroundImage: themeArtImages.girlIdle } });
+      else if (id === 'winter') content = [
+        ...[0, 1, 2, 3].map(i => h('i', { key: 'dot' + i, className: 'wtt-art-winter-dot wtt-art-winter-dot-' + i })),
+        h('i', { key: 'drift', className: 'wtt-art-winter-drift' }),
+        h('i', { key: 'bar', className: 'wtt-art-winter-bar' }),
+      ];
       else if (id === 'flow') content = [0, 1, 2].map(i => h('i', { key: i, className: 'wtt-art-star wtt-art-star-' + i }));
       else content = h('span', { className: 'wtt-art-leds' }, [2, 4, 6, 5, 8, 6, 4, 3, 5, 7, 4, 2].map((height, i) =>
         h('i', { key: i, style: { height: height * 6 + 'px', '--wtt-led-color': ['#89dfc6', '#62c9d0', '#8daddd'][i % 3] } })));
@@ -2358,7 +3916,11 @@ window.__ModuleLoader__.load({
       React.useEffect(() => {
         const sync = () => setState(Object.assign({}, config));
         listeners.add(sync);
-        return () => listeners.delete(sync);
+        if (winterSnowOverlay) winterSnowOverlay.suspend('config-ui', true);
+        return () => {
+          listeners.delete(sync);
+          if (winterSnowOverlay) winterSnowOverlay.resume('config-ui', 90);
+        };
       }, []);
       const preview = event => {
         const rect = event.currentTarget.getBoundingClientRect();
@@ -2369,6 +3931,7 @@ window.__ModuleLoader__.load({
           if (state.bottomPreset === 'buddies' && petOverlay) petOverlay.hit(x, null);
           else if (state.bottomPreset === 'whale' && whaleOverlay) whaleOverlay.hit(x, null);
           else if (state.bottomPreset === 'whaleGirl' && whaleGirlOverlay) whaleGirlOverlay.hit(x, null);
+          else if (state.bottomPreset === 'winter' && winterSnowOverlay) winterSnowOverlay.previewBurst();
           else if (EDGE_PRESETS.includes(state.bottomPreset) && spectrumOverlay) spectrumOverlay.hit(x, null);
         }
         if (state.soundEnabled && soundPreview) soundPreview();
@@ -2443,7 +4006,11 @@ window.__ModuleLoader__.load({
       const close = () => setState((prev) => (prev.open ? { open: false, anchor: prev.anchor } : prev));
 
       React.useEffect(() => {
-        if (!state.open) return undefined;
+        if (!state.open) {
+          if (winterSnowOverlay) winterSnowOverlay.resume('popover', 90);
+          return undefined;
+        }
+        if (winterSnowOverlay) winterSnowOverlay.suspend('popover', true);
         const onDown = (event) => {
           const target = event.target;
           if (target && target.closest && (target.closest('.wtt-panel') || target.closest('.wtt-trigger'))) return;
@@ -2457,6 +4024,7 @@ window.__ModuleLoader__.load({
         return () => {
           document.removeEventListener('pointerdown', onDown, true);
           document.removeEventListener('keydown', onKey, true);
+          if (winterSnowOverlay) winterSnowOverlay.resume('popover', 90);
         };
       }, [state.open]);
 
@@ -2472,6 +4040,11 @@ window.__ModuleLoader__.load({
             event.preventDefault();
             event.stopPropagation();
             const rect = event.currentTarget.getBoundingClientRect();
+            const nextOpen = !state.open;
+            if (winterSnowOverlay) {
+              if (nextOpen) winterSnowOverlay.suspend('popover', true);
+              else winterSnowOverlay.resume('popover', 90);
+            }
             setState((prev) => ({ open: !prev.open, anchor: rect }));
           },
         },

@@ -462,7 +462,7 @@ test('settings and popover only expose themes, switches, preview and language', 
     assert.ok(all.some(n => n.props.className === 'wtt-segments'));
     assert.ok(all.some(n => n.props.className === 'wtt-preview'));
     const cards = all.filter(n => n.type === 'button' && (n.props.className || '').startsWith('wtt-theme wtt-theme-'));
-    assert.equal(cards.length, 5); assert.equal(cards[4].props['aria-pressed'], true);
+    assert.equal(cards.length, 6); assert.equal(cards[4].props['aria-pressed'], true);
     cards[1].props.onClick(); assert.equal(t.getConfig().theme, 'whale');
     t.updateConfig({ theme: 'whaleGirl' });
   }
