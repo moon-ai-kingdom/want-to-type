@@ -67,7 +67,7 @@ function setup(saved, audioState) {
     close() { this.state = 'closed'; return Promise.resolve(); }
   };
   let source = fs.readFileSync(path.join(__dirname, '../client.js'), 'utf8');
-  source = source.replace("    return {\n      inject: ['slots'],", "    window.__test = { PIANO_PIECES, TypingWhaleGirl, WhaleGirlSprite, WHALE_GIRL_ART, TypingSound, PetChase, TypingPets, WantToType, physicalKeyX, petBounds, updateConfig, getConfig: () => config, PET_ATLASES, bubbleFlight, emitIn, ConfigControls, effectPalette, fullscreenLook, drawWhaleOutline, selectThemePart, sceneId };\n    return {\n      inject: ['slots'],");
+  source = source.replace("    return {\n      inject: ['slots'],", "    window.__test = { PIANO_PIECES, TypingWhaleGirl, WhaleGirlSprite, WHALE_GIRL_ART, TypingSound, PetChase, TypingPets, WantToType, physicalKeyX, petBounds, updateConfig, getConfig: () => config, PET_ATLASES, bubbleFlight, emitIn, ConfigControls, ComposerButton, THEME_IDS, effectPalette, fullscreenLook, drawWhaleOutline, selectThemePart, sceneId };\n    return {\n      inject: ['slots'],");
   vm.runInNewContext(source, { window, document, navigator: { language: 'zh' }, performance: { now: () => now }, console, Image: class {} });
   return { ...window.__test, audioContexts, window, document, events, rafs, timers, ctx, setNow: n => { now = n; },
     advance(ms) {
@@ -391,30 +391,45 @@ test('new users start with the big fish theme and named themes apply atomically'
   assert.equal(t.getConfig().comboPreset, 'whaleGirl');
   assert.equal(t.getConfig().typingEnabled, true);
   assert.equal(t.getConfig().typingPreset, 'hearts');
-  assert.equal(t.getConfig().fullscreenEnabled, true);
+  assert.equal(t.getConfig().fullscreenEnabled, false);
   t.updateConfig({ theme: 'whale' });
   const c = t.getConfig();
   assert.equal(c.bottomPreset, 'whale'); assert.equal(c.typingPreset, 'bubbles');
   assert.equal(c.typingEnabled, true); assert.equal(c.comboPreset, 'deepseek');
   assert.equal(c.bottomEnabled, true); assert.equal(c.combo, true);
-  assert.equal(c.fullscreenEnabled, true);
+  assert.equal(c.fullscreenEnabled, false);
   t.updateConfig({ theme: 'flow' });
   assert.equal(t.getConfig().bottomPreset, 'flow'); assert.equal(t.getConfig().comboPreset, 'heat');
-  assert.equal(t.getConfig().fullscreenEnabled, true);
+  assert.equal(t.getConfig().fullscreenEnabled, false);
+  // Glow themes default fullscreen off, hide combo, use glowSpeed typing boost, and emit zero caret sparks.
+  const root = t.document.createElement('div');
+  for (const glowId of ['glowOuter', 'glowLine', 'glowPointer', 'glowInner']) {
+    t.updateConfig({ theme: glowId });
+    const gc = t.getConfig();
+    assert.equal(gc.bottomPreset, glowId);
+    assert.equal(gc.typingPreset, 'glowSpeed');
+    assert.equal(gc.combo, false);
+    assert.equal(gc.fullscreenEnabled, false);
+    t.emitIn(root, 10, { x: 100, y: 200 });
+    assert.equal(root.children.length, 0);
+  }
+  // One-time migration defaults legacy fullscreenEnabled:true to false, while explicit post-migration opt-ins survive.
+  assert.equal(setup({ theme: 'whaleGirl', fullscreenEnabled: true }).getConfig().fullscreenEnabled, false);
+  assert.equal(setup({ theme: 'whaleGirl', fullscreenEnabled: true, fullscreenDefaultOffV1: true }).getConfig().fullscreenEnabled, true);
 });
 
 test('layer switches and language preserve the selected theme and survive reload', () => {
   const t = setup(); t.updateConfig({ theme: 'flow' });
   t.updateConfig({ lang: 'en' }); assert.equal(t.getConfig().theme, 'flow');
-  t.updateConfig({ fullscreenEnabled: false });
+  t.updateConfig({ fullscreenEnabled: true });
   assert.equal(t.getConfig().theme, 'flow'); assert.equal(t.getConfig().themeBase, 'flow');
   assert.equal(t.getConfig().bottomPreset, 'flow'); assert.equal(t.getConfig().comboPreset, 'heat');
   const saved = JSON.parse(t.window.localStorage.getItem('dsh.want-to-type.config.v1'));
   const restored = setup(saved).getConfig();
   assert.equal(restored.theme, 'flow'); assert.equal(restored.themeBase, 'flow');
-  assert.equal(restored.lang, 'en'); assert.equal(restored.fullscreenEnabled, false);
+  assert.equal(restored.lang, 'en'); assert.equal(restored.fullscreenEnabled, true);
   t.updateConfig({ theme: t.getConfig().bottomPreset });
-  assert.equal(t.getConfig().theme, 'flow'); assert.equal(t.getConfig().fullscreenEnabled, true);
+  assert.equal(t.getConfig().theme, 'flow'); assert.equal(t.getConfig().fullscreenEnabled, false);
 });
 
 test('existing custom mixes keep every effect and exact matches get recognized', () => {
@@ -457,15 +472,25 @@ test('settings and popover only expose themes, switches, preview and language', 
     const all = nodes(t.ConfigControls({ compact }));
     assert.equal(all.filter(n => n.type === 'details').length, 0);
     assert.equal(all.filter(n => n.props.className === 'wtt-effect-group').length, 0);
+    assert.equal(all.filter(n => n.props.className === 'wtt-theme-section-hint').length, 0);
     assert.equal(all.filter(n => n.props.role === 'switch').length, 5);
     assert.equal(all.filter(n => n.type === 'input' && n.props.type === 'radio').length, 0);
     assert.ok(all.some(n => n.props.className === 'wtt-segments'));
     assert.ok(all.some(n => n.props.className === 'wtt-preview'));
     const cards = all.filter(n => n.type === 'button' && (n.props.className || '').startsWith('wtt-theme wtt-theme-'));
-    assert.equal(cards.length, 10); assert.equal(cards[9].props['aria-pressed'], true);
-    cards[6].props.onClick(); assert.equal(t.getConfig().theme, 'whale');
+    assert.equal(cards.length, 14); assert.equal(cards[13].props['aria-pressed'], true);
+    cards[10].props.onClick(); assert.equal(t.getConfig().theme, 'whale');
+    t.updateConfig({ theme: 'glowOuter' });
+    const glowAll = nodes(t.ConfigControls({ compact }));
+    assert.equal(glowAll.filter(n => n.props.role === 'switch').length, 3);
+    assert.ok(glowAll.some(n => (n.props.className || '').includes('wtt-quick-switches-ambient')));
     t.updateConfig({ theme: 'whaleGirl' });
   }
+  const zhBtn = nodes(t.ComposerButton()).find(n => n.props.className === 'wtt-trigger-label');
+  assert.equal(zhBtn.children[0], '特效设置');
+  t.updateConfig({ lang: 'en' });
+  const enBtn = nodes(t.ComposerButton()).find(n => n.props.className === 'wtt-trigger-label');
+  assert.equal(enBtn.children[0], 'Effects');
 });
 
 
@@ -477,7 +502,7 @@ function typeSpeedKeys(t, p, count, interval = 150) {
 }
 
 test('fullscreen flashes briefly once per sustained fast typing period', () => {
-  const t = setup({ fullscreenEnabled: true, bottomEnabled: false, typingEnabled: false, combo: false });
+  const t = setup({ fullscreenEnabled: true, fullscreenDefaultOffV1: true, bottomEnabled: false, typingEnabled: false, combo: false });
   const p = new t.WantToType({}); p.componentDidMount();
   typeSpeedKeys(t, p, 10); assert.equal(p.fullscreenActive, false);
   typeSpeedKeys(t, p, 1); assert.equal(p.fullscreenActive, true);
@@ -494,7 +519,7 @@ test('fullscreen flashes briefly once per sustained fast typing period', () => {
 });
 
 test('brief bursts and threshold-speed typing do not qualify; paste and repeat do not count', () => {
-  const t = setup({ fullscreenEnabled: true, bottomEnabled: false }), p = new t.WantToType({}); p.componentDidMount();
+  const t = setup({ fullscreenEnabled: true, fullscreenDefaultOffV1: true, bottomEnabled: false }), p = new t.WantToType({}); p.componentDidMount();
   typeSpeedKeys(t, p, 9, 25); t.advance(2100); assert.equal(p.fullscreenActive, false);
   typeSpeedKeys(t, p, 30, 340); assert.equal(p.fullscreenActive, false);
   p.resetTypingSpeed();
@@ -511,9 +536,9 @@ test('brief bursts and threshold-speed typing do not qualify; paste and repeat d
 });
 
 test('speed fullscreen resets on disable, blur, hidden document and unmount', () => {
-  const t = setup({ fullscreenEnabled: true, bottomEnabled: false }), p = new t.WantToType({}); p.componentDidMount();
+  const t = setup({ fullscreenEnabled: true, fullscreenDefaultOffV1: true, bottomEnabled: false }), p = new t.WantToType({}); p.componentDidMount();
   typeSpeedKeys(t, p, 12); assert.equal(p.fullscreenActive, true);
-  t.updateConfig({ theme: 'matrix', bottomEnabled: false });
+  t.updateConfig({ fullscreenScene: 'matrix' });
   assert.equal(p.fullscreenActive, true); assert.ok(p.fullscreenAnim);
   assert.ok(t.effectPalette('particles', 'fullscreen').filter(color => p.vignette.style.boxShadow.includes(color)).length >= 5);
   t.updateConfig({ fullscreenEnabled: false });
@@ -531,10 +556,10 @@ test('speed fullscreen resets on disable, blur, hidden document and unmount', ()
 });
 
 test('fullscreen scene palettes apply immediately, rainbow stays at edges and recoloring does not restart flashes', () => {
-  const t = setup(), p = new t.WantToType({}); p.componentDidMount();
+  const t = setup({ fullscreenEnabled: true, fullscreenDefaultOffV1: true }), p = new t.WantToType({}); p.componentDidMount();
   for (const theme of ['buddies', 'whale', 'matrix', 'flow']) {
     const previous = p.fullscreenAnim;
-    t.updateConfig({ theme }); assert.equal(t.getConfig().fullscreenEnabled, true);
+    t.updateConfig({ fullscreenScene: theme }); assert.equal(t.getConfig().fullscreenEnabled, true);
     if (previous) { assert.equal(p.fullscreenAnim, previous); assert.equal(previous.cancelled, false); }
     p.tierFlash(1);
     assert.equal(p.vignette.style.background, 'transparent');

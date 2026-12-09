@@ -343,3 +343,103 @@ test('nature Worker engine supports light snow, rain drizzle/storm + glass dropl
   }
   eng.handle({ type: 'destroy' });
 });
+
+test('glow shader engine handles missing WebGL gracefully and layout drift tracker realigns after route shift', () => {
+  // Verify createGlowShaderEngine extracts cleanly and falls back without throwing when WebGL is unavailable.
+  const glowStart = CLIENT_SRC.indexOf('function createGlowShaderEngine(');
+  const clsIdx = CLIENT_SRC.indexOf('class TypingWinterSnow', glowStart);
+  const glowSlice = CLIENT_SRC.slice(glowStart, clsIdx);
+  const glowFnCode = glowSlice.slice(0, glowSlice.lastIndexOf('}') + 1);
+  const sandbox = { Math, Float32Array, Object, Number, performance: { now: () => 1000 } };
+  vm.runInNewContext('this.createGlowShaderEngine = ' + glowFnCode + ';', sandbox);
+  let fellBack = false;
+  const noGlCanvas = { width: 800, height: 200, getContext: () => null };
+  const eng = sandbox.createGlowShaderEngine(noGlCanvas, () => { fellBack = true; });
+  assert.equal(eng.ok, false);
+  assert.equal(fellBack, true);
+  eng.handle({ type: 'mode', mode: 'glowOuter' });
+  eng.handle({ type: 'hit', x: 0.5 });
+  eng.handle({ type: 'step', dt: 0.016 });
+  eng.handle({ type: 'destroy' });
+
+  // Verify checkLayoutDrift realigns canvas when composer shifts vertically (Chat -> New Conversation route swap)
+  // without ResizeObserver firing, and switches away from a hidden keep-alive editor.
+  let cardRect = { left: 200, top: 600, width: 720, height: 108, right: 920, bottom: 708 };
+  let oldVisible = true;
+  let newCardRect = { left: 260, top: 340, width: 680, height: 108, right: 940, bottom: 448 };
+  const makeEl = (tag, extra = {}) => Object.assign({
+    tagName: tag.toUpperCase(),
+    style: { cssText: '', display: '', transform: '' },
+    children: [],
+    isConnected: true,
+    classList: { toggle() {}, remove() {}, contains: () => false },
+    setAttribute() {},
+    hasAttribute: name => name === 'data-composer-card',
+    addEventListener() {},
+    removeEventListener() {},
+    getContext: () => createMockCtx({ width: 1, height: 1 }),
+    getBoundingClientRect: () => cardRect,
+    closest: () => null,
+    contains: () => false,
+    appendChild(n) { this.children.push(n); n.parentNode = this; },
+    remove() { this.isConnected = false; },
+  }, extra);
+  const oldCard = makeEl('div', { getBoundingClientRect: () => oldVisible ? cardRect : { left: 0, top: 0, width: 0, height: 0, right: 0, bottom: 0 } });
+  const oldEditor = makeEl('textarea', {
+    parentElement: oldCard,
+    closest: sel => sel === '[data-composer-card]' ? oldCard : null,
+    getBoundingClientRect: () => oldVisible ? cardRect : { left: 0, top: 0, width: 0, height: 0, right: 0, bottom: 0 },
+  });
+  const newCard = makeEl('div', { getBoundingClientRect: () => newCardRect });
+  const newEditor = makeEl('textarea', {
+    parentElement: newCard,
+    closest: sel => sel === '[data-composer-card]' ? newCard : null,
+    getBoundingClientRect: () => newCardRect,
+  });
+  const body = makeEl('body'), head = makeEl('head');
+  let editors = [oldEditor];
+  const document = {
+    body, head, hidden: false,
+    createElement: tag => makeEl(tag),
+    querySelectorAll: sel => sel.includes('textarea') ? editors : [],
+    addEventListener() {}, removeEventListener() {},
+  };
+  let nextId = 1;
+  const intervals = new Map();
+  const window = {
+    innerWidth: 1280, innerHeight: 800, devicePixelRatio: 2,
+    localStorage: { getItem: () => JSON.stringify({ theme: 'winter' }), setItem() {} },
+    matchMedia: () => ({ matches: false }),
+    getComputedStyle: () => ({
+      display: 'block', visibility: 'visible', opacity: '1',
+      borderTopLeftRadius: '28px', borderTopRightRadius: '28px',
+      borderBottomRightRadius: '28px', borderBottomLeftRadius: '28px',
+      borderTopWidth: '0px', getPropertyValue: () => '',
+    }),
+    addEventListener() {}, removeEventListener() {},
+    requestAnimationFrame: () => nextId++, cancelAnimationFrame() {},
+    setTimeout: () => nextId++, clearTimeout() {},
+    setInterval(fn) { const id = nextId++; intervals.set(id, fn); return id; },
+    clearInterval(id) { intervals.delete(id); },
+    __ModuleLoader__: { load(m) { m.factory(n => n === 'react' ? { Component: class {}, createElement() {}, useState: v => [v, () => {}], useEffect() {} } : {}); } },
+  };
+  let source = CLIENT_SRC.replace(
+    "    return {\n      inject: ['slots'],",
+    "    window.__driftTest = { TypingWinterSnow };\n    return {\n      inject: ['slots'],"
+  );
+  vm.runInNewContext(source, { window, document, navigator: { language: 'zh' }, performance: { now: () => 1000 }, console });
+  const snow = new window.__driftTest.TypingWinterSnow(makeEl('div'), false);
+  assert.equal(snow.measureLayout(true), true);
+  const topBefore = snow.canvasRect.top;
+  // Pure vertical flex re-center (no ResizeObserver event)
+  cardRect = { left: 200, top: 360, width: 720, height: 108, right: 920, bottom: 468 };
+  for (const fn of [...intervals.values()]) fn();
+  assert.equal(snow.canvasRect.top - topBefore, -240, 'heartbeat tracker must realign on pure vertical shift');
+  // Keep-alive old editor becomes 0x0 hidden while new page editor mounts
+  oldVisible = false;
+  editors = [oldEditor, newEditor];
+  for (const fn of [...intervals.values()]) fn();
+  assert.equal(snow.container, newCard, 'tracker must switch from hidden keep-alive composer to active visible composer');
+  assert.equal(snow.box.top, 340);
+  snow.destroy();
+});
