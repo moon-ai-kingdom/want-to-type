@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WantToType</title>
+  <link rel="stylesheet" href="./settings.css" />
+</head>
+<body>
+  <main class="shell">
+    <!-- Master Power Row -->
+    <section class="mac-group" aria-label="总开关">
+      <div class="mac-row mac-row-master">
+        <div class="brand">
+          <img class="brand-icon" src="./assets/app-icon.png" alt="" width="30" height="30" />
+          <span class="master-title">桌面特效</span>
+        </div>
+        <button id="master-switch" class="apple-switch" type="button" role="switch" aria-checked="true" aria-label="桌面特效开关">
+          <span class="apple-switch-thumb"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Controls Container -->
+    <div id="controls-wrap" class="controls-wrap" role="radiogroup" aria-label="特效选择">
+      <!-- Group 1: 常驻特效 (6 modes) -->
+      <section class="section" aria-label="常驻特效">
+        <div class="section-head">
+          <h2 class="section-label">常驻特效</h2>
+        </div>
+        <div class="tile-grid">
+          <button class="effect-tile" type="button" role="radio" aria-checked="false" data-mode="snow">
+            <span class="tile-preview tile-art-thumb" aria-hidden="true">
+              <img class="tile-thumb-img" src="./assets/thumbs/winter.webp" alt="" />
+            </span>
+            <span class="tile-name">雪</span>
+          </button>
+
+          <button class="effect-tile" type="button" role="radio" aria-checked="false" data-mode="rain">
+            <span class="tile-preview tile-art-thumb" aria-hidden="true">
+              <img class="tile-thumb-img" src="./assets/thumbs/rain.webp" alt="" />
+            </span>
+            <span class="tile-name">雨</span>
+          </button>
+
+          <button class="effect-tile" type="button" role="radio" aria-checked="false" data-mode="sakura">
+            <span class="tile-preview tile-art-thumb" aria-hidden="true">
+              <img class="tile-thumb-img" src="./assets/thumbs/sakura.webp" alt="" />
+            </span>
+            <span class="tile-name">樱花</span>
+          </button>
+
+          <button class="effect-tile" type="button" role="radio" aria-checked="false" data-mode="meadow">
+            <span class="tile-preview tile-art-thumb" aria-hidden="true">
+              <img class="tile-thumb-img" src="./assets/thumbs/meadow.webp" alt="" />
+            </span>
+            <span class="tile-name">灌木</span>
+          </button>
+
+          <button class="effect-tile" type="button" role="radio" aria-checked="false" data-mode="maple">
+            <span class="tile-preview tile-art-thumb" aria-hidden="true">
+              <img class="tile-thumb-img" src="./assets/thumbs/maple.webp" alt="" />
+            </span>
+            <span class="tile-name">枫叶</span>
+          </button>
+
+          <button class="effect-tile" type="button" role="radio" aria-checked="false" data-mode="glowLine">
+            <span class="tile-preview tile-art-thumb" aria-hidden="true">
+              <img class="tile-thumb-img" src="./assets/thumbs/glowLine.webp" alt="" />
+            </span>
+            <span class="tile-name">底部流光</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Group 2: 打字特效 (5 modes) -->
+      <section class="section" aria-label="打字特效">
+        <div class="section-head">
+          <h2 class="section-label">打字特效</h2>
+          <button id="typing-perm-pill" class="perm-pill is-warn" type="button">
+            <span class="perm-pill-dot" aria-hidden="true"></span>
+            <span id="typing-perm-text">需开启输入监控</span>
+          </button>
+        </div>
+        <div class="tile-grid">
+          <button class="effect-tile" type="button" role="radio" aria-checked="false" data-mode="whaleGirl">
+            <span class="tile-preview tile-art-girl" aria-hidden="true">
+              <img class="tile-girl-img" src="./assets/whale-girl-idle.webp" alt="" />
+            </span>
+            <span class="tile-name">大肥鱼</span>
+          </button>
+
+          <button class="effect-tile" type="button" role="radio" aria-checked="false" data-mode="buddies">
+            <span class="tile-preview tile-art-buddies" aria-hidden="true">
+              <img class="tile-pet-img tile-pet-cat" src="./assets/thumbs/cat.webp" alt="" />
+              <img class="tile-pet-img tile-pet-dog" src="./assets/thumbs/dog.webp" alt="" />
+            </span>
+            <span class="tile-name">猫狗萌宠</span>
+          </button>
+
+          <button class="effect-tile" type="button" role="radio" aria-checked="false" data-mode="whale">
+            <span class="tile-preview tile-art-whale" aria-hidden="true">
+              <canvas class="tile-canvas" data-preview="whale"></canvas>
+            </span>
+            <span class="tile-name">蓝鲸</span>
+          </button>
+
+          <button class="effect-tile" type="button" role="radio" aria-checked="false" data-mode="flow">
+            <span class="tile-preview tile-art-flow" aria-hidden="true">
+              <canvas class="tile-canvas" data-preview="flow"></canvas>
+            </span>
+            <span class="tile-name">极光律动</span>
+          </button>
+
+          <button class="effect-tile" type="button" role="radio" aria-checked="false" data-mode="matrix">
+            <span class="tile-preview tile-art-matrix" aria-hidden="true">
+              <canvas class="tile-canvas" data-preview="matrix"></canvas>
+            </span>
+            <span class="tile-name">LED 点阵</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Inset Grouped Settings -->
+      <section class="mac-group" aria-label="设置选项">
+        <div class="mac-row">
+          <span class="row-label">位置</span>
+          <div id="pos-seg" class="mac-seg" data-index="0" role="radiogroup" aria-label="位置">
+            <span class="mac-seg-thumb" aria-hidden="true"></span>
+            <button class="mac-seg-btn" type="button" role="radio" aria-checked="true" data-anchor="above_dock" data-idx="0">Dock 上方</button>
+            <button class="mac-seg-btn" type="button" role="radio" aria-checked="false" data-anchor="screen_bottom" data-idx="1">屏幕底边</button>
+          </div>
+        </div>
+
+        <!-- Contextual Action Row (single fixed-height row, adapts cleanly per effect) -->
+        <div class="mac-row">
+          <span id="action-label" class="row-label">积雪</span>
+
+          <!-- Single-button action (snow, glowLine, typing modes) -->
+          <div id="action-single" class="action-group">
+            <button id="action-btn" class="mac-btn" type="button">铲雪车清扫</button>
+          </div>
+
+          <!-- Rain controls: drizzle/storm + lightning -->
+          <div id="action-rain" class="action-group hidden">
+            <div id="rain-seg" class="mac-seg mac-seg-sm" data-index="0" role="radiogroup" aria-label="雨势">
+              <span class="mac-seg-thumb" aria-hidden="true"></span>
+              <button class="mac-seg-btn" type="button" role="radio" aria-checked="true" data-intensity="drizzle" data-idx="0">微雨</button>
+              <button class="mac-seg-btn" type="button" role="radio" aria-checked="false" data-intensity="storm" data-idx="1">暴雨</button>
+            </div>
+            <button id="lightning-btn" class="mac-btn" type="button">闪电</button>
+          </div>
+
+          <!-- Plant controls: wind + regrow -->
+          <div id="action-plant" class="action-group hidden">
+            <button id="wind-btn" class="mac-btn" type="button">起风</button>
+            <button id="regrow-btn" class="mac-btn" type="button">重生</button>
+          </div>
+        </div>
+
+        <div class="mac-row">
+          <span class="perm-left">
+            <span id="perm-dot" class="perm-dot" aria-hidden="true"></span>
+            <span class="row-label">输入监控</span>
+          </span>
+          <button id="perm-action" class="mac-btn-primary" type="button">前往开启</button>
+          <span id="perm-granted" class="perm-granted hidden">已开启</span>
+        </div>
+
+        <div class="mac-row">
+          <span class="update-left">
+            <span class="row-label">软件更新</span>
+            <span id="app-version" class="version-tag">v0.1.0</span>
+          </span>
+          <div class="action-group">
+            <span id="update-status" class="update-status hidden"></span>
+            <button id="update-btn" class="mac-btn" type="button">检查更新</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Minimal Footer -->
+    <footer class="footer">
+      <button id="quit-btn" class="mac-quit" type="button">退出</button>
+    </footer>
+  </main>
+
+  <!-- Apple-style Input Monitoring Permission Prompt Sheet -->
+  <div id="perm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="perm-modal-title">
+    <div class="modal-card">
+      <img class="modal-app-icon" src="./assets/app-icon.png" alt="" width="48" height="48" />
+      <h3 id="perm-modal-title" class="modal-title">开启「输入监控」</h3>
+      <p id="perm-modal-desc" class="modal-desc">在系统设置中勾选 WantToType 即可</p>
+      <div class="modal-actions">
+        <button id="modal-open-settings" class="modal-btn-primary" type="button">前往设置</button>
+        <button id="modal-demo" class="modal-btn-secondary" type="button">试看效果</button>
+        <button id="modal-cancel" class="modal-btn-ghost" type="button">取消</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Apple-style Software Update Sheet Modal -->
+  <div id="update-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="update-modal-title">
+    <div class="modal-card">
+      <img class="modal-app-icon" src="./assets/app-icon.png" alt="" width="48" height="48" />
+      <h3 id="update-modal-title" class="modal-title">发现新版本</h3>
+      <p id="update-modal-desc" class="modal-desc"></p>
+      <div id="update-progress-wrap" class="update-progress-wrap hidden">
+        <div class="update-progress-track">
+          <div id="update-progress-fill" class="update-progress-fill"></div>
+        </div>
+        <span id="update-progress-text" class="update-progress-text">正在准备下载...</span>
+      </div>
+      <div class="modal-actions">
+        <button id="update-install-btn" class="modal-btn-primary" type="button">立即更新并重启</button>
+        <button id="update-cancel-btn" class="modal-btn-ghost" type="button">稍后</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./settings.js"></script>
+</body>
+</html>

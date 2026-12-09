@@ -1,0 +1,18 @@
+{
+  "name": "want-to-type-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone desktop bottom-bar typing effects overlay (Tauri v2)",
+  "scripts": {
+    "extract-assets": "node scripts/extract-assets.mjs",
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "build:mac": "bash scripts/build-mac.sh",
+    "update:prepare": "bash scripts/prepare-local-update.sh",
+    "update:serve": "node scripts/serve-local-update.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

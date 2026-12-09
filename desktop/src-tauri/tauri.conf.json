@@ -1,0 +1,70 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "WantToType",
+  "version": "0.1.0",
+  "identifier": "com.wanttotype.desktop",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "macOSPrivateApi": true,
+    "windows": [
+      {
+        "label": "overlay",
+        "title": "WantToType",
+        "width": 1200,
+        "height": 150,
+        "x": 0,
+        "y": 0,
+        "transparent": true,
+        "decorations": false,
+        "shadow": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "focus": false,
+        "resizable": false,
+        "visible": false
+      },
+      {
+        "label": "settings",
+        "title": "WantToType",
+        "url": "settings.html",
+        "width": 392,
+        "height": 716,
+        "resizable": false,
+        "center": true,
+        "decorations": true,
+        "transparent": false,
+        "visible": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "createUpdaterArtifacts": true,
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico",
+      "icons/icon.png"
+    ],
+    "macOS": {
+      "minimumSystemVersion": "12.0"
+    }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQxQTBGMTVGNjA3NkMyNTQKUldSVXduWmdYL0dnUWI5Uk1BVGNPakxrNFUrZXVZc0lYYzhDNW9rQ1AxYWlsbXo4OEZlcWM5VkMK",
+      "endpoints": [
+        "https://github.com/moon-ai-kingdom/want-to-type/releases/latest/download/latest.json"
+      ]
+    }
+  }
+}
