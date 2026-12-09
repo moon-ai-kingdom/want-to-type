@@ -15,17 +15,30 @@ window.__ModuleLoader__.load({
         settingsTitle: '特效',
         themeTitle: '主题',
         themeHint: '以底部特效为主角，一键搭配打字与连击。',
+        ambientSection: '常驻特效', ambientSectionHint: '输入框常驻',
+        typingSection: '打字特效', typingSectionHint: '随打字触发',
         themeBuddies: '奶油手帐', themeWhale: 'DeepSeek',
         themeWhaleGirl: '大肥鱼', themeWhaleGirlNote: '追键陪伴 · 爱心连击', whaleGirl: '大肥鱼', girlExpressions: ['挥手加油', '害羞啦', '开心跃动', '撒花庆祝'],
-        themeFlow: '极光流星', themeMatrix: '点阵节奏', themeWinter: '凛冬落雪',
+        themeFlow: '极光流星', themeMatrix: '点阵节奏', themeWinter: '雪',
+        themeRain: '雨', themeSakura: '樱花', themeMaple: '枫叶', themeMeadow: '灌木',
         themeBuddiesNote: '骨头饼干 · 可爱连击', themeWhaleNote: 'DeepSeek 气泡 · 连击',
         themeFlowNote: '流光烟花 · 彩虹光晕', themeMatrixNote: '蓝绿粒子 · 经典计数', themeWinterNote: '输入框积雪 · 铲雪车清扫',
+        themeRainNote: '微雨 / 暴雨切换 · 飞溅与闪电', themeSakuraNote: '右侧樱树 · 起风重生',
+        themeMapleNote: '右侧枫树 · 起风重生', themeMeadowNote: '右侧灌木 · 起风重生',
         clearSnow: '清扫', clearSnowAria: '清扫输入框积雪',
+        clearRain: '闪电', clearRainAria: '触发一道闪电',
+        rainDrizzle: '微雨', rainDrizzleAria: '切换为轻柔微雨模式',
+        rainStorm: '暴雨', rainStormAria: '切换为暴雨雷电模式',
+        clearSakura: '起风', clearSakuraAria: '一阵春风刮跑樱花',
+        clearMaple: '起风', clearMapleAria: '一阵秋风刮跑枫叶',
+        clearMeadow: '起风', clearMeadowAria: '一阵风刮跑灌木树叶',
+        plantWind: '起风', plantWindAria: '起风刮跑所有树叶',
+        plantRegrow: '重生', plantRegrowAria: '重生并长满树叶',
         customTheme: '自定义', customHint: '保留你的独立设置，也可以重新选择主题。',
         restoreTheme: '恢复主题',
         advanced: '高级设置', advancedHint: '按主题系列独立搭配',
         enabled: '已开启', disabled: '已关闭', currentEffect: '当前独立效果',
-        warmGlow: '暖色光晕', blueGlow: '浅蓝光晕', frostGlow: '冰霜光晕', rainbowGlow: '彩虹光晕', tealGlow: '蓝绿光晕',
+        warmGlow: '暖色光晕', blueGlow: '浅蓝光晕', frostGlow: '冰霜光晕', rainGlow: '雨雾光晕', sakuraGlow: '落樱光晕', mapleGlow: '秋枫光晕', meadowGlow: '灌木光晕', rainbowGlow: '彩虹光晕', tealGlow: '蓝绿光晕',
         auroraHeat: '青紫热力', pixelCombo: '像素计数',
         typing: '打字特效', typingShort: '打字',
         sound: '打字音效', soundShort: '音效',
@@ -47,7 +60,7 @@ window.__ModuleLoader__.load({
         preview: '预览',
         particles: '粒子',
         cookies: '骨头饼干',
-        bubbles: '气泡', hearts: '红色爱心', snowflakes: '飘落雪花',
+        bubbles: '气泡', hearts: '红色爱心', snowflakes: '飘落雪花', raindrops: '细雨水珠', petals: '樱花花瓣', leaves: '秋日枫叶', dandelion: '灌木绿叶',
         fireworks: '烟花',
         magic: '魔法',
         buddies: '追键萌宠',
@@ -55,6 +68,10 @@ window.__ModuleLoader__.load({
         flow: '流光',
         matrix: '点阵',
         winter: '输入框落雪',
+        rain: '输入框微雨',
+        sakura: '像素樱花树',
+        maple: '像素枫叶树',
+        meadow: '像素灌木',
         hint: '萌宠与蓝鲸沿页面底边追随键位；支持中文输入法。设置仅保存在本机。',
       },
       en: {
@@ -62,17 +79,30 @@ window.__ModuleLoader__.load({
         settingsTitle: 'Effects',
         themeTitle: 'Themes',
         themeHint: 'Start with a bottom effect. Match the typing and combo in one click.',
+        ambientSection: 'Ambient effects', ambientSectionHint: 'Always on input',
+        typingSection: 'Typing effects', typingSectionHint: 'Triggered on typing',
         themeBuddies: 'Cream journal', themeWhale: 'DeepSeek',
         themeWhaleGirl: 'Big chonky fish', themeWhaleGirlNote: 'Key-chasing buddy · Hearts', whaleGirl: 'Big chonky fish', girlExpressions: ['HELLO!', 'A LITTLE SHY', 'SO HAPPY', 'HOORAY!'],
-        themeFlow: 'Aurora meteors', themeMatrix: 'Pixel rhythm', themeWinter: 'Winter snow',
+        themeFlow: 'Aurora meteors', themeMatrix: 'Pixel rhythm', themeWinter: 'Snow',
+        themeRain: 'Rain', themeSakura: 'Sakura', themeMaple: 'Maple', themeMeadow: 'Bush',
         themeBuddiesNote: 'Bone cookies · Cozy combo', themeWhaleNote: 'Whale bubbles · DeepSeek',
         themeFlowNote: 'Fireworks · Rainbow glow', themeMatrixNote: 'Teal particles · Classic count', themeWinterNote: 'Input snowfall · Snowplow clear',
+        themeRainNote: 'Light & heavy rain · Splashes & lightning', themeSakuraNote: 'Right sakura · Wind & regrow',
+        themeMapleNote: 'Right maple · Wind & regrow', themeMeadowNote: 'Right bush · Wind & regrow',
         clearSnow: 'Clear', clearSnowAria: 'Clear snow on input box',
+        clearRain: 'Lightning', clearRainAria: 'Trigger a lightning strike',
+        rainDrizzle: 'Light', rainDrizzleAria: 'Switch to gentle vertical rain',
+        rainStorm: 'Heavy', rainStormAria: 'Switch to heavy thunderstorm',
+        clearSakura: 'Wind', clearSakuraAria: 'Blow sakura blossoms away',
+        clearMaple: 'Wind', clearMapleAria: 'Blow maple leaves away',
+        clearMeadow: 'Wind', clearMeadowAria: 'Blow bush leaves away',
+        plantWind: 'Wind', plantWindAria: 'Blow all leaves away',
+        plantRegrow: 'Grow back', plantRegrowAria: 'Regrow full foliage',
         customTheme: 'Custom mix', customHint: 'Your individual settings are preserved. Pick a theme to start fresh.',
         restoreTheme: 'Restore theme',
         advanced: 'Advanced settings', advancedHint: 'Mix parts from each theme',
         enabled: 'On', disabled: 'Off', currentEffect: 'Current effect',
-        warmGlow: 'Warm glow', blueGlow: 'Light-blue glow', frostGlow: 'Frost glow', rainbowGlow: 'Rainbow glow', tealGlow: 'Teal glow',
+        warmGlow: 'Warm glow', blueGlow: 'Light-blue glow', frostGlow: 'Frost glow', rainGlow: 'Rain glow', sakuraGlow: 'Sakura glow', mapleGlow: 'Maple glow', meadowGlow: 'Bush glow', rainbowGlow: 'Rainbow glow', tealGlow: 'Teal glow',
         auroraHeat: 'Aurora combo', pixelCombo: 'Pixel counter',
         typing: 'Typing effects', typingShort: 'Typing',
         sound: 'Typing sounds', soundShort: 'Sound',
@@ -94,7 +124,7 @@ window.__ModuleLoader__.load({
         preview: 'Preview',
         particles: 'Particles',
         cookies: 'Bone cookies',
-        bubbles: 'Bubbles', hearts: 'Red hearts', snowflakes: 'Snowflakes',
+        bubbles: 'Bubbles', hearts: 'Red hearts', snowflakes: 'Snowflakes', raindrops: 'Raindrops', petals: 'Sakura petals', leaves: 'Maple leaves', dandelion: 'Bush leaves',
         fireworks: 'Fireworks',
         magic: 'Magic',
         buddies: 'Buddies',
@@ -102,6 +132,10 @@ window.__ModuleLoader__.load({
         flow: 'Flow',
         matrix: 'Matrix',
         winter: 'Input snowfall',
+        rain: 'Input drizzle',
+        sakura: 'Pixel sakura',
+        maple: 'Pixel maple',
+        meadow: 'Pixel bush',
         hint: 'Buddies and a blue whale follow physical keys along the page bottom, including IME typing. Settings stay in this browser.',
       },
     };
@@ -111,12 +145,16 @@ window.__ModuleLoader__.load({
       return TEXTS[choice];
     }
 
-    const TYPING_PRESETS = ['particles', 'fireworks', 'magic', 'bubbles', 'cookies', 'hearts', 'snowflakes'];
-    const BOTTOM_PRESETS = ['buddies', 'whale', 'flow', 'matrix', 'whaleGirl', 'winter'];
+    const TYPING_PRESETS = ['particles', 'fireworks', 'magic', 'bubbles', 'cookies', 'hearts', 'snowflakes', 'raindrops', 'petals', 'leaves', 'dandelion'];
+    const PLANT_PRESETS = ['sakura', 'maple', 'meadow'];
+    const NATURE_PRESETS = ['winter', 'rain', ...PLANT_PRESETS];
+    const BOTTOM_PRESETS = ['buddies', 'whale', 'flow', 'matrix', 'whaleGirl', ...NATURE_PRESETS];
     const COMBO_PRESETS = ['classic', 'heat', 'cute', 'deepseek', 'whaleGirl'];
     const LEGACY_DEFAULTS = { typingEnabled: false, typingPreset: 'particles', bottomEnabled: true,
-      bottomPreset: 'buddies', fullscreenEnabled: true, combo: true, comboPreset: 'classic', soundEnabled: false, lang: 'auto' };
-    const THEME_IDS = ['buddies', 'whale', 'flow', 'matrix', 'whaleGirl', 'winter'];
+      bottomPreset: 'buddies', fullscreenEnabled: true, combo: true, comboPreset: 'classic', soundEnabled: false, lang: 'auto', rainIntensity: 'drizzle' };
+    const AMBIENT_THEME_IDS = ['winter', 'rain', 'sakura', 'meadow', 'maple'];
+    const TYPING_THEME_IDS = ['buddies', 'whale', 'flow', 'matrix', 'whaleGirl'];
+    const THEME_IDS = [...TYPING_THEME_IDS, ...AMBIENT_THEME_IDS];
     const THEME_PROFILES = {
       whaleGirl: { bottomEnabled: true, bottomPreset: 'whaleGirl', typingEnabled: true, typingPreset: 'hearts', combo: true, comboPreset: 'whaleGirl', fullscreenEnabled: true },
       buddies: { bottomEnabled: true, bottomPreset: 'buddies', typingEnabled: true, typingPreset: 'cookies', combo: true, comboPreset: 'cute', fullscreenEnabled: true },
@@ -124,6 +162,10 @@ window.__ModuleLoader__.load({
       flow: { bottomEnabled: true, bottomPreset: 'flow', typingEnabled: true, typingPreset: 'fireworks', combo: true, comboPreset: 'heat', fullscreenEnabled: true },
       matrix: { bottomEnabled: true, bottomPreset: 'matrix', typingEnabled: true, typingPreset: 'particles', combo: true, comboPreset: 'classic', fullscreenEnabled: true },
       winter: { bottomEnabled: true, bottomPreset: 'winter', typingEnabled: true, typingPreset: 'snowflakes', combo: false, comboPreset: 'classic', fullscreenEnabled: true },
+      rain: { bottomEnabled: true, bottomPreset: 'rain', typingEnabled: true, typingPreset: 'raindrops', combo: false, comboPreset: 'classic', fullscreenEnabled: true },
+      sakura: { bottomEnabled: true, bottomPreset: 'sakura', typingEnabled: true, typingPreset: 'petals', combo: false, comboPreset: 'classic', fullscreenEnabled: true },
+      maple: { bottomEnabled: true, bottomPreset: 'maple', typingEnabled: true, typingPreset: 'leaves', combo: false, comboPreset: 'classic', fullscreenEnabled: true },
+      meadow: { bottomEnabled: true, bottomPreset: 'meadow', typingEnabled: true, typingPreset: 'dandelion', combo: false, comboPreset: 'classic', fullscreenEnabled: true },
     };
     const PART_GROUPS = {
       typing: { enabled: 'typingEnabled', preset: 'typingPreset', scene: 'typingScene' },
@@ -131,7 +173,7 @@ window.__ModuleLoader__.load({
       fullscreen: { enabled: 'fullscreenEnabled', scene: 'fullscreenScene' },
       combo: { enabled: 'combo', preset: 'comboPreset', scene: 'comboScene' },
     };
-    const GLOW_LABELS = { whaleGirl: 'blueGlow', buddies: 'warmGlow', whale: 'blueGlow', flow: 'rainbowGlow', matrix: 'rainbowGlow', winter: 'frostGlow' };
+    const GLOW_LABELS = { whaleGirl: 'blueGlow', buddies: 'warmGlow', whale: 'blueGlow', flow: 'rainbowGlow', matrix: 'rainbowGlow', winter: 'frostGlow', rain: 'rainGlow', sakura: 'sakuraGlow', maple: 'mapleGlow', meadow: 'meadowGlow' };
     function normalizeParts(state, patch = {}) {
       for (const [part, keys] of Object.entries(PART_GROUPS)) {
         let id = state[keys.scene];
@@ -167,6 +209,10 @@ window.__ModuleLoader__.load({
       buddies: ['themeBuddies', 'themeBuddiesNote'], whale: ['themeWhale', 'themeWhaleNote'],
       flow: ['themeFlow', 'themeFlowNote'], matrix: ['themeMatrix', 'themeMatrixNote'],
       winter: ['themeWinter', 'themeWinterNote'],
+      rain: ['themeRain', 'themeRainNote'],
+      sakura: ['themeSakura', 'themeSakuraNote'],
+      maple: ['themeMaple', 'themeMapleNote'],
+      meadow: ['themeMeadow', 'themeMeadowNote'],
     };
     function applyTheme(state, id) {
       return Object.assign({}, state, THEME_PROFILES[id], { theme: id, themeBase: id, typingScene: id, fullscreenScene: id, comboScene: id });
@@ -188,6 +234,10 @@ window.__ModuleLoader__.load({
       flow: ['#ff9fc5', '#ffd18b', '#f0e58c', '#9ce7bd', '#93d6ff', '#b5afff', '#e3b2f3'],
       matrix: ['#83d6bd', '#69c9d1', '#63b9c9'],
       winter: ['#e4f2ff', '#a9d6ff', '#ffffff'],
+      rain: ['#8cc8ff', '#b8e0ff', '#6aa8e8'],
+      sakura: ['#ffb7d5', '#ffd6e8', '#f48fb1'],
+      maple: ['#ff8a4c', '#ffbc5e', '#e0533c'],
+      meadow: ['#8fe081', '#c7f284', '#63c477'],
     };
     function sceneId(part = 'typing') {
       const key = PART_GROUPS[part] && PART_GROUPS[part].scene;
@@ -225,6 +275,14 @@ window.__ModuleLoader__.load({
 
     /* ---------- preferences ---------- */
 
+    function enforceAmbientInvariants(state) {
+      if (NATURE_PRESETS.includes(state.bottomPreset)) {
+        state.bottomEnabled = true;
+        state.combo = false;
+      }
+      return state;
+    }
+
     function readConfig() {
       try {
         const raw = window.localStorage.getItem(STORE_KEY);
@@ -246,6 +304,7 @@ window.__ModuleLoader__.load({
           combo: parsed.combo !== false,
           comboPreset: COMBO_PRESETS.includes(parsed.comboPreset) ? parsed.comboPreset : LEGACY_DEFAULTS.comboPreset,
           lang: parsed.lang === 'zh' || parsed.lang === 'en' ? parsed.lang : 'auto',
+          rainIntensity: parsed.rainIntensity === 'storm' ? 'storm' : 'drizzle',
           themeBase: THEME_IDS.includes(parsed.themeBase) ? parsed.themeBase : null,
           typingScene: parsed.typingScene, fullscreenScene: parsed.fullscreenScene, comboScene: parsed.comboScene,
         };
@@ -254,12 +313,12 @@ window.__ModuleLoader__.load({
           for (const keys of Object.values(PART_GROUPS)) {
             if (typeof parsed[keys.enabled] === 'boolean') themed[keys.enabled] = parsed[keys.enabled];
           }
-          return themed;
+          return enforceAmbientInvariants(themed);
         }
         normalizeParts(loaded);
         const match = parsed.theme !== 'custom' && matchingTheme(loaded);
-        if (match) return Object.assign(loaded, { theme: match, themeBase: match });
-        return Object.assign(loaded, { theme: 'custom' });
+        if (match) return enforceAmbientInvariants(Object.assign(loaded, { theme: match, themeBase: match }));
+        return enforceAmbientInvariants(Object.assign(loaded, { theme: 'custom' }));
       } catch (error) {
         return Object.assign({}, DEFAULTS);
       }
@@ -279,6 +338,7 @@ window.__ModuleLoader__.load({
         if (match) next.themeBase = match;
         config = next;
       }
+      enforceAmbientInvariants(config);
       try {
         window.localStorage.setItem(STORE_KEY, JSON.stringify(config));
       } catch (error) {
@@ -323,10 +383,10 @@ window.__ModuleLoader__.load({
       "\n.wtt-cookie{border-radius:0;background-size:contain;background-position:center;background-repeat:no-repeat;}\n@keyframes wtt-cookie-float{0%{opacity:0;transform:var(--wtt-cookie-start)}18%{opacity:1;transform:var(--wtt-cookie-peak)}65%{opacity:.85}100%{opacity:0;transform:var(--wtt-cookie-end)}}\n",
       "\n.wtt-combo-pixel .wtt-combo-bar{width:96px;height:4px;border-radius:0;box-shadow:none;opacity:1;color:#70cdbc;background:repeating-linear-gradient(90deg,currentColor 0 6px,transparent 6px 8px);transform:none;clip-path:inset(0 0 0 0);}\n",
       "\n.wtt-quick-switches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:2px;}\n.wtt-quick-switch{display:flex;align-items:center;justify-content:space-between;gap:7px;min-height:58px;padding:10px;border:1px solid var(--wtt-line);border-radius:10px;background:var(--wtt-fill);}\n.wtt-quick-copy{display:flex;flex-direction:column;gap:4px;min-width:0;}\n.wtt-quick-copy>span{font-size:11px;font-weight:600;}.wtt-quick-copy>small{font-size:9px;color:var(--wtt-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}\n.wtt-group-state{font-size:10px;color:var(--wtt-muted);font-weight:400;}\n.wtt-part-option{position:relative;cursor:pointer;min-height:62px;padding:10px 8px;gap:7px;}\n.wtt-part-option svg{width:18px;height:18px;}\n.wtt-choice-input{position:absolute;width:1px;height:1px;padding:0;margin:0;opacity:0;clip-path:inset(50%);overflow:hidden;}\n.wtt-part-copy{display:flex;flex-direction:column;gap:4px;min-width:0;}\n.wtt-part-option .wtt-part-name{font-size:11px;font-weight:600;line-height:1.3;}\n.wtt-part-effect{font-size:9px;font-weight:400;line-height:1.35;color:var(--wtt-muted);}\n.wtt-part-check{position:absolute;top:3px;right:5px;font-size:9px!important;color:var(--wtt-ink);}\n.wtt-part-option[data-selected=true]{background:var(--wtt-selected);color:var(--wtt-ink);border-color:color-mix(in srgb,var(--wtt-ink) 14%,transparent);}\n.wtt-part-option:focus-within{outline:2px solid #0a84ff;outline-offset:2px;}\n",
-      "\n/* iOS-style inset groups, compact state values, and wallpaper-like previews. */\n.wtt-panel *,.wtt-settings *{box-sizing:border-box;}\n.wtt-panel,.wtt-settings{--wtt-accent:#0a84ff;--wtt-group:color-mix(in srgb,var(--wtt-ink) 5%,var(--dsw-alias-bg-base,#1c1c1e));--wtt-separator:color-mix(in srgb,var(--wtt-ink) 9%,transparent);font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','PingFang SC',sans-serif;}\n.wtt-panel{border-radius:20px;padding:18px;box-shadow:0 16px 48px #0002,0 2px 8px #0001;}\n.wtt-settings{max-width:460px;}.wtt-controls-settings{padding:0;border:0;background:transparent;border-radius:0;gap:22px;}\n.wtt-controls-compact{gap:18px;}.wtt-heading h3{font-size:17px!important;font-weight:600;letter-spacing:-.4px;}\n.wtt-preview{color:var(--wtt-accent);background:color-mix(in srgb,var(--wtt-accent) 10%,transparent);min-height:30px;padding:5px 11px;gap:5px;font-size:12px!important;}\n.wtt-preview:hover{color:var(--wtt-accent);background:color-mix(in srgb,var(--wtt-accent) 16%,transparent);}\n.wtt-theme-picker{gap:12px;}.wtt-theme-intro strong{font-size:12px;font-weight:500;color:var(--wtt-muted);padding-left:2px;}\n.wtt-themes{gap:14px 12px;}.wtt-theme{gap:8px;min-height:0;padding:0;border:0;border-radius:0;background:transparent;align-items:stretch;text-align:center;color:var(--wtt-ink);}\n.wtt-theme:hover,.wtt-theme[aria-pressed=true]{background:transparent;border-color:transparent;box-shadow:none;}\n.wtt-theme-preview{display:block;position:relative;overflow:hidden;height:82px;width:100%;border-radius:10px;border:1px solid #0000000d;box-sizing:border-box;}\n.wtt-controls-settings .wtt-theme-preview{height:112px;}\n.wtt-theme[aria-pressed=true] .wtt-theme-preview{outline:2px solid var(--wtt-accent);outline-offset:3px;}\n.wtt-theme:hover .wtt-theme-preview{filter:brightness(1.04);}\n.wtt-theme-name{font-size:12px;font-weight:500;line-height:1.4;letter-spacing:-.1px;}\n.wtt-theme-check{display:none;position:absolute;right:7px;bottom:7px;top:auto;width:18px;height:18px;border-radius:50%;background:var(--wtt-accent);color:white;font:700 11px/18px -apple-system,BlinkMacSystemFont,sans-serif;text-align:center;box-shadow:0 0 0 2px #fff9;}\n.wtt-theme[aria-pressed=true] .wtt-theme-check{display:block;}\n.wtt-art-buddies{background:repeating-linear-gradient(0deg,transparent 0 13px,#cba47712 13px 14px),linear-gradient(130deg,#fff6e3,#f2d9bd);}\n.wtt-art-buddies:before{content:'';position:absolute;width:28px;height:13px;top:13px;left:24%;background:#c5d9cbb3;transform:rotate(-16deg);}\n.wtt-art-pet{position:absolute;background-size:600% 400%;background-position:0% 66.6666667%;background-repeat:no-repeat;width:49px;height:49px;bottom:8px;left:calc(50% - 43px);}\n.wtt-art-dog{width:44px;height:44px;left:calc(50% + 1px);bottom:9px;}\n.wtt-art-cookie{position:absolute;width:18px;height:12px;top:18px;right:22%;background-size:contain;background-repeat:no-repeat;transform:rotate(22deg);}\n.wtt-art-whale{background:linear-gradient(145deg,#d8f2ff,#aac8ff);}\n.wtt-art-whale:before,.wtt-art-whale:after{content:'';position:absolute;left:-12%;right:-12%;height:38px;bottom:-19px;background:#ffffff61;border-radius:50%;transform:rotate(-5deg);}\n.wtt-art-whale:after{bottom:-25px;transform:rotate(7deg);background:#ffffff78;}\n.wtt-art-whale-shape{position:absolute;width:64px;height:54px;left:calc(50% - 32px);top:20%;background-size:contain;background-repeat:no-repeat;background-position:center;transform:rotate(-8deg);}\n.wtt-art-bubble{position:absolute;width:5px;height:5px;border:1px solid #4d6bfe88;border-radius:50%;left:28%;top:28%;background:#fff4;}\n.wtt-art-bubble-1{width:3px;height:3px;left:34%;top:19%;}.wtt-art-bubble-2{width:4px;height:4px;left:74%;top:42%;}\n.wtt-art-flow{background:radial-gradient(ellipse at 15% 100%,#2d697b,transparent 65%),linear-gradient(135deg,#131b35,#3c3167);}\n.wtt-art-flow:before{content:'';position:absolute;left:-25%;top:25%;width:150%;height:52%;border-radius:50%;background:linear-gradient(0deg,transparent,#6dddce77,#a6a9ff77,transparent);filter:blur(7px);transform:rotate(-17deg);}\n.wtt-art-star{position:absolute;right:19%;top:28%;height:1px;width:28px;background:linear-gradient(90deg,transparent,#eff6ff);transform:rotate(-32deg);}\n.wtt-art-star-1{right:57%;top:63%;width:18px;opacity:.6;}.wtt-art-star-2{right:30%;top:74%;width:11px;opacity:.45;}\n.wtt-art-matrix{background:radial-gradient(ellipse at 50% 100%,#173c43,#112832 70%);}\n.wtt-art-leds{position:absolute;left:12%;right:12%;bottom:17%;height:65%;display:flex;align-items:flex-end;justify-content:center;gap:4px;}\n.wtt-art-leds i{width:7px;max-width:6%;background:repeating-linear-gradient(0deg,var(--wtt-led-color) 0 4px,transparent 4px 7px);filter:drop-shadow(0 0 3px #85dec12b);}\n.wtt-quick-switches{display:flex;flex-direction:column;gap:0;margin-top:8px;overflow:hidden;border-radius:13px;background:var(--wtt-group);}\n.wtt-quick-switch{position:relative;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:12px;min-height:48px;padding:11px 14px;border:0;border-radius:0;background:none;}\n.wtt-quick-switch+.wtt-quick-switch:before{content:'';position:absolute;left:14px;right:0;top:0;height:.5px;background:var(--wtt-separator);}\n.wtt-quick-copy{display:block;font-size:13px;font-weight:400;line-height:1.5;}\n.wtt-quick-value{font-size:11px;line-height:1.5;color:var(--wtt-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:140px;}\n.wtt-switch{width:36px;height:22px;background:color-mix(in srgb,var(--wtt-ink) 17%,transparent);}\n.wtt-switch:after{width:18px;height:18px;left:2px;top:2px;box-shadow:0 1px 3px #0002;}\n.wtt-switch:checked{background:var(--wtt-accent);}.wtt-switch:checked:after{transform:translateX(14px);}\n.wtt-theme-custom{border:0;background:none;border-radius:0;padding:0 2px;flex-direction:row;align-items:center;justify-content:space-between;gap:8px;font-size:11px;color:var(--wtt-muted);}\n.wtt-theme-restore{text-decoration:none;color:var(--wtt-accent);font-size:11px!important;}\n.wtt-advanced{border:0;}.wtt-advanced>summary{padding:13px 14px;min-height:48px;border-radius:13px;background:var(--wtt-group);font-size:13px;font-weight:400;}\n.wtt-advanced-label{display:block;}.wtt-advanced-chevron{width:6px;height:6px;transform:rotate(-45deg);margin:0 2px 0 0;color:var(--wtt-muted);}\n.wtt-advanced[open] .wtt-advanced-chevron{transform:rotate(45deg);margin-top:-4px;}.wtt-advanced-body{gap:20px;margin-top:20px;}\n.wtt-effect-group{border:0;border-radius:0;padding:0;}.wtt-group-heading{min-height:0;padding:0 14px;font-size:12px;font-weight:400;color:var(--wtt-muted);}\n.wtt-group-choices{margin-top:8px;}.wtt-group-choices>.wtt-presets{display:flex;flex-direction:column;gap:0;border-radius:13px;overflow:hidden;background:var(--wtt-group);}\n.wtt-part-option,.wtt-controls-settings .wtt-part-option{position:relative;display:flex;align-items:center;gap:11px;min-height:48px;padding:12px 14px;border:0;border-radius:0;background:none!important;color:var(--wtt-ink);box-shadow:none;}\n.wtt-part-option+.wtt-part-option:before{content:'';position:absolute;top:0;left:43px;right:0;height:.5px;background:var(--wtt-separator);}\n.wtt-part-option svg{width:18px;height:18px;color:var(--wtt-muted);}.wtt-part-buddies svg{color:#b88d6d;}.wtt-part-whale svg{color:#688fe7;}.wtt-part-flow svg{color:#9b88cc;}.wtt-part-matrix svg{color:#69ae99;}\n.wtt-part-copy{flex:1;min-width:0;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;}\n.wtt-part-option .wtt-part-name{font-size:12px;font-weight:400;line-height:1.5;}\n.wtt-part-effect{font-size:10px;line-height:1.5;color:var(--wtt-muted);text-align:right;}\n.wtt-part-check{position:static;flex-shrink:0;width:12px;min-width:12px;font-size:13px!important;color:var(--wtt-accent);}\n.wtt-part-option:focus-within{outline:2px solid var(--wtt-accent);outline-offset:-2px;}\n.wtt-options{background:var(--wtt-group);border-radius:13px;padding:0 14px;}.wtt-option{min-height:48px;}.wtt-option>span{font-size:13px;}\n.wtt-segments{background:color-mix(in srgb,var(--wtt-ink) 6%,transparent);border-radius:7px;}.wtt-segments button{font-size:11px;min-height:26px;padding:3px 8px;}\n.wtt-segments button[aria-pressed=true]{background:var(--wtt-surface);color:var(--wtt-ink);box-shadow:0 1px 3px #0002;}\n@media(max-width:380px){.wtt-quick-value{max-width:100px}.wtt-theme-name{font-size:11px}.wtt-part-effect{font-size:9px}}\n",
+      "\n/* iOS-style inset groups, compact state values, and wallpaper-like previews. */\n.wtt-panel *,.wtt-settings *{box-sizing:border-box;}\n.wtt-panel,.wtt-settings{--wtt-accent:#0a84ff;--wtt-group:color-mix(in srgb,var(--wtt-ink) 5%,var(--dsw-alias-bg-base,#1c1c1e));--wtt-separator:color-mix(in srgb,var(--wtt-ink) 9%,transparent);font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','PingFang SC',sans-serif;}\n.wtt-panel{border-radius:20px;padding:18px;box-shadow:0 16px 48px #0002,0 2px 8px #0001;}\n.wtt-settings{max-width:460px;}.wtt-controls-settings{padding:0;border:0;background:transparent;border-radius:0;gap:22px;}\n.wtt-controls-compact{gap:18px;}.wtt-heading h3{font-size:17px!important;font-weight:600;letter-spacing:-.4px;}\n.wtt-preview{color:var(--wtt-accent);background:color-mix(in srgb,var(--wtt-accent) 10%,transparent);min-height:30px;padding:5px 11px;gap:5px;font-size:12px!important;}\n.wtt-preview:hover{color:var(--wtt-accent);background:color-mix(in srgb,var(--wtt-accent) 16%,transparent);}\n.wtt-theme-picker{gap:12px;}.wtt-theme-intro strong{font-size:12px;font-weight:500;color:var(--wtt-muted);padding-left:2px;}\n.wtt-themes{gap:14px 12px;}.wtt-theme{gap:8px;min-height:0;padding:0;border:0;border-radius:0;background:transparent;align-items:stretch;text-align:center;color:var(--wtt-ink);}\n.wtt-theme:hover,.wtt-theme[aria-pressed=true]{background:transparent;border-color:transparent;box-shadow:none;}\n.wtt-theme-preview{display:block;position:relative;overflow:hidden;height:82px;width:100%;border-radius:10px;border:1px solid #0000000d;box-sizing:border-box;contain:layout paint style;}\n.wtt-controls-settings .wtt-theme-preview{height:112px;}\n.wtt-theme[aria-pressed=true] .wtt-theme-preview{outline:2px solid var(--wtt-accent);outline-offset:3px;}\n.wtt-theme:hover .wtt-theme-preview{filter:brightness(1.04);}\n.wtt-theme-name{font-size:12px;font-weight:500;line-height:1.4;letter-spacing:-.1px;}\n.wtt-theme-check{display:none;position:absolute;right:7px;bottom:7px;top:auto;width:18px;height:18px;border-radius:50%;background:var(--wtt-accent);color:white;font:700 11px/18px -apple-system,BlinkMacSystemFont,sans-serif;text-align:center;box-shadow:0 0 0 2px #fff9;}\n.wtt-theme[aria-pressed=true] .wtt-theme-check{display:block;}\n.wtt-art-buddies{background:repeating-linear-gradient(0deg,transparent 0 13px,#cba47712 13px 14px),linear-gradient(130deg,#fff6e3,#f2d9bd);}\n.wtt-art-buddies:before{content:'';position:absolute;width:28px;height:13px;top:13px;left:24%;background:#c5d9cbb3;transform:rotate(-16deg);}\n.wtt-art-pet{position:absolute;background-size:contain;background-position:center;background-repeat:no-repeat;width:49px;height:49px;bottom:8px;left:calc(50% - 43px);}\n.wtt-art-dog{width:44px;height:44px;left:calc(50% + 1px);bottom:9px;}\n.wtt-art-cookie{position:absolute;width:18px;height:12px;top:18px;right:22%;background-size:contain;background-repeat:no-repeat;transform:rotate(22deg);}\n.wtt-art-whale{background:linear-gradient(145deg,#d8f2ff,#aac8ff);}\n.wtt-art-whale:before,.wtt-art-whale:after{content:'';position:absolute;left:-12%;right:-12%;height:38px;bottom:-19px;background:#ffffff61;border-radius:50%;transform:rotate(-5deg);}\n.wtt-art-whale:after{bottom:-25px;transform:rotate(7deg);background:#ffffff78;}\n.wtt-art-whale-shape{position:absolute;width:64px;height:54px;left:calc(50% - 32px);top:20%;background-size:contain;background-repeat:no-repeat;background-position:center;transform:rotate(-8deg);}\n.wtt-art-bubble{position:absolute;width:5px;height:5px;border:1px solid #4d6bfe88;border-radius:50%;left:28%;top:28%;background:#fff4;}\n.wtt-art-bubble-1{width:3px;height:3px;left:34%;top:19%;}.wtt-art-bubble-2{width:4px;height:4px;left:74%;top:42%;}\n.wtt-art-flow{background:radial-gradient(ellipse at 15% 100%,#2d697b,transparent 65%),linear-gradient(135deg,#131b35,#3c3167);}\n.wtt-art-flow:before{content:'';position:absolute;left:-25%;top:25%;width:150%;height:52%;border-radius:50%;background:linear-gradient(0deg,transparent,#6dddce77,#a6a9ff77,transparent);filter:blur(7px);transform:rotate(-17deg);}\n.wtt-art-star{position:absolute;right:19%;top:28%;height:1px;width:28px;background:linear-gradient(90deg,transparent,#eff6ff);transform:rotate(-32deg);}\n.wtt-art-star-1{right:57%;top:63%;width:18px;opacity:.6;}.wtt-art-star-2{right:30%;top:74%;width:11px;opacity:.45;}\n.wtt-art-matrix{background:radial-gradient(ellipse at 50% 100%,#173c43,#112832 70%);}\n.wtt-art-leds{position:absolute;left:12%;right:12%;bottom:17%;height:65%;display:flex;align-items:flex-end;justify-content:center;gap:4px;}\n.wtt-art-leds i{width:7px;max-width:6%;background:repeating-linear-gradient(0deg,var(--wtt-led-color) 0 4px,transparent 4px 7px);}\n.wtt-quick-switches{display:flex;flex-direction:column;gap:0;margin-top:8px;overflow:hidden;border-radius:13px;background:var(--wtt-group);}\n.wtt-quick-switch{position:relative;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:12px;min-height:48px;padding:11px 14px;border:0;border-radius:0;background:none;}\n.wtt-quick-switch+.wtt-quick-switch:before{content:'';position:absolute;left:14px;right:0;top:0;height:.5px;background:var(--wtt-separator);}\n.wtt-quick-copy{display:block;font-size:13px;font-weight:400;line-height:1.5;}\n.wtt-quick-value{font-size:11px;line-height:1.5;color:var(--wtt-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:140px;}\n.wtt-switch{width:36px;height:22px;background:color-mix(in srgb,var(--wtt-ink) 17%,transparent);}\n.wtt-switch:after{width:18px;height:18px;left:2px;top:2px;box-shadow:0 1px 3px #0002;}\n.wtt-switch:checked{background:var(--wtt-accent);}.wtt-switch:checked:after{transform:translateX(14px);}\n.wtt-theme-custom{border:0;background:none;border-radius:0;padding:0 2px;flex-direction:row;align-items:center;justify-content:space-between;gap:8px;font-size:11px;color:var(--wtt-muted);}\n.wtt-theme-restore{text-decoration:none;color:var(--wtt-accent);font-size:11px!important;}\n.wtt-advanced{border:0;}.wtt-advanced>summary{padding:13px 14px;min-height:48px;border-radius:13px;background:var(--wtt-group);font-size:13px;font-weight:400;}\n.wtt-advanced-label{display:block;}.wtt-advanced-chevron{width:6px;height:6px;transform:rotate(-45deg);margin:0 2px 0 0;color:var(--wtt-muted);}\n.wtt-advanced[open] .wtt-advanced-chevron{transform:rotate(45deg);margin-top:-4px;}.wtt-advanced-body{gap:20px;margin-top:20px;}\n.wtt-effect-group{border:0;border-radius:0;padding:0;}.wtt-group-heading{min-height:0;padding:0 14px;font-size:12px;font-weight:400;color:var(--wtt-muted);}\n.wtt-group-choices{margin-top:8px;}.wtt-group-choices>.wtt-presets{display:flex;flex-direction:column;gap:0;border-radius:13px;overflow:hidden;background:var(--wtt-group);}\n.wtt-part-option,.wtt-controls-settings .wtt-part-option{position:relative;display:flex;align-items:center;gap:11px;min-height:48px;padding:12px 14px;border:0;border-radius:0;background:none!important;color:var(--wtt-ink);box-shadow:none;}\n.wtt-part-option+.wtt-part-option:before{content:'';position:absolute;top:0;left:43px;right:0;height:.5px;background:var(--wtt-separator);}\n.wtt-part-option svg{width:18px;height:18px;color:var(--wtt-muted);}.wtt-part-buddies svg{color:#b88d6d;}.wtt-part-whale svg{color:#688fe7;}.wtt-part-flow svg{color:#9b88cc;}.wtt-part-matrix svg{color:#69ae99;}\n.wtt-part-copy{flex:1;min-width:0;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;}\n.wtt-part-option .wtt-part-name{font-size:12px;font-weight:400;line-height:1.5;}\n.wtt-part-effect{font-size:10px;line-height:1.5;color:var(--wtt-muted);text-align:right;}\n.wtt-part-check{position:static;flex-shrink:0;width:12px;min-width:12px;font-size:13px!important;color:var(--wtt-accent);}\n.wtt-part-option:focus-within{outline:2px solid var(--wtt-accent);outline-offset:-2px;}\n.wtt-options{background:var(--wtt-group);border-radius:13px;padding:0 14px;}.wtt-option{min-height:48px;}.wtt-option>span{font-size:13px;}\n.wtt-segments{background:color-mix(in srgb,var(--wtt-ink) 6%,transparent);border-radius:7px;}.wtt-segments button{font-size:11px;min-height:26px;padding:3px 8px;}\n.wtt-segments button[aria-pressed=true]{background:var(--wtt-surface);color:var(--wtt-ink);box-shadow:0 1px 3px #0002;}\n@media(max-width:380px){.wtt-quick-value{max-width:100px}.wtt-theme-name{font-size:11px}.wtt-part-effect{font-size:9px}}\n",
       "\n/* Compact layout: short labels and switches, with no secondary descriptions. */\n.wtt-settings{max-width:420px;}.wtt-controls-settings{gap:14px;}.wtt-controls-compact{gap:12px;}.wtt-panel{padding:14px;border-radius:18px;}\n.wtt-theme-picker{gap:8px;}.wtt-themes{gap:10px 8px;}.wtt-theme{gap:6px;}.wtt-theme-preview{height:58px;border-radius:8px;}\n.wtt-controls-settings .wtt-themes{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;}.wtt-controls-settings .wtt-theme-preview{height:64px;}\n.wtt-theme-name{font-size:11px;}.wtt-theme-check{width:15px;height:15px;right:5px;bottom:5px;font-size:10px;line-height:15px;}\n.wtt-art-pet{width:36px;height:36px;left:calc(50% - 31px);bottom:5px;}.wtt-art-dog{width:33px;height:33px;left:calc(50% + 1px);bottom:6px;}\n.wtt-art-buddies:before{width:20px;height:9px;top:8px;}.wtt-art-cookie{width:13px;height:9px;top:10px;right:19%;}\n.wtt-art-whale-shape{width:44px;height:37px;left:calc(50% - 22px);top:16%;}.wtt-art-leds{gap:2px;}.wtt-art-leds i{width:4px;}\n.wtt-quick-switches{margin-top:4px;border-radius:11px;}.wtt-quick-switch{grid-template-columns:1fr auto;gap:10px;min-height:42px;padding:8px 12px;}.wtt-quick-copy{font-size:12px;}\n.wtt-switch{width:32px;height:20px;}.wtt-switch:after{width:16px;height:16px;}.wtt-switch:checked:after{transform:translateX(12px);}\n.wtt-preview{min-height:27px;padding:4px 9px;font-size:11px!important;}.wtt-heading h3{font-size:16px!important;}\n.wtt-advanced>summary{min-height:42px;padding:11px 12px;border-radius:11px;font-size:12px;}.wtt-advanced-body{gap:14px;margin-top:14px;}\n.wtt-group-heading{padding:0 12px;font-size:11px;}.wtt-group-choices{margin-top:6px;}.wtt-group-choices>.wtt-presets{border-radius:11px;}\n.wtt-part-option,.wtt-controls-settings .wtt-part-option{min-height:42px;padding:9px 12px;gap:9px;}.wtt-part-copy{display:block;}.wtt-part-option .wtt-part-name{font-size:12px;}\n.wtt-options{border-radius:11px;padding:0 12px;}.wtt-option,.wtt-controls-settings .wtt-option{min-height:42px;}.wtt-option>span{font-size:12px;}.wtt-segments button{min-height:24px;font-size:10px;}\n@media(max-width:360px){.wtt-controls-settings .wtt-themes{grid-template-columns:repeat(2,minmax(0,1fr));}}\n",
       "\n/* One-line toolbar, one-line theme gallery, and a compact 2\u00d72 switch group. */\n.wtt-settings{max-width:400px;padding:12px 0 16px;}.wtt-controls-settings,.wtt-controls-compact{gap:10px;}.wtt-panel{padding:12px;border-radius:16px;}\n.wtt-heading{gap:8px;}.wtt-heading h3{font-size:14px!important;}.wtt-header-actions{display:flex;align-items:center;gap:8px;}.wtt-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;}.wtt-sound-toggle{display:flex;align-items:center;gap:10px;font-size:12px;cursor:pointer;}.wtt-language-inline{display:flex;align-items:center;align-self:flex-end;}\n.wtt-visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}\n.wtt-language-inline .wtt-segments{padding:2px;gap:1px;}.wtt-language-inline .wtt-segments button{min-height:22px;padding:2px 6px;font-size:10px;}\n.wtt-preview{min-height:25px;padding:3px 7px;font-size:10px!important;}.wtt-preview svg{width:10px;height:10px;}\n.wtt-theme-picker{gap:10px;}.wtt-themes,.wtt-controls-settings .wtt-themes{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;}.wtt-theme{gap:5px;}\n.wtt-theme-preview{height:46px;border-radius:7px;}.wtt-controls-settings .wtt-theme-preview{height:52px;}.wtt-theme-name{font-size:10px;line-height:1.3;white-space:nowrap;}.wtt-controls-compact .wtt-theme-name{font-size:9px;}\n.wtt-art-pet{width:29px;height:29px;left:calc(50% - 25px);bottom:4px;}.wtt-art-dog{width:27px;height:27px;left:calc(50% + 1px);bottom:5px;}.wtt-art-cookie{width:11px;height:8px;top:7px;}.wtt-art-whale-shape{width:36px;height:31px;left:calc(50% - 18px);top:14%;}\n.wtt-art-leds{gap:2px;}.wtt-art-leds i{max-height:90%;}.wtt-theme-check{width:13px;height:13px;font-size:9px;line-height:13px;right:4px;bottom:4px;}\n.wtt-quick-switches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:0;border-radius:10px;}\n.wtt-quick-switch{min-height:40px;padding:8px 10px;gap:8px;}.wtt-quick-copy{font-size:12px;}.wtt-quick-switches{overflow:visible;}.wtt-fullscreen-copy{flex-direction:row;align-items:center;gap:8px;line-height:1.2;}.wtt-fullscreen-help svg{display:block;transform:translateY(2px);}.wtt-fullscreen-help{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;width:14px;height:14px;color:var(--wtt-muted);cursor:help;outline-offset:3px;}.wtt-fullscreen-help:after{content:attr(data-tooltip);position:absolute;left:-24px;bottom:calc(100% + 8px);z-index:3;white-space:nowrap;pointer-events:none;padding:7px 9px;border:1px solid var(--wtt-line);border-radius:7px;background:var(--wtt-surface);color:var(--wtt-ink);box-shadow:0 3px 12px #0002;font:400 11px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;opacity:0;visibility:hidden;transition:opacity 120ms ease-out;}.wtt-fullscreen-help:hover:after,.wtt-fullscreen-help:focus-visible:after{opacity:1;visibility:visible;}\n.wtt-quick-switch:before{display:none;}.wtt-quick-switch:nth-child(n+3):before{display:block;left:10px;right:10px;}\n.wtt-quick-switch:nth-child(odd):after{content:'';position:absolute;top:9px;bottom:9px;right:0;width:.5px;background:var(--wtt-separator);}\n",
-      ".wtt-panel{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;contain:layout style;}\n.wtt-themes,.wtt-controls-settings .wtt-themes{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;}\n.wtt-art-winter{background:linear-gradient(180deg,#131b26 0%,#1d2b3c 68%,#26384d 100%);overflow:hidden;}\n.wtt-art-winter-drift{position:absolute;left:7px;right:7px;bottom:14px;height:10px;border-radius:10px 10px 0 0;background:radial-gradient(ellipse at 28% 100%,#ffffff 56%,transparent 59%),radial-gradient(ellipse at 72% 100%,#e6f3ff 62%,transparent 65%);}\n.wtt-art-winter-bar{position:absolute;left:7px;right:7px;bottom:4px;height:12px;border-radius:5px;border:1px solid #82a9cc66;background:#1a2430cc;}\n.wtt-art-winter-dot{position:absolute;border-radius:50%;background:#ffffff;opacity:.9;}\n.wtt-art-winter-dot-0{left:18%;top:18%;width:3px;height:3px;}\n.wtt-art-winter-dot-1{left:46%;top:30%;width:2.5px;height:2.5px;opacity:.72;}\n.wtt-art-winter-dot-2{left:74%;top:16%;width:3px;height:3px;opacity:.85;}\n.wtt-art-winter-dot-3{left:32%;top:50%;width:2px;height:2px;opacity:.65;}\n.wtt-snowflake{border-radius:0;background:center/contain no-repeat;filter:drop-shadow(0 0 4px #b8e0ff88);}\n.wtt-snow-clear-btn{position:fixed;left:0;top:0;z-index:11;display:inline-flex;align-items:center;justify-content:center;height:24px;padding:0 11px;border-radius:999px;border:1px solid rgba(186,220,252,.36);background:rgba(22,30,41,.9);color:#eaf5ff;font:500 11px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;letter-spacing:.03em;box-shadow:0 3px 10px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.12);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .16s ease,background .15s ease,border-color .15s ease;will-change:opacity;}\n.wtt-snow-clear-btn.visible{opacity:1;pointer-events:auto;}\n.wtt-snow-clear-btn:hover{background:rgba(34,48,66,.96);border-color:rgba(212,235,255,.72);color:#ffffff;}\n.wtt-theme-name{overflow:hidden;text-overflow:ellipsis;}\n.wtt-art-whaleGirl{background:radial-gradient(ellipse at 50% 100%,#fcf7ff,#cce6ff 75%);}\n.wtt-art-girl{display:block;position:absolute;inset:0;background-size:auto 112%;background-position:center 45%;background-repeat:no-repeat;}\n.wtt-girl-track{position:absolute;bottom:0;height:120px;overflow:hidden;pointer-events:none;}\n.wtt-girl-sprite{display:block;width:110px;height:116.47px;background-repeat:no-repeat;pointer-events:none;}\n.wtt-combo-whaleGirl{min-width:174px;}\n.wtt-combo-whaleGirl>.wtt-combo-row,.wtt-combo-whaleGirl>.wtt-combo-bar{visibility:hidden;}\n.wtt-girl-card{display:none;position:absolute;right:0;bottom:0;width:174px;height:86px;box-sizing:border-box;border:1px solid #c9dcf4;border-radius:18px;background:linear-gradient(130deg,#f2fafff5,#e8ebfff5);box-shadow:0 4px 18px #233b7820;color:#344d81;}\n.wtt-combo-whaleGirl .wtt-girl-card{display:flex;align-items:center;justify-content:flex-end;padding:10px 12px;}\n.wtt-girl-card .wtt-girl-sprite{position:absolute;left:-7px;bottom:0;width:99px;height:104.82px;}\n.wtt-girl-copy{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:69px;}\n.wtt-girl-word{font:600 10px/1.2 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.12em;color:#667db0;}\n.wtt-girl-num{font:800 28px/1 ui-rounded,-apple-system,sans-serif;font-variant-numeric:tabular-nums;}\n.wtt-girl-caption{font:500 9px/1.3 -apple-system,BlinkMacSystemFont,sans-serif;white-space:nowrap;color:#64759d;}\n.wtt-girl-trackbar{width:58px;height:3px;border-radius:3px;background:#c5d6ef;overflow:hidden;}\n.wtt-girl-fill{height:100%;background:#769de0;transform-origin:left;}\n",
+      ".wtt-panel{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;contain:layout style;padding:13px 14px;}\n.wtt-settings{max-width:440px;}\n.wtt-themes,.wtt-controls-settings .wtt-themes{grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;}\n.wtt-theme-section{display:flex;flex-direction:column;gap:6px;}\n.wtt-theme-section+.wtt-theme-section{padding-top:9px;border-top:1px solid var(--wtt-line);}\n.wtt-controls-settings .wtt-theme-picker{gap:14px;}\n.wtt-controls-settings .wtt-theme-section{gap:8px;}\n.wtt-controls-settings .wtt-theme-section+.wtt-theme-section{padding-top:12px;}\n.wtt-theme-section-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:0 2px;}\n.wtt-theme-section-title{font-size:11px;font-weight:600;color:var(--wtt-ink);opacity:.88;letter-spacing:.01em;}\n.wtt-theme-section-hint{font-size:10px;color:var(--wtt-muted);opacity:.78;}\n.wtt-controls-compact .wtt-theme-section-title{font-size:10px;}\n.wtt-controls-compact .wtt-theme-section-hint{font-size:9px;}\n.wtt-quick-switches-ambient .wtt-fullscreen-help:after{left:auto;right:-24px;}\n.wtt-art-winter{background:linear-gradient(180deg,#0f1826 0%,#1a2b40 68%,#233952 100%);overflow:hidden;}\n.wtt-art-rain{background:linear-gradient(180deg,#0d1624 0%,#162840 68%,#1f3754 100%);overflow:hidden;}\n.wtt-art-sakura{background:linear-gradient(180deg,#1f1629 0%,#34213d 68%,#472c50 100%);overflow:hidden;}\n.wtt-art-meadow{background:linear-gradient(180deg,#0e1b13 0%,#172d1d 68%,#203f25 100%);overflow:hidden;}\n.wtt-art-maple{background:linear-gradient(180deg,#231614 0%,#3b2219 68%,#4f2c1e 100%);overflow:hidden;}\n.wtt-art-scene{position:absolute;inset:0;display:block;background:center/cover no-repeat;}\n.wtt-art-winter-bar{position:absolute;left:7px;right:7px;bottom:4px;height:12px;border-radius:5px;border:1px solid #82a9cc66;background:#1a2430cc;}\n.wtt-snowflake,.wtt-nature-spark{border-radius:0;background:center/contain no-repeat;}\n.wtt-snowflake{filter:drop-shadow(0 0 4px #b8e0ff88);}\n.wtt-snowflake-light{filter:drop-shadow(0 0 3px #88b4e366);}\n.wtt-snow-clear-btn{position:fixed;left:0;top:0;z-index:11;display:inline-flex;align-items:center;justify-content:center;height:24px;padding:0 11px;border-radius:999px;border:1px solid rgba(186,220,252,.36);background:rgba(22,30,41,.9);color:#eaf5ff;font:500 11px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;letter-spacing:.03em;box-shadow:0 3px 10px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.12);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .16s ease,background .15s ease,border-color .15s ease;will-change:opacity;}\n.wtt-snow-clear-btn.visible{opacity:1;pointer-events:auto;}\n.wtt-snow-clear-btn:hover{background:rgba(34,48,66,.96);border-color:rgba(212,235,255,.72);color:#ffffff;}\n.wtt-snow-clear-btn.wtt-light{border-color:rgba(136,180,227,.58);background:rgba(242,248,255,.94);color:#3b6ea5;box-shadow:0 3px 10px rgba(84,132,188,.14),inset 0 1px 0 rgba(255,255,255,.88);}\n.wtt-snow-clear-btn.wtt-light:hover{background:rgba(226,240,253,.98);border-color:rgba(104,158,218,.82);color:#265387;}\n.wtt-plant-actions,.wtt-plant-actions *,.wtt-rain-actions,.wtt-rain-actions *{box-sizing:border-box;}\n.wtt-plant-actions{position:fixed;left:0;top:0;z-index:11;display:inline-flex;align-items:center;gap:5px;opacity:0;pointer-events:none;transition:opacity .16s ease;will-change:opacity;}\n.wtt-plant-actions.visible{opacity:1;pointer-events:auto;}\n.wtt-plant-btn{appearance:none;-webkit-appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:4px;height:26px;min-height:0;margin:0;padding:0 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--dsw-alias-label-primary,#f5f5f7) 14%,transparent);background:color-mix(in srgb,var(--dsw-alias-bg-overlay,#1b1c20) 90%,transparent);color:var(--dsw-alias-label-primary,#f3f4f6);font:500 11px/1 -apple-system,BlinkMacSystemFont,'SF Pro Text','PingFang SC',sans-serif;letter-spacing:.02em;box-shadow:0 2px 10px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.08);cursor:pointer;white-space:nowrap;flex:none;transition:background .15s ease,border-color .15s ease,color .15s ease,transform .12s ease,opacity .15s ease;}\n.wtt-plant-btn svg{display:block;flex-shrink:0;opacity:.85;}\n.wtt-plant-btn span,.wtt-rain-seg-btn span{line-height:1;}\n.wtt-plant-btn:hover{border-color:color-mix(in srgb,var(--dsw-alias-label-primary,#f5f5f7) 32%,transparent);background:color-mix(in srgb,var(--dsw-alias-bg-layer-2,#26282e) 94%,transparent);}\n.wtt-plant-btn:active{transform:scale(.96);}\n.wtt-plant-btn.wtt-plant-btn-primary{background:var(--dsw-alias-label-primary,#f5f5f7);color:var(--dsw-alias-bg-base,#141518);border-color:transparent;box-shadow:0 3px 12px rgba(0,0,0,.28);}\n.wtt-plant-btn.wtt-plant-btn-primary:hover{filter:brightness(.94);background:var(--dsw-alias-label-primary,#f5f5f7);border-color:transparent;}\n.wtt-plant-btn.wtt-plant-btn-muted{opacity:.58;}\n.wtt-plant-btn.wtt-plant-btn-active{border-color:color-mix(in srgb,var(--wtt-plant-accent,#f6b8ce) 75%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,var(--wtt-plant-accent,#f6b8ce) 35%,transparent),0 3px 12px rgba(0,0,0,.24);}\n.wtt-plant-actions[data-plant=sakura]{--wtt-plant-accent:#f6b8ce;}\n.wtt-plant-actions[data-plant=maple]{--wtt-plant-accent:#f4b362;}\n.wtt-plant-actions[data-plant=meadow]{--wtt-plant-accent:#9ad149;}\n.wtt-rain-actions{position:fixed;left:0;top:0;z-index:11;display:inline-flex;align-items:center;gap:6px;opacity:0;pointer-events:none;transition:opacity .16s ease;will-change:opacity;}\n.wtt-rain-actions.visible{opacity:1;pointer-events:auto;}\n.wtt-rain-seg{display:inline-flex;align-items:center;padding:2px;gap:2px;height:26px;min-height:0;margin:0;border-radius:999px;border:1px solid color-mix(in srgb,var(--dsw-alias-label-primary,#f5f5f7) 14%,transparent);background:color-mix(in srgb,var(--dsw-alias-bg-overlay,#1b1c20) 90%,transparent);box-shadow:0 2px 10px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.08);flex:none;}\n.wtt-rain-seg-btn{appearance:none;-webkit-appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:4px;height:20px;min-height:0;margin:0;padding:0 9px;border:0;border-radius:999px;background:transparent;color:color-mix(in srgb,var(--dsw-alias-label-primary,#f3f4f6) 66%,transparent);font:500 11px/1 -apple-system,BlinkMacSystemFont,'SF Pro Text','PingFang SC',sans-serif;letter-spacing:.02em;cursor:pointer;white-space:nowrap;flex:none;transition:background .15s ease,color .15s ease,box-shadow .15s ease;}\n.wtt-rain-seg-btn svg{display:block;flex-shrink:0;opacity:.82;}\n.wtt-rain-seg-btn:hover{color:var(--dsw-alias-label-primary,#f5f5f7);}\n.wtt-rain-seg-btn[aria-pressed=true]{background:var(--dsw-alias-label-primary,#f5f5f7);color:var(--dsw-alias-bg-base,#141518);box-shadow:0 1px 4px rgba(0,0,0,.18);}\n.wtt-rain-seg-btn[aria-pressed=true] svg{opacity:1;}\n.wtt-rain-bolt-btn{height:26px;min-height:0;padding:0 10px;}\n.wtt-rain-bolt-btn:hover{border-color:color-mix(in srgb,#7fb8ff 58%,transparent);}\n.wtt-theme-name{overflow:hidden;text-overflow:ellipsis;}\n.wtt-art-whaleGirl{background:radial-gradient(ellipse at 50% 100%,#fcf7ff,#cce6ff 75%);}\n.wtt-art-girl{display:block;position:absolute;inset:0;background-size:auto 112%;background-position:center 45%;background-repeat:no-repeat;}\n.wtt-girl-track{position:absolute;bottom:0;height:120px;overflow:hidden;pointer-events:none;}\n.wtt-girl-sprite{display:block;width:110px;height:116.47px;background-repeat:no-repeat;pointer-events:none;}\n.wtt-combo-whaleGirl{min-width:174px;}\n.wtt-combo-whaleGirl>.wtt-combo-row,.wtt-combo-whaleGirl>.wtt-combo-bar{visibility:hidden;}\n.wtt-girl-card{display:none;position:absolute;right:0;bottom:0;width:174px;height:86px;box-sizing:border-box;border:1px solid #c9dcf4;border-radius:18px;background:linear-gradient(130deg,#f2fafff5,#e8ebfff5);box-shadow:0 4px 18px #233b7820;color:#344d81;}\n.wtt-combo-whaleGirl .wtt-girl-card{display:flex;align-items:center;justify-content:flex-end;padding:10px 12px;}\n.wtt-girl-card .wtt-girl-sprite{position:absolute;left:-7px;bottom:0;width:99px;height:104.82px;}\n.wtt-girl-copy{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:69px;}\n.wtt-girl-word{font:600 10px/1.2 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.12em;color:#667db0;}\n.wtt-girl-num{font:800 28px/1 ui-rounded,-apple-system,sans-serif;font-variant-numeric:tabular-nums;}\n.wtt-girl-caption{font:500 9px/1.3 -apple-system,BlinkMacSystemFont,sans-serif;white-space:nowrap;color:#64759d;}\n.wtt-girl-trackbar{width:58px;height:3px;border-radius:3px;background:#c5d6ef;overflow:hidden;}\n.wtt-girl-fill{height:100%;background:#769de0;transform-origin:left;}\n",
       "\n/* Big chonky fish: a small, transparent expression and count. */\n.wtt-heart{border-radius:0;background-size:contain;background-position:center;background-repeat:no-repeat;}\n.wtt-combo-whaleGirl{min-width:116px;}\n.wtt-girl-card{width:116px;height:56px;border:0;border-radius:0;background:none;box-shadow:none;color:#6883bc;}\n.wtt-combo-whaleGirl .wtt-girl-card{padding:3px 0;}\n.wtt-girl-card .wtt-girl-sprite{left:-2px;bottom:0;width:66px;height:69.88px;}\n.wtt-girl-copy{min-width:48px;gap:3px;}\n.wtt-girl-word{font-size:8px;letter-spacing:.06em;color:inherit;}\n.wtt-girl-num{font-size:22px;color:inherit;text-shadow:0 1px 1px #ffffff50;}\n.wtt-girl-caption{display:none;}\n.wtt-girl-trackbar{width:36px;height:2px;background:#8da7ce30;}\n.wtt-girl-fill{background:#8da7ce;}\n",
     ].join('');
 
@@ -996,21 +1056,40 @@ window.__ModuleLoader__.load({
       '<path d="M61 53 A11 11 0 0 1 83 53 Z" fill="#0f172a"/>' +
       '</svg>';
 
+    const WIPER_SVG =
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 38" fill="none">' +
+      '<defs>' +
+      '<linearGradient id="wb" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#bae6fd"/><stop offset="55%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#0284c7"/></linearGradient>' +
+      '<linearGradient id="wm" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#cbd5e1"/><stop offset="100%" stop-color="#64748b"/></linearGradient>' +
+      '</defs>' +
+      '<rect x="6" y="10" width="34" height="17" rx="8" fill="url(#wb)" stroke="#0369a1" stroke-width="1.3"/>' +
+      '<rect x="13" y="13" width="16" height="4.5" rx="2.2" fill="#e0f2fe" opacity="0.65"/>' +
+      '<path d="M39 18 L52 15 L52 34 L47 34 L47 21 L39 22 Z" fill="url(#wm)"/>' +
+      '<rect x="46" y="32" width="11" height="4.5" rx="2" fill="#0f172a"/>' +
+      '<rect x="47" y="33.5" width="9" height="1.5" rx="0.7" fill="#38bdf8"/>' +
+      '<circle cx="15" cy="29" r="5" fill="#1e293b" stroke="#94a3b8" stroke-width="1.4"/>' +
+      '<circle cx="31" cy="29" r="5" fill="#1e293b" stroke="#94a3b8" stroke-width="1.4"/>' +
+      '</svg>';
+
     /* Self-contained simulation + renderer factory shared by both the OffscreenCanvas
        Web Worker (0ms main-thread render cost) and the direct fallback engine.
-       Uses native integer DPR, 1px fine-grain powder accumulation with angle-of-repose
-       physics, exact CSS superellipse(K) corner frost, zero-GC typed-array drop pools,
+       Uses native integer DPR, zero-GC typed-array drop pools, fill-only snowbanks,
        and continuous floating-point snowplow blade clipping for silky 60fps motion. */
-    function createWinterEngine(canvas, makeSurface, onStateChange) {
+    function createNatureEngine(canvas, makeSurface, onStateChange) {
       const ctx = canvas.getContext('2d', { alpha: true });
       const clampVal = (v, lo, hi) => (v < lo ? lo : v > hi ? hi : v);
-      const BAND_H = 104;
+      const isPlantMode = m => m === 'sakura' || m === 'maple' || m === 'meadow';
+      const BAND_H = 124;
       const PAD_X = 64;
       const BELOW_H = 116;
-      const MAX_DROPS = 128;
+      const MAX_DROPS = 160;
+      const MAX_PLANT_LEAVES = 660;
+      const PLANT_PX = 1.0; // 1 CSS px crisp art-pixel grid (= 2x2 physical px on Retina), unlocking true thick-to-1px delicate branches & lacy pixel foliage!
 
-      let active = false;
+      let binSize = 1;
+      let mode = null;
       let reduced = false;
+      let lightTheme = false;
       let suspended = false;
       let spanWidth = 0;
       let spanOffsetX = PAD_X;
@@ -1026,14 +1105,16 @@ window.__ModuleLoader__.load({
       let canvasW = 0;
       let canvasH = 0;
       let dpr = 1;
-      const maxHeight = 8.5;
+      let maxHeight = 8.5;
       let bins = 0;
       let heights = new Float32Array(0);
       let capProfile = new Float32Array(0);
       let relaxSteps = 0;
-      let relaxDir = false;
       let hasAccCached = false;
       let busyCached = false;
+      let plantAttachedCached = -1;
+      let plantTotalCached = -1;
+      let plantStormCached = false;
 
       let raf = 0;
       let lastTime = 0;
@@ -1043,7 +1124,70 @@ window.__ModuleLoader__.load({
       let windTarget = 0;
 
       let flakes = [];
-      let plow = null;
+      let sweeper = null;
+
+      // FeralUI Pixel-Play inspired right-side plant runtime state (sakura / maple / bush[meadow])
+      let plantState = null; // live instance for current plant mode
+      let typingBoost = 0;   // 0..1 smooth typing acceleration scalar (ramps up on keystrokes, eases when idle)
+      let plantStorm = null; // { elapsed, duration, stripTime }
+      let plantLeaves = [];  // active drifting / storm-blown pixel leaves & petals
+      let plantGround = [];  // fallen petals / leaves resting on the input card top border
+
+      // Apple Weather + SardineFish/raindrop-fx inspired Rain + Glass Droplet Adhesion/Sliding + Forked Lightning runtime state!
+      const MAX_RAIN = 150;
+      const MAX_RAIN_SPLASH = 240;
+      const MAX_RAIN_RIPPLES = 56;
+      const MAX_GLASS_DROPS = 54;
+      const RAIN_RIM_BINS = 48;
+      const rainPool = {
+        x: new Float32Array(MAX_RAIN),
+        y: new Float32Array(MAX_RAIN),
+        vy: new Float32Array(MAX_RAIN),
+        len: new Float32Array(MAX_RAIN),
+        wTop: new Float32Array(MAX_RAIN),
+        wBot: new Float32Array(MAX_RAIN),
+        alpha: new Float32Array(MAX_RAIN),
+        slant: new Float32Array(MAX_RAIN),
+        layer: new Uint8Array(MAX_RAIN),
+        count: 0,
+      };
+      const rainSplash = {
+        x: new Float32Array(MAX_RAIN_SPLASH),
+        y: new Float32Array(MAX_RAIN_SPLASH),
+        vx: new Float32Array(MAX_RAIN_SPLASH),
+        vy: new Float32Array(MAX_RAIN_SPLASH),
+        r: new Float32Array(MAX_RAIN_SPLASH),
+        age: new Float32Array(MAX_RAIN_SPLASH),
+        life: new Float32Array(MAX_RAIN_SPLASH),
+        alpha: new Float32Array(MAX_RAIN_SPLASH),
+        bright: new Uint8Array(MAX_RAIN_SPLASH),
+        count: 0,
+      };
+      const rainRipples = {
+        x: new Float32Array(MAX_RAIN_RIPPLES),
+        y: new Float32Array(MAX_RAIN_RIPPLES),
+        ang: new Float32Array(MAX_RAIN_RIPPLES),
+        age: new Float32Array(MAX_RAIN_RIPPLES),
+        life: new Float32Array(MAX_RAIN_RIPPLES),
+        maxRx: new Float32Array(MAX_RAIN_RIPPLES),
+        crownH: new Float32Array(MAX_RAIN_RIPPLES),
+        alpha: new Float32Array(MAX_RAIN_RIPPLES),
+        count: 0,
+      };
+      const rainRimHeat = new Float32Array(RAIN_RIM_BINS);
+      let rainBeads = [];      // clinging translucent droplets along card top rounded contour
+      let glassDrops = [];     // raindrop-fx inspired clinging, coalescing & sliding 3D water beads inside [data-composer-card] glass!
+      let glassNextId = 1;
+      let glassSpawnTimer = 0;
+      let rainBolts = [];      // active exquisite forked lightning bolts
+      let rainFlash = 0;       // 0..1 smooth sheet-lightning atmospheric flash envelope
+      let rainFlashX = 0;      // X focus of current sheet-lightning glow
+      let rainBoost = 0;       // 0..1 gentle typing / squall intensity boost
+      let rainIntensity = 'drizzle'; // 'drizzle' (default serene vertical Apple light rain) | 'storm' (heavy slanted rain + lightning)
+      let rainStormMix = 0;    // 0..1 smooth live transition scalar (0=drizzle, 1=storm)
+      let rainWind = 0;        // smooth horizontal rain drift (px/s: ~0 in drizzle, -62..-98 in storm)
+      let rainWindTarget = 0;
+      let nextLightningIn = 999; // seconds until next natural lightning strike (active in storm mode)
 
       // Zero-allocation fixed typed-array drop pool (swap-remove on expiry -> zero GC!).
       let dropCount = 0;
@@ -1054,13 +1198,15 @@ window.__ModuleLoader__.load({
       const dR = new Float32Array(MAX_DROPS);
       const dAge = new Float32Array(MAX_DROPS);
       const dLife = new Float32Array(MAX_DROPS);
+      const dVar = new Uint8Array(MAX_DROPS);
 
-      let plowBitmap = null;
+      const bitmaps = { plow: null, wiper: null };
+      const plantBlueprints = {};
       let grads = {};
 
-      // Pre-render soft drop particle sprite once inside the engine's own thread.
+      // Pre-render soft particle sprites once inside the engine's own thread.
       const flakeSprite = makeSurface(16, 16);
-      const fctx = flakeSprite && flakeSprite.getContext ? flakeSprite.getContext('2d') : null;
+      const fctx = flakeSprite.getContext('2d');
       if (fctx && typeof fctx.createRadialGradient === 'function') {
         const g = fctx.createRadialGradient(8, 8, 0.5, 8, 8, 8);
         g.addColorStop(0, 'rgba(255,255,255,0.98)');
@@ -1070,21 +1216,1099 @@ window.__ModuleLoader__.load({
         fctx.fillRect(0, 0, 16, 16);
       }
 
+      const flakeSpriteLight = makeSurface(16, 16);
+      const flctx = flakeSpriteLight.getContext('2d');
+      if (flctx && typeof flctx.createRadialGradient === 'function') {
+        const g = flctx.createRadialGradient(8, 8, 0.5, 8, 8, 8);
+        g.addColorStop(0, 'rgba(136,180,227,0.96)');
+        g.addColorStop(0.45, 'rgba(166,202,238,0.72)');
+        g.addColorStop(1, 'rgba(196,222,248,0)');
+        flctx.fillStyle = g;
+        flctx.fillRect(0, 0, 16, 16);
+      }
+
+      // Pre-render ultra-slender Apple Weather / web-weather falling rain streak sprites (dark & light themes)
+      // — gossamer-fine 0.5..1.05px liquid streaks fading cleanly from invisible tail to soft rounded tip (never bulky spears!).
+      function makeAppleDropSprite(isLight, sharpness) {
+        const sw = 12, sh = 64;
+        const surf = makeSurface(sw, sh);
+        const g = surf.getContext('2d');
+        if (!g || typeof g.createLinearGradient !== 'function' || typeof g.arc !== 'function') return surf;
+        const cx = sw * 0.5;
+        const traceFilament = (rTip, topY, botY) => {
+          const span = Math.max(12, botY - topY);
+          g.beginPath();
+          g.moveTo(cx, topY);
+          g.quadraticCurveTo(cx + rTip * 0.34, topY + span * 0.62, cx + rTip, botY - rTip);
+          g.arc(cx, botY - rTip, rTip, 0, Math.PI, false);
+          g.quadraticCurveTo(cx - rTip * 0.34, topY + span * 0.62, cx, topY);
+          g.closePath();
+        };
+
+        // 1. Subtle soft atmospheric water halo along slender filament
+        const rHalo = 2.6 + (1 - sharpness) * 0.45;
+        const haloTop = 2, haloBot = sh - 1.5;
+        traceFilament(rHalo, haloTop, haloBot);
+        const hg = g.createLinearGradient(0, haloTop, 0, haloBot);
+        if (isLight) {
+          hg.addColorStop(0, 'rgba(98, 152, 218, 0)');
+          hg.addColorStop(0.45, 'rgba(88, 146, 214, 0.12)');
+          hg.addColorStop(0.88, 'rgba(74, 134, 206, 0.24)');
+          hg.addColorStop(1, 'rgba(62, 124, 198, 0.26)');
+        } else {
+          hg.addColorStop(0, 'rgba(176, 214, 255, 0)');
+          hg.addColorStop(0.45, 'rgba(186, 222, 255, 0.10)');
+          hg.addColorStop(0.88, 'rgba(206, 232, 255, 0.22)');
+          hg.addColorStop(1, 'rgba(224, 242, 255, 0.24)');
+        }
+        g.fillStyle = hg;
+        g.fill();
+
+        // 2. Gossamer-fine translucent liquid filament tapering smoothly into a slender rounded leading tip
+        const rTip = 1.65 + sharpness * 0.42;
+        const bodyTop = 4, bodyBot = sh - 2.6;
+        traceFilament(rTip, bodyTop, bodyBot);
+        const bg = g.createLinearGradient(0, bodyTop, 0, bodyBot);
+        if (isLight) {
+          bg.addColorStop(0, 'rgba(96, 152, 218, 0)');
+          bg.addColorStop(0.24, 'rgba(82, 140, 210, 0.34)');
+          bg.addColorStop(0.74, 'rgba(62, 122, 196, 0.80)');
+          bg.addColorStop(0.94, 'rgba(46, 108, 188, 0.96)');
+          bg.addColorStop(1, 'rgba(58, 120, 196, 0.82)');
+        } else {
+          bg.addColorStop(0, 'rgba(196, 226, 255, 0)');
+          bg.addColorStop(0.24, 'rgba(208, 234, 255, 0.30)');
+          bg.addColorStop(0.74, 'rgba(228, 244, 255, 0.78)');
+          bg.addColorStop(0.94, 'rgba(248, 252, 255, 0.96)');
+          bg.addColorStop(1, 'rgba(230, 245, 255, 0.80)');
+        }
+        g.fillStyle = bg;
+        g.fill();
+
+        return surf;
+      }
+
+      // Pre-render photorealistic 3D optical convex glass water-droplet sprites (inspired by SardineFish/raindrop-fx compose.glsl!)
+      // Includes: downward contact shadow, inverted sky-refraction lens shading (darker top, glowing lower caustic crescent),
+      // crisp upper-left Blinn-Phong specular highlight, and delicate glass meniscus rim!
+      function makeGlassDropSprite(isLight) {
+        const s = 32;
+        const surf = makeSurface(s, s);
+        const g = surf.getContext('2d');
+        if (!g || typeof g.createRadialGradient !== 'function' || typeof g.ellipse !== 'function') return surf;
+        const cx = 16, cy = 15.2, r = 10.2;
+
+        // 1. Soft downward gravity contact shadow directly underneath the glass bead
+        const shg = g.createRadialGradient(cx, cy + 2.7, r * 0.34, cx, cy + 2.7, r * 1.20);
+        if (isLight) {
+          shg.addColorStop(0, 'rgba(54, 94, 146, 0.34)');
+          shg.addColorStop(0.68, 'rgba(74, 114, 168, 0.16)');
+          shg.addColorStop(1, 'rgba(74, 114, 168, 0)');
+        } else {
+          shg.addColorStop(0, 'rgba(0, 6, 18, 0.56)');
+          shg.addColorStop(0.70, 'rgba(0, 8, 22, 0.24)');
+          shg.addColorStop(1, 'rgba(0, 8, 22, 0)');
+        }
+        g.fillStyle = shg;
+        g.beginPath();
+        g.arc(cx, cy + 2.7, r * 1.20, 0, Math.PI * 2);
+        g.fill();
+
+        // 2. Convex refractive liquid lens dome (real water inverts overhead light: cool darker upper dome -> luminous lower caustic!)
+        g.save();
+        g.beginPath();
+        g.arc(cx, cy, r, 0, Math.PI * 2);
+        g.clip();
+
+        const lens = g.createLinearGradient(cx, cy - r, cx, cy + r);
+        if (isLight) {
+          lens.addColorStop(0, 'rgba(78, 134, 198, 0.46)');
+          lens.addColorStop(0.42, 'rgba(148, 194, 238, 0.22)');
+          lens.addColorStop(0.78, 'rgba(218, 238, 255, 0.50)');
+          lens.addColorStop(1, 'rgba(255, 255, 255, 0.92)');
+        } else {
+          lens.addColorStop(0, 'rgba(14, 26, 46, 0.46)');
+          lens.addColorStop(0.45, 'rgba(96, 140, 192, 0.18)');
+          lens.addColorStop(0.80, 'rgba(186, 222, 255, 0.42)');
+          lens.addColorStop(1, 'rgba(238, 248, 255, 0.72)');
+        }
+        g.fillStyle = lens;
+        g.fillRect(cx - r, cy - r, r * 2, r * 2);
+
+        // Focused lower-inner caustic crescent (signature refracted water-on-glass glow!)
+        const caust = g.createRadialGradient(cx + 0.6, cy + r * 0.56, 0.5, cx + 0.6, cy + r * 0.56, r * 0.78);
+        if (isLight) {
+          caust.addColorStop(0, 'rgba(255, 255, 255, 0.94)');
+          caust.addColorStop(0.55, 'rgba(196, 226, 252, 0.46)');
+          caust.addColorStop(1, 'rgba(156, 198, 242, 0)');
+        } else {
+          caust.addColorStop(0, 'rgba(244, 250, 255, 0.80)');
+          caust.addColorStop(0.55, 'rgba(174, 214, 255, 0.34)');
+          caust.addColorStop(1, 'rgba(130, 184, 245, 0)');
+        }
+        g.fillStyle = caust;
+        g.fillRect(cx - r, cy - r, r * 2, r * 2);
+
+        // Upper-left Blinn-Phong specular glass pinpoint highlight
+        g.save();
+        g.translate(cx - r * 0.34, cy - r * 0.36);
+        g.rotate(-0.55);
+        g.fillStyle = isLight ? 'rgba(255, 255, 255, 0.98)' : 'rgba(255, 255, 255, 0.96)';
+        g.beginPath();
+        g.ellipse(0, 0, r * 0.25, r * 0.14, 0, 0, Math.PI * 2);
+        g.fill();
+        g.restore();
+
+        // Crisp subtle second micro glint
+        g.fillStyle = isLight ? 'rgba(255, 255, 255, 0.82)' : 'rgba(242, 250, 255, 0.72)';
+        g.beginPath();
+        g.arc(cx - r * 0.14, cy - r * 0.12, r * 0.085, 0, Math.PI * 2);
+        g.fill();
+
+        g.restore();
+
+        // 3. Delicate 3D meniscus edge rim (crisper upper contour + luminous translucent lower lip)
+        g.strokeStyle = isLight ? 'rgba(72, 124, 188, 0.58)' : 'rgba(164, 206, 252, 0.32)';
+        g.lineWidth = 1.15;
+        g.beginPath();
+        g.arc(cx, cy, r - 0.3, Math.PI * 1.06, Math.PI * 1.94);
+        g.stroke();
+
+        g.strokeStyle = isLight ? 'rgba(116, 166, 220, 0.64)' : 'rgba(232, 246, 255, 0.54)';
+        g.lineWidth = 1.15;
+        g.beginPath();
+        g.arc(cx, cy, r - 0.3, Math.PI * 0.10, Math.PI * 0.90);
+        g.stroke();
+
+        return surf;
+      }
+
+      function makeBeadSprite(isLight) {
+        const s = 16;
+        const surf = makeSurface(s, s);
+        const g = surf.getContext('2d');
+        if (!g || typeof g.createRadialGradient !== 'function') return surf;
+        const bg = g.createRadialGradient(6.6, 6.2, 0.6, 8, 8, 6.5);
+        if (isLight) {
+          bg.addColorStop(0, 'rgba(236, 247, 255, 0.96)');
+          bg.addColorStop(0.42, 'rgba(116, 170, 228, 0.82)');
+          bg.addColorStop(0.82, 'rgba(82, 140, 206, 0.56)');
+          bg.addColorStop(1, 'rgba(92, 148, 212, 0)');
+        } else {
+          bg.addColorStop(0, 'rgba(255, 255, 255, 0.96)');
+          bg.addColorStop(0.45, 'rgba(216, 238, 255, 0.78)');
+          bg.addColorStop(0.82, 'rgba(154, 198, 248, 0.44)');
+          bg.addColorStop(1, 'rgba(130, 182, 242, 0)');
+        }
+        g.fillStyle = bg;
+        g.fillRect(0, 0, s, s);
+        return surf;
+      }
+
+      const rainSpritesDark = [makeAppleDropSprite(false, 0.25), makeAppleDropSprite(false, 0.62), makeAppleDropSprite(false, 1.0)];
+      const rainSpritesLight = [makeAppleDropSprite(true, 0.25), makeAppleDropSprite(true, 0.62), makeAppleDropSprite(true, 1.0)];
+      const beadSpriteDark = makeBeadSprite(false);
+      const beadSpriteLight = makeBeadSprite(true);
+      const glassDropSpriteDark = makeGlassDropSprite(false);
+      const glassDropSpriteLight = makeGlassDropSprite(true);
+
+      const crystalSprite = makeSurface(16, 16);
+      const cctx = crystalSprite.getContext('2d');
+      if (cctx && typeof cctx.moveTo === 'function') {
+        cctx.translate(8, 8);
+        cctx.strokeStyle = '#eef7ff';
+        cctx.lineWidth = 1.2;
+        cctx.lineCap = 'round';
+        cctx.beginPath();
+        for (let k = 0; k < 3; k++) {
+          const a = (k * Math.PI) / 3;
+          const dx = Math.cos(a) * 5.5, dy = Math.sin(a) * 5.5;
+          cctx.moveTo(-dx, -dy);
+          cctx.lineTo(dx, dy);
+        }
+        cctx.stroke();
+      }
+
+      const waterSprite = makeSurface(14, 14);
+      const wctx = waterSprite.getContext('2d');
+      if (wctx && typeof wctx.createRadialGradient === 'function') {
+        const g = wctx.createRadialGradient(6, 5, 0.5, 7, 7, 6.5);
+        g.addColorStop(0, 'rgba(235,248,255,0.95)');
+        g.addColorStop(0.55, 'rgba(130,202,255,0.75)');
+        g.addColorStop(1, 'rgba(90,170,245,0)');
+        wctx.fillStyle = g;
+        wctx.fillRect(0, 0, 14, 14);
+      }
+
+      /* ---------- High-Craft Botanical Pixel-Art Plant Engine (1px-precision thick-to-fine branches + airy lacy foliage) ----------
+         Sculpted multi-taper crooked skeletons (wide gnarled root buttress tapering smoothly to razor-crisp
+         1px Bresenham forked twigs) + ~460-540 lacy/serrated pixel-art leaf/blossom clusters anchored tightly
+         to branch tips with authentic negative-space windows (never plump/round). Leaves drift gently at rest,
+         accelerate smoothly while typing, billow slowly off on Wind (起风, zero wind lines), and regrow on Regrow (重生). */
+      const PLANT_SPECS = {
+        sakura: {
+          seed: 104729,
+          rightInset: 62,
+          bark: ['#221010', '#3d1e1b', '#663831'],
+          // 8-tone painterly sakura palette matching reference: deep mauve-rose -> dusty sakura -> soft blush -> crisp light pink flecks
+          tones: ['#8f4863', '#b1607d', '#cc7a97', '#e096b1', '#efb3c9', '#f8cede', '#ffe4ef', '#fff5f9'],
+          lightX: 0.28,
+          lightY: -0.96,
+          clusterShape: 'blossom',
+          spurCount: 16,
+          baseCarpet: { halfW: 34, maxH: 3.8, moss: ['#394a28', '#526538', '#687d48'], colors: ['#b3607f', '#d484a2', '#eca9c2', '#f8cede', '#ffe7f1'] },
+          // Shorter, graceful courtyard sakura (~72px skeleton / ~78px total height) with sleek flaring trunk -> hair-fine 1px crooked twigs!
+          rawSegs: [
+            [-1,  1,   0,   2, -10,  7.6, 5.0, 0, 0], // 0: slender gracefully flared root
+            [ 0,  2, -10,   0, -20,  5.0, 3.8, 0, 0], // 1: sinuous lower trunk
+            [ 1,  0, -20,  -3, -29,  3.8, 2.7, 0, 0], // 2: upper trunk curving gently left
+            // Far-left graceful crooked bough + upturned 1px tips (group 1)
+            [ 2, -2, -26, -12, -32,  2.5, 1.7, 1, 1], // 3
+            [ 3,-12, -32, -23, -36,  1.7, 1.1, 2, 1], // 4
+            [ 4,-23, -36, -34, -39,  1.1, 0.8, 3, 1], // 5
+            [ 5,-34, -39, -41, -44,  0.8, 0.7, 3, 1], // 6: delicate curled tip
+            [ 4,-23, -36, -31, -34,  0.9, 0.7, 3, 1], // 7
+            [ 3,-16, -34, -25, -43,  1.3, 0.9, 2, 1], // 8
+            [ 8,-25, -43, -35, -49,  0.9, 0.7, 3, 1], // 9
+            [ 8,-25, -43, -28, -54,  0.9, 0.7, 3, 1], // 10
+            [10,-28, -54, -33, -59,  0.8, 0.7, 3, 1], // 11
+            // Upper-left ascending crooked limb (asymmetric tallest crest on upper-left-center!) (group 2)
+            [ 2, -3, -29, -10, -40,  2.2, 1.5, 1, 2], // 12
+            [12,-10, -40, -16, -50,  1.5, 1.0, 2, 2], // 13
+            [13,-16, -50, -19, -61,  1.0, 0.8, 3, 2], // 14
+            [14,-19, -61, -24, -68,  0.8, 0.7, 3, 2], // 15
+            [14,-19, -61, -14, -71,  0.8, 0.7, 3, 2], // 16
+            [13,-16, -50, -25, -56,  1.0, 0.8, 3, 2], // 17
+            [12,-10, -40,  -6, -52,  1.1, 0.8, 2, 2], // 18
+            [18, -6, -52,  -9, -65,  0.8, 0.7, 3, 2], // 19
+            // Central twisting leader (group 3)
+            [ 2, -3, -29,   1, -41,  2.1, 1.4, 1, 3], // 20
+            [20,  1, -41,  -1, -53,  1.4, 0.9, 2, 3], // 21
+            [21, -1, -53,   2, -64,  0.9, 0.8, 3, 3], // 22
+            [22,  2, -64,  -2, -71,  0.8, 0.7, 3, 3], // 23
+            [22,  2, -64,   9, -69,  0.8, 0.7, 3, 3], // 24
+            [20,  1, -41,   9, -51,  1.3, 0.9, 2, 3], // 25
+            [25,  9, -51,  13, -62,  0.9, 0.7, 3, 3], // 26
+            [25,  9, -51,  19, -56,  0.9, 0.7, 3, 3], // 27
+            // Right-sweeping graceful S-bough + lower drooping sakura cloud arm (group 4)
+            [ 1,  0, -23,  10, -30,  2.6, 1.7, 1, 4], // 28
+            [28, 10, -30,  18, -39,  1.7, 1.2, 2, 4], // 29
+            [29, 18, -39,  28, -44,  1.2, 0.9, 2, 4], // 30
+            [30, 28, -44,  37, -47,  0.9, 0.7, 3, 4], // 31
+            [31, 37, -47,  42, -52,  0.8, 0.7, 3, 4], // 32
+            [29, 18, -39,  24, -50,  1.1, 0.8, 2, 4], // 33
+            [33, 24, -50,  28, -59,  0.9, 0.7, 3, 4], // 34
+            [34, 28, -59,  34, -62,  0.8, 0.7, 3, 4], // 35
+            [34, 28, -59,  22, -66,  0.8, 0.7, 3, 4], // 36
+            [28, 10, -30,  20, -31,  1.4, 0.9, 2, 4], // 37: lower-right drooping sakura arm
+            [37, 20, -31,  30, -34,  0.9, 0.8, 3, 4], // 38
+            [37, 20, -31,  23, -24,  0.9, 0.7, 3, 4], // 39
+            [39, 23, -24,  30, -25,  0.8, 0.7, 3, 4], // 40
+          ],
+          // Lacy, asymmetric sakura sprays with back-depth foliage behind branches (NO hollow ring!) & ragged feathery edges!
+          lobes: [
+            // Deep back lacy layers behind dark branches (gives authentic translucency while keeping dark twigs crisp in front!)
+            [-33, -42, 10,  7, 22,  6, 0, -0.24],
+            [-22, -53, 12,  8, 26, 17, 0, -0.22],
+            [ -9, -59, 13,  9, 28, 19, 0, -0.20],
+            [  6, -57, 13,  9, 28, 25, 0, -0.18],
+            [ 20, -52, 12,  8, 26, 33, 0, -0.18],
+            [ 32, -45, 10,  7, 22, 31, 0, -0.20],
+            [ 24, -29, 10,  7, 22, 39, 0, -0.24],
+            [  2, -45, 11,  8, 20, 21, 0, -0.28], // fills upper-center behind trunk fork so it's never a hollow donut!
+            // Mid-canopy irregular asymmetric sprays (taller left-center crest, jagged stepped flanks, NO round balloon!)
+            [-39, -43,  8,  5, 18,  6, 1, -0.06],
+            [-31, -51,  9,  6, 20,  9, 1, -0.04],
+            [-27, -60,  8,  6, 18, 11, 1,  0.02],
+            [-19, -68,  9,  6, 22, 15, 1,  0.08], // asymmetric left-center crest!
+            [ -8, -71,  9,  6, 22, 16, 1,  0.10],
+            [  4, -68,  9,  6, 20, 24, 1,  0.10],
+            [ 16, -63,  9,  6, 20, 26, 1,  0.12],
+            [ 27, -60,  9,  6, 20, 35, 1,  0.12],
+            [ 36, -52,  8,  6, 18, 32, 1,  0.10],
+            [ 33, -37,  8,  5, 16, 38, 1, -0.02],
+            [ 24, -26,  8,  5, 18, 40, 1, -0.10],
+            [-23, -37,  8,  5, 16,  7, 1, -0.14],
+            // Delicate mottled foreground highlights (compact so dark branches peek gracefully through mid-crown!)
+            [-18, -62,  8,  5, 14, 14, 2,  0.14],
+            [ -3, -61,  8,  5, 16, 22, 2,  0.16],
+            [ 12, -55,  8,  5, 16, 26, 2,  0.18],
+            [ 26, -50,  8,  5, 16, 34, 2,  0.20],
+            [ 34, -44,  7,  5, 12, 31, 2,  0.14],
+            [-30, -44,  7,  5, 12,  5, 2,  0.04],
+            [ 21, -29,  7,  5, 12, 38, 2, -0.04],
+          ],
+          leafSpread: { minVx: -46, maxVx: -20, minVy: 11, maxVy: 19, swayAmp: 15 },
+        },
+        maple: {
+          seed: 224737,
+          rightInset: 70,
+          bark: ['#200f09', '#3c1f13', '#653822'],
+          // 8-tone luminous autumn maple palette: chestnut -> burnt sienna -> copper -> apricot -> warm gold -> pale cream
+          tones: ['#682e16', '#8a411d', '#ae5826', '#cc7432', '#e29543', '#f2b65a', '#fad47d', '#ffefb8'],
+          lightX: 0.16,
+          lightY: -0.98,
+          clusterShape: 'maple',
+          spurCount: 20,
+          baseCarpet: { halfW: 52, maxH: 6.2, moss: null, colors: ['#783719', '#a65024', '#cf7734', '#eaa54d', '#f8cf7a', '#ffecb7'] },
+          // Sculptural gnarled bonsai-maple (~84px skeleton / ~90px total height, ~120px span) with smooth curving buttress -> 1px twigs!
+          rawSegs: [
+            [-1,  6,   0,  11, -11, 13.0, 9.0, 0, 0], // 0: broad sculpted bonsai root leaning right
+            [ 0, 11, -11,   9, -21,  9.0, 6.6, 0, 0], // 1: smooth muscular elbow knee
+            [ 1,  9, -21,  -1, -32,  6.6, 4.6, 0, 0], // 2: sweeping diagonal trunk thrusting up-left
+            [ 2, -1, -32, -11, -45,  4.6, 3.0, 1, 2], // 3: continuing primary up-left spine
+            [ 3,-11, -45, -19, -59,  3.0, 1.8, 2, 2], // 4
+            [ 4,-19, -59, -25, -72,  1.8, 1.1, 3, 2], // 5
+            [ 5,-25, -72, -31, -82,  1.0, 0.7, 3, 2], // 6
+            [ 5,-25, -72, -17, -81,  1.0, 0.7, 3, 2], // 7
+            // Wide sprawling lower-left horizontal bough tapering to razor-thin 1px crooked twigs (group 1)
+            [ 1,  6, -23, -10, -28,  3.8, 2.4, 1, 1], // 8
+            [ 8,-10, -28, -25, -32,  2.4, 1.5, 2, 1], // 9
+            [ 9,-25, -32, -40, -36,  1.4, 0.9, 3, 1], // 10
+            [10,-40, -36, -52, -41,  0.9, 0.7, 3, 1], // 11
+            [ 9,-25, -32, -37, -28,  1.1, 0.7, 3, 1], // 12
+            [12,-37, -28, -48, -30,  0.8, 0.7, 3, 1], // 13
+            [ 8,-10, -28, -21, -40,  1.8, 1.1, 2, 1], // 14
+            [14,-21, -40, -34, -47,  1.1, 0.8, 3, 1], // 15
+            [15,-34, -47, -45, -51,  0.8, 0.7, 3, 1], // 16
+            // Mid-left & upper-left angular spreading boughs (group 2)
+            [ 3,-11, -45, -25, -53,  2.0, 1.2, 2, 2], // 17
+            [17,-25, -53, -39, -59,  1.2, 0.8, 3, 2], // 18
+            [18,-39, -59, -49, -64,  0.8, 0.7, 3, 2], // 19
+            [17,-25, -53, -33, -65,  1.0, 0.7, 3, 2], // 20
+            [ 4,-19, -59, -34, -67,  1.2, 0.8, 3, 2], // 21
+            [21,-34, -67, -43, -71,  0.8, 0.7, 3, 2], // 22
+            [ 4,-19, -59,  -9, -71,  1.2, 0.8, 3, 2], // 23
+            [23, -9, -71, -12, -83,  0.8, 0.7, 3, 2], // 24
+            // Central-right ascending open crown boughs (group 3)
+            [ 2, -1, -32,  10, -43,  3.1, 2.0, 1, 3], // 25
+            [25, 10, -43,  19, -56,  2.0, 1.2, 2, 3], // 26
+            [26, 19, -56,  27, -69,  1.2, 0.8, 3, 3], // 27
+            [27, 27, -69,  35, -76,  0.8, 0.7, 3, 3], // 28
+            [26, 19, -56,  15, -70,  1.1, 0.8, 3, 3], // 29
+            [29, 15, -70,  20, -82,  0.8, 0.7, 3, 3], // 30
+            [25, 10, -43,   3, -58,  1.6, 1.0, 2, 3], // 31
+            [31,  3, -58,   7, -73,  1.0, 0.7, 3, 3], // 32
+            [32,  7, -73,   2, -83,  0.8, 0.7, 3, 3], // 33
+            [25, 10, -43,  22, -49,  1.5, 1.0, 2, 3], // 34
+            [34, 22, -49,  35, -56,  1.0, 0.7, 3, 3], // 35
+            [35, 35, -56,  43, -61,  0.8, 0.7, 3, 3], // 36
+            // Signature bold jutting lower-right bonsai elbow arm (group 4)
+            [ 1, 10, -17,  23, -25,  4.8, 3.0, 1, 4], // 37: sculptural muscular right elbow
+            [37, 23, -25,  35, -27,  2.9, 1.7, 2, 4], // 38
+            [38, 35, -27,  46, -32,  1.6, 0.9, 3, 4], // 39
+            [39, 46, -32,  54, -37,  0.9, 0.7, 3, 4], // 40
+            [38, 35, -27,  45, -24,  1.1, 0.7, 3, 4], // 41
+            [37, 23, -25,  29, -37,  1.8, 1.1, 2, 4], // 42
+            [42, 29, -37,  40, -44,  1.1, 0.8, 3, 4], // 43
+            [43, 40, -44,  49, -49,  0.8, 0.7, 3, 4], // 44
+          ],
+          // Open, jagged 5-pointed palmate maple leaf clusters with rich russet interior depth behind trunk & spiky twin-peaked top!
+          lobes: [
+            // Deep russet-chestnut back layers (fills behind mid-boughs so there's warm depth behind branches, NEVER an empty ring!)
+            [-40, -40, 12,  7, 20, 11, 0, -0.30],
+            [-25, -55, 13,  8, 24, 18, 0, -0.28],
+            [ -7, -60, 14,  9, 26, 31, 0, -0.28],
+            [ 14, -56, 13,  9, 24, 26, 0, -0.26],
+            [ 33, -43, 12,  8, 22, 43, 0, -0.28],
+            [-20, -38, 12,  7, 20,  9, 0, -0.32],
+            [ 19, -37, 12,  7, 20, 42, 0, -0.30],
+            [ -2, -46, 12,  7, 20, 25, 0, -0.34],
+            // Mid-canopy irregular spiky maple sprays (distinct forked crown peaks, NOT a smooth dome!)
+            [-47, -40,  9,  6, 18, 11, 1, -0.02],
+            [-41, -55,  9,  6, 18, 19, 1,  0.04],
+            [-30, -72,  9,  7, 20,  6, 1,  0.12],
+            [-13, -81,  9,  7, 22, 24, 1,  0.16], // jagged left-top maple spire!
+            [  3, -78,  9,  6, 20, 33, 1,  0.16],
+            [ 20, -78,  9,  7, 22, 30, 1,  0.16], // jagged right-top maple spire!
+            [ 33, -69,  9,  6, 18, 28, 1,  0.10],
+            [ 41, -55,  9,  6, 18, 36, 1,  0.06],
+            [ 46, -36,  9,  6, 18, 40, 1, -0.04],
+            [-35, -31,  9,  5, 16, 13, 1, -0.10],
+            // Sunlit golden-apricot foreground star-leaf clusters
+            [-32, -62,  9,  6, 14, 20, 2,  0.20],
+            [-12, -67,  9,  6, 16,  7, 2,  0.22],
+            [ 10, -64,  9,  6, 16, 32, 2,  0.24],
+            [ 27, -54,  9,  6, 14, 35, 2,  0.22],
+            [ 39, -38,  9,  6, 14, 39, 2,  0.16],
+            [-23, -44,  9,  6, 14, 15, 2,  0.12],
+          ],
+          leafSpread: { minVx: -42, maxVx: -18, minVy: 13, maxVy: 21, swayAmp: 13 },
+        },
+        meadow: { // 像素灌木 (Pixel Bush — clean delicate crossed twigs + craggy, jagged, asymmetric foliage!)
+          seed: 350377,
+          rightInset: 54,
+          bark: ['#22140d', '#3f2719', '#603f2c'],
+          // 8-tone high-contrast cel-shaded green palette: deep dark cavity -> forest -> olive -> chartreuse -> sunlit lime
+          tones: ['#11250b', '#1a3611', '#274c17', '#38681d', '#4f8525', '#6ea42e', '#94c43c', '#c3e055'],
+          lightX: 0.52,
+          lightY: -0.85,
+          clusterShape: 'bush',
+          spurCount: 12,
+          baseCarpet: { halfW: 48, maxH: 3.0, grassStrip: true, colors: ['#284714', '#426b1e', '#66962a', '#90bd3c'] },
+          // Ultra-delicate crossed twin-stem shrub skeleton (thin graceful 2.2px -> 1px twigs staying neatly inside shrub contour!)
+          rawSegs: [
+            // Arching left-sweeping slender stem rooted right-of-center & curving left! (group 1)
+            [-1,  7,   0,   3,  -7, 2.3, 1.8, 0, 1], // 0
+            [ 0,  3,  -7,  -5, -13, 1.8, 1.4, 1, 1], // 1: iconic low diagonal crooked twig peeking out of dark pocket!
+            [ 1, -5, -13, -15, -19, 1.4, 1.0, 1, 1], // 2
+            [ 2,-15, -19, -24, -24, 1.0, 0.8, 2, 1], // 3
+            [ 3,-24, -24, -31, -27, 0.8, 0.7, 3, 1], // 4
+            [ 1, -5, -13, -16, -15, 1.0, 0.8, 2, 1], // 5: low far-left spreading twig
+            [ 5,-16, -15, -26, -14, 0.8, 0.7, 3, 1], // 6
+            [ 6,-26, -14, -32, -16, 0.7, 0.7, 3, 1], // 7
+            [ 2,-15, -19, -20, -29, 1.0, 0.8, 2, 1], // 8
+            [ 8,-20, -29, -26, -37, 0.8, 0.7, 3, 1], // 9
+            [ 8,-20, -29, -14, -36, 0.8, 0.7, 3, 1], // 10
+            // Upright crossing central slender stem rooted left-of-center! (group 2)
+            [-1, -5,   0,  -4, -12, 2.1, 1.6, 0, 2], // 11
+            [11, -4, -12,  -5, -25, 1.5, 1.1, 1, 2], // 12
+            [12, -5, -25,  -6, -37, 1.1, 0.8, 2, 2], // 13
+            [13, -6, -37, -11, -47, 0.8, 0.7, 3, 2], // 14: asymmetric left-of-center peak
+            [13, -6, -37,  -2, -45, 0.8, 0.7, 3, 2], // 15
+            [12, -5, -25, -14, -34, 1.0, 0.8, 2, 2], // 16
+            [16,-14, -34, -19, -43, 0.8, 0.7, 3, 2], // 17
+            [11, -4, -12,   4, -24, 1.2, 0.9, 1, 3], // 18: mid-right rising fork
+            [18,  4, -24,   9, -35, 0.9, 0.7, 2, 3], // 19
+            [19,  9, -35,  14, -42, 0.8, 0.7, 3, 3], // 20
+            [19,  9, -35,   4, -42, 0.8, 0.7, 3, 3], // 21
+            // Right-sweeping arching shrub twigs (group 4)
+            [ 0,  3,  -7,  12, -14, 1.5, 1.1, 1, 4], // 22
+            [22, 12, -14,  21, -22, 1.1, 0.8, 2, 4], // 23
+            [23, 21, -22,  28, -30, 0.8, 0.7, 3, 4], // 24
+            [22, 12, -14,  17, -26, 1.0, 0.8, 2, 4], // 25
+            [25, 17, -26,  22, -36, 0.8, 0.7, 3, 4], // 26
+            [22, 12, -14,  23, -15, 0.9, 0.7, 2, 4], // 27: low-right sprawling twig
+            [27, 23, -15,  32, -13, 0.8, 0.7, 3, 4], // 28
+            [28, 32, -13,  36, -15, 0.7, 0.7, 3, 4], // 29
+            [23, 21, -22,  31, -23, 0.8, 0.7, 3, 4], // 30
+          ],
+          // Dense, craggy, asymmetric shrub tufts (tucked cleanly down to grass base, zero sticking-out twigs, dark lower-left pocket showing crooked stem!)
+          lobes: [
+            // Deep back interior dark-green layer (behind crossed twigs)
+            [-24, -12, 12,  8, 26,  5, 0, -0.38],
+            [ -7, -11, 13,  8, 26,  1, 0, -0.40],
+            [ 13, -12, 13,  8, 24, 22, 0, -0.26],
+            [-19, -27, 13,  9, 26,  8, 0, -0.22],
+            [  1, -30, 14, 10, 28, 18, 0, -0.16],
+            [ 19, -23, 12,  9, 24, 23, 0, -0.10],
+            // Asymmetric craggy mid-canopy tufts (jagged left-of-center peak, stepped ragged flanks — NOT round!)
+            [-30, -15,  9,  6, 20,  6, 1, -0.22],
+            [-27, -27,  9,  7, 22,  9, 1, -0.06],
+            [-20, -38,  8,  7, 20, 17, 1,  0.04],
+            [-11, -46,  9,  7, 24, 14, 1,  0.14], // craggy left-of-center peak!
+            [  0, -42,  9,  7, 22, 15, 1,  0.18],
+            [ 13, -38,  9,  7, 22, 20, 1,  0.22],
+            [ 23, -31,  9,  7, 22, 26, 1,  0.22],
+            [ 29, -21,  8,  6, 20, 30, 1,  0.18],
+            [ 33, -11,  8,  5, 18, 29, 1,  0.14],
+            // Low tucked foliage hugging the grass strip cleanly across bottom
+            [-25,  -4, 10,  4, 22,  5, 1, -0.42],
+            [-12,  -3,  9,  4, 18,  1, 1, -0.44],
+            [  4,  -4, 10,  4, 20,  0, 1, -0.34],
+            [ 20,  -4, 11,  4, 22, 27, 1, -0.14],
+            // Foreground leafy tufts covering upper twigs cleanly while leaving the iconic dark lower-left stem pocket peeking!
+            [-12, -37,  9,  7, 20, 13, 2,  0.12],
+            [  2, -34, 10,  7, 22, 19, 2,  0.22],
+            [ 16, -28, 10,  7, 22, 23, 2,  0.28],
+            [ 26, -16,  9,  6, 18, 28, 2,  0.24],
+            [ -3, -24,  9,  6, 18, 12, 2, -0.06],
+            [ 10, -17,  9,  6, 18, 22, 2,  0.04],
+            [-23, -21,  8,  5, 16,  3, 2, -0.18],
+            [-22,  -9,  7,  4, 12,  5, 2, -0.36],
+            [ 18,  -8,  8,  4, 14, 27, 2,  0.02],
+          ],
+          leafSpread: { minVx: -38, maxVx: -16, minVy: 9, maxVy: 16, swayAmp: 10 },
+        },
+      };
+
+      function buildPlantBlueprint(kind) {
+        if (plantBlueprints[kind]) return plantBlueprints[kind];
+        const spec = PLANT_SPECS[kind] || PLANT_SPECS.sakura;
+        let s = spec.seed;
+        const rnd = () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
+
+        // 1. Pre-compute hierarchical branch kinematics + clean outward-upward 1px forked micro-spurs (never downward/tangled!).
+        const allRaw = spec.rawSegs.slice();
+        const baseCount = allRaw.length;
+        const spurTargets = [];
+        for (let i = 0; i < baseCount; i++) {
+          if (allRaw[i][7] >= 2) spurTargets.push(i);
+        }
+        const spurGoal = spec.spurCount || 16;
+        const minSpurY = kind === 'meadow' ? -47 : kind === 'sakura' ? -69 : -80;
+        const spurTips = [];
+        for (let k = 0; k < spurGoal && spurTargets.length; k++) {
+          const pIdx = spurTargets[Math.floor(rnd() * spurTargets.length)];
+          const p = allRaw[pIdx];
+          const tAttach = 0.42 + rnd() * 0.54;
+          const sx = p[1] + (p[3] - p[1]) * tAttach;
+          const sy = p[2] + (p[4] - p[2]) * tAttach;
+          const pAng = Math.atan2(p[4] - p[2], p[3] - p[1]);
+          const side = rnd() < 0.5 ? -1 : 1;
+          let ang1 = pAng + side * (0.28 + rnd() * 0.36);
+          // Keep botanical spurs flowing naturally upward/outward (never drooping straight down or doubling back!)
+          if (Math.sin(ang1) > 0.12) ang1 = pAng - side * (0.26 + rnd() * 0.30);
+          if (Math.sin(ang1) > 0.18) continue;
+          const len1 = (kind === 'meadow' ? 3.5 : 4.2) + rnd() * (kind === 'meadow' ? 3.8 : 5.2);
+          const mx = sx + Math.cos(ang1) * len1;
+          const my = sy + Math.sin(ang1) * len1;
+          if (my > (kind === 'meadow' ? -10 : -18) || my < minSpurY) continue;
+          // Keep bush spurs tucked neatly inside the leafy shrub silhouette!
+          if (kind === 'meadow' && Math.abs(mx) > 33) continue;
+          const newIdx = allRaw.length;
+          allRaw.push([pIdx, sx, sy, mx, my, 0.85, 0.7, 3, p[8]]);
+          let tipIdx = newIdx, tipX = mx, tipY = my;
+          if (rnd() < 0.50) {
+            const ang2 = ang1 + (rnd() - 0.5) * 0.52;
+            const len2 = 3.0 + rnd() * 3.8;
+            const ex = mx + Math.cos(ang2) * len2;
+            const ey = my + Math.sin(ang2) * len2;
+            if (Math.sin(ang2) <= 0.12 && ey < (kind === 'meadow' ? -12 : -20) && ey >= minSpurY && (kind !== 'meadow' || Math.abs(ex) <= 34)) {
+              const idx2 = allRaw.length;
+              allRaw.push([newIdx, mx, my, ex, ey, 0.75, 0.65, 3, p[8]]);
+              tipIdx = idx2; tipX = ex; tipY = ey;
+            }
+          }
+          spurTips.push({ segIdx: tipIdx, x: tipX, y: tipY });
+        }
+
+        const segs = allRaw.map((row, idx) => {
+          const [parent, x0, y0, x1, y1, w0, w1, depth, group] = row;
+          const dx = x1 - x0, dy = y1 - y0;
+          const len = Math.hypot(dx, dy);
+          const absAng = Math.atan2(dy, dx);
+          return { idx, parent, x0, y0, x1, y1, w0, w1, depth, group, len, absAng, relAng: absAng, attachT: 1 };
+        });
+        for (let i = 0; i < segs.length; i++) {
+          const seg = segs[i];
+          if (seg.parent >= 0) {
+            const p = segs[seg.parent];
+            seg.relAng = seg.absAng - p.absAng;
+            const pdx = p.x1 - p.x0, pdy = p.y1 - p.y0;
+            const pLen2 = pdx * pdx + pdy * pdy || 1;
+            seg.attachT = clampVal(((seg.x0 - p.x0) * pdx + (seg.y0 - p.y0) * pdy) / pLen2, 0, 1);
+          }
+        }
+
+        // 2. Pre-bake crisp lacy/jagged pixel-art cluster sprites (1px art grid, internal breathing holes, NEVER round blobs!)
+        const makePixelSprite = (w, h, drawFn) => {
+          const surf = makeSurface(w, h);
+          const g = surf.getContext('2d');
+          if (!g) return surf;
+          g.imageSmoothingEnabled = false;
+          const px = (x, y, col) => { if (x >= 0 && x < w && y >= 0 && y < h) { g.fillStyle = col; g.fillRect(x, y, 1, 1); } };
+          drawFn(px, w, h);
+          return surf;
+        };
+
+        // 1=deep shadow, 2=base tone, 3=lit highlight, 4=crisp sunlit edge fleck
+        const TEMPLATES = {
+          blossom: [
+            // Feathery, broken, lacy sakura blossom clusters with notched edges & scattered 1px petal tips!
+            ['..4..3...', '.33.343..', '3.2323.3.', '.22.2221.', '.12221.1.', '..1.11...', '....1....'],
+            ['...4.3...', '.3.343.4.', '..32323..', '2322.221.', '.122211..', '..1.1....'],
+            ['.4..3....', '..33234..', '32.23232.', '.222.211.', '..1121...', '....1....'],
+            ['..3.4..', '.32333.', '2.22.21', '.1221..', '..1.1..'],
+            ['.4.3..', '323.2.', '.2121.', '..1...'],
+            ['.4..', '323.', '.12.', '..1.'],
+          ],
+          maple: [
+            // Sharp 5-pointed palmate Japanese maple leaf stars with unmistakable notched clefts!
+            ['....4....', '.4..34..4', '..33333..', '433223334', '..222221.', '.122.211.', '..1..1.1.', '....1....'],
+            ['...4.4...', '.4.343.4.', '..33233..', '3322.233.', '.1222221.', '1.12.1.1.', '...1.1...'],
+            ['....4....', '..4.34...', '.33.2334.', '43222232.', '..12.211.', '.1..21.1.', '....1....'],
+            ['...4...', '.4.34.4', '..3232.', '322.211', '.1221..', '..1.1..'],
+            ['..4..', '4.3.4', '.232.', '12.21', '..1..'],
+            ['..4.', '4324', '.21.', '.1..'],
+          ],
+          bush: [
+            // Craggy, serrated, pointy broadleaf bush tufts (jagged protruding tips & crisp dark shadow underside — NOT round!)
+            ['..4..4...', '.334343..', '23233432.', '122233221', '.1122211.', '1.11.11..', '...1.....'],
+            ['...4.4...', '.233443..', '12233332.', '.12222211', '..11211..', '..1..1...'],
+            ['.4..43...', '..333443.', '2223.332.', '11222221.', '.111.21..', '..1......'],
+            ['..4.4..', '.23343.', '1223321', '.11221.', '..1.1..'],
+            ['.4.4..', '22343.', '11221.', '.1..1.'],
+            ['.43.', '2321', '112.', '.1..'],
+          ],
+        };
+
+        const tplList = TEMPLATES[spec.clusterShape] || TEMPLATES.blossom;
+        const tones = spec.tones;
+        const clusterSprites = []; // [toneIdx][variantIdx]
+        for (let ti = 0; ti < tones.length; ti++) {
+          const darkCol = tones[Math.max(0, ti - 2)];
+          const midCol = tones[ti];
+          const hiCol = tones[Math.min(tones.length - 1, ti + 1)];
+          const specCol = tones[Math.min(tones.length - 1, ti + 2)];
+          const variants = tplList.map(rows => makePixelSprite(rows[0].length, rows.length, px => {
+            for (let y = 0; y < rows.length; y++) {
+              const row = rows[y];
+              for (let x = 0; x < row.length; x++) {
+                const ch = row[x];
+                if (ch === '1') px(x, y, darkCol);
+                else if (ch === '2') px(x, y, midCol);
+                else if (ch === '3') px(x, y, hiCol);
+                else if (ch === '4') px(x, y, specCol);
+              }
+            }
+          }));
+          clusterSprites.push(variants);
+        }
+
+        // Crisp 1px-grid falling leaf/petal sprites (6x5 hero + 4x4 small speck!)
+        const leafSprites = tones.map((col, ti) => {
+          const hi = tones[Math.min(tones.length - 1, ti + 1)];
+          const lo = tones[Math.max(0, ti - 1)];
+          return [
+            makePixelSprite(6, 5, px => {
+              if (spec.clusterShape === 'maple') {
+                px(3, 0, hi); px(1, 1, hi); px(3, 1, col); px(5, 1, hi);
+                px(0, 2, hi); px(2, 2, col); px(3, 2, col); px(4, 2, lo);
+                px(1, 3, col); px(2, 3, lo); px(3, 3, lo); px(4, 3, lo);
+                px(2, 4, lo);
+              } else if (spec.clusterShape === 'bush') {
+                px(3, 0, hi); px(4, 0, hi);
+                px(2, 1, hi); px(3, 1, col); px(4, 1, col);
+                px(1, 2, col); px(2, 2, col); px(3, 2, lo);
+                px(0, 3, lo); px(1, 3, lo); px(2, 3, lo);
+              } else {
+                px(1, 0, hi); px(4, 0, hi);
+                px(0, 1, col); px(1, 1, hi); px(2, 1, hi); px(3, 1, col); px(4, 1, col);
+                px(1, 2, col); px(2, 2, col); px(3, 2, col); px(4, 2, lo);
+                px(2, 3, lo); px(3, 3, lo);
+              }
+            }),
+            makePixelSprite(4, 4, px => {
+              if (spec.clusterShape === 'maple') {
+                px(2, 0, hi); px(0, 1, hi); px(1, 1, col); px(2, 1, col); px(3, 1, hi);
+                px(1, 2, col); px(2, 2, lo); px(1, 3, lo);
+              } else {
+                px(1, 0, hi); px(2, 0, hi); px(0, 1, col); px(1, 1, hi); px(2, 1, col);
+                px(1, 2, lo); px(2, 2, lo);
+              }
+            }),
+          ];
+        });
+
+        // 3. Build airy, non-round 3-depth foliage clusters with authentic branch peek-through & zero naked outer sticks!
+        const canopy = [];
+        let crownMinY = -74, crownMaxY = -20, crownHalfW = 45;
+        if (kind === 'meadow') { crownMinY = -50; crownMaxY = -2; crownHalfW = 37; }
+        else if (kind === 'maple') { crownMinY = -85; crownMaxY = -23; crownHalfW = 55; }
+
+        const pushCluster = (anchorSeg, lx, ly, depthTier, shadeBias, ang, rad, forceFront) => {
+          if (ly > (kind === 'meadow' ? -1.5 : -4.0)) return;
+          const nx = clampVal(lx / crownHalfW, -1, 1);
+          const ny = clampVal((ly - (crownMinY + crownMaxY) * 0.5) / ((crownMaxY - crownMinY) * 0.5), -1, 1);
+          const localDot = (Math.cos(ang) * spec.lightX + Math.sin(ang) * spec.lightY) * (0.42 + 0.58 * Math.min(1.2, rad));
+          const globalDot = nx * spec.lightX * 0.44 + ny * spec.lightY * (kind === 'meadow' ? 0.66 : 0.38);
+          const baseLit = kind === 'maple' ? 0.37 : kind === 'sakura' ? 0.38 : 0.40;
+          const dither = (rnd() - 0.5) * (kind === 'maple' ? 0.36 : 0.34);
+          const lit = clampVal(baseLit + globalDot * 0.28 + localDot * 0.38 + (shadeBias || 0) + dither, 0, 1);
+          const toneIdx = clampVal(Math.round(lit * (tones.length - 1)), 0, tones.length - 1);
+
+          const behind = forceFront ? false : (depthTier === 0 || (depthTier === 1 && toneIdx <= 2 && rnd() < (kind === 'meadow' ? 0.30 : 0.56)));
+          const variant = rad > 0.70 && rnd() < 0.72
+            ? (3 + Math.floor(rnd() * 3))
+            : Math.floor(rnd() * Math.min(4, tplList.length));
+          const distFromRoot = Math.hypot(lx, ly);
+
+          canopy.push({
+            segIdx: anchorSeg.idx,
+            offX: lx - anchorSeg.x1,
+            offY: ly - anchorSeg.y1,
+            restX: lx,
+            restY: ly,
+            toneIdx,
+            variant: variant % tplList.length,
+            behind,
+            depthTier,
+            distFromRoot,
+            stripOrder: clampVal((-lx + crownHalfW) / (crownHalfW * 2) * 0.36 + (distFromRoot / 100) * 0.20 + rnd() * 0.54, 0, 1.2),
+            regrowOrder: clampVal((distFromRoot / 100) * 0.72 + rnd() * 0.28, 0, 1),
+          });
+        };
+
+        for (let li = 0; li < spec.lobes.length; li++) {
+          const [lcx, lcy, lrx, lry, count, segIdx, depthTier, shadeBias] = spec.lobes[li];
+          const anchorSeg = segs[clampVal(segIdx, 0, segs.length - 1)];
+          for (let k = 0; k < count; k++) {
+            const ang = rnd() * Math.PI * 2;
+            const warp = 1 + 0.24 * Math.sin(ang * 3 + li * 1.7) + 0.14 * Math.cos(ang * 5 - li);
+            const rad = Math.pow(rnd(), 0.55) * warp;
+            const lx = lcx + Math.cos(ang) * lrx * rad + (rnd() - 0.5) * 3.0;
+            const ly = lcy + Math.sin(ang) * lry * rad + (rnd() - 0.5) * 2.4;
+
+            // Keep intentional foreground windows ONLY right around main lower-middle forks (back layer still fills depth behind them!)
+            if (kind === 'sakura' && depthTier > 0) {
+              if (lx > -11 && lx < 10 && ly > -43 && ly < -25 && rnd() < 0.84) continue;
+              if (lx > -22 && lx < -10 && ly > -48 && ly < -36 && rnd() < 0.45) continue;
+            }
+            if (kind === 'meadow' && depthTier > 0) {
+              // Iconic lower-left dark cavity revealing the single crooked dark crossed twig!
+              if (lx > -15 && lx < 3 && ly > -16 && ly < -6 && rnd() < 0.88) continue;
+            }
+            if (kind === 'maple' && depthTier > 0) {
+              if (lx > -7 && lx < 22 && ly > -35 && ly < -16 && rnd() < 0.88) continue;
+              if (lx > -20 && lx < -4 && ly > -48 && ly < -34 && rnd() < 0.52) continue;
+              if (lx > 15 && lx < 31 && ly > -32 && ly < -22 && rnd() < 0.58) continue;
+            }
+            pushCluster(anchorSeg, lx, ly, depthTier, shadeBias, ang, rad, false);
+          }
+        }
+
+        // Dress every outer twig tip & micro-spur with 2-3 tiny ragged leaf/blossom tufts so ZERO bare sticks poke outside the crown!
+        const dressSegs = [];
+        for (let i = 0; i < baseCount; i++) {
+          if (segs[i].depth >= 3) dressSegs.push({ segIdx: i, x: segs[i].x1, y: segs[i].y1 });
+        }
+        for (let i = 0; i < spurTips.length; i++) dressSegs.push(spurTips[i]);
+        for (let i = 0; i < dressSegs.length; i++) {
+          const tip = dressSegs[i];
+          const anchorSeg = segs[tip.segIdx];
+          const tuftN = kind === 'meadow' ? 3 : 2;
+          for (let j = 0; j < tuftN; j++) {
+            const ang = rnd() * Math.PI * 2;
+            const r = 1.2 + rnd() * 3.0;
+            pushCluster(anchorSeg, tip.x + Math.cos(ang) * r, tip.y + Math.sin(ang) * r, 1, 0.04, ang, 0.85, true);
+          }
+        }
+
+        // Sort strictly back-to-front: behind-skeleton shadow layer -> mid canopy -> foreground hero clusters!
+        canopy.sort((a, b) => {
+          if (a.behind !== b.behind) return a.behind ? -1 : 1;
+          if (a.depthTier !== b.depthTier) return a.depthTier - b.depthTier;
+          if (a.toneIdx !== b.toneIdx) return a.toneIdx - b.toneIdx;
+          return a.restY - b.restY;
+        });
+
+        // 4. Pre-generate crisp 1px ground carpet / tapering grass mound anchored around (0, 0)
+        const carpetPixels = [];
+        const bc = spec.baseCarpet;
+        if (bc.grassStrip) {
+          for (let x = -bc.halfW; x <= bc.halfW; x++) {
+            const u = Math.abs(x) / bc.halfW;
+            const h = u < 0.42 ? 3 : u < 0.76 ? 2 : 1;
+            for (let y = 0; y < h; y++) {
+              const lit = clampVal(0.22 + ((x + bc.halfW) / (bc.halfW * 2)) * 0.58 + (y === 0 ? 0.14 : -0.14) + (rnd() - 0.5) * 0.18, 0, 1);
+              const ci = clampVal(Math.floor(lit * bc.colors.length), 0, bc.colors.length - 1);
+              carpetPixels.push({ x, y: -y, col: bc.colors[ci], static: true, front: false });
+            }
+          }
+        } else {
+          if (bc.moss) {
+            for (let x = -11; x <= 13; x++) {
+              if (rnd() < 0.62) carpetPixels.push({ x, y: -Math.floor(rnd() * 2), col: bc.moss[Math.floor(rnd() * bc.moss.length)], static: true, front: rnd() < 0.5 });
+            }
+          }
+          const numCarpet = kind === 'maple' ? 280 : 145;
+          for (let i = 0; i < numCarpet; i++) {
+            const u = (rnd() + rnd() - 1);
+            const x = Math.round(u * bc.halfW);
+            const edge = Math.max(0, 1 - Math.abs(u));
+            const maxY = Math.max(1, Math.round(edge * bc.maxH));
+            const y = -Math.floor(rnd() * maxY);
+            const shadeU = clampVal(0.25 + (-y / Math.max(1, bc.maxH)) * 0.55 + (rnd() - 0.5) * 0.35, 0, 0.99);
+            const col = bc.colors[Math.floor(shadeU * bc.colors.length)];
+            // Front fallen leaves overlap trunk base pixels organically!
+            carpetPixels.push({ x, y, col, w: rnd() < 0.52 ? 2 : 1, static: false, front: Math.abs(x) < 16 && y >= -3 && rnd() < 0.58 });
+          }
+        }
+
+        const bp = { kind, spec, segs, clusterSprites, leafSprites, canopy, carpetPixels };
+        plantBlueprints[kind] = bp;
+        return bp;
+      }
+
+      function initPlant(kind) {
+        const bp = buildPlantBlueprint(kind);
+        const n = bp.canopy.length;
+        const state = new Uint8Array(n); // 0 = attached, 1 = gone, 2 = regrowing
+        const prog = new Float32Array(n);
+        const delay = new Float32Array(n);
+        const worldX = new Float32Array(n);
+        const worldY = new Float32Array(n);
+        const segStartX = new Float32Array(bp.segs.length);
+        const segStartY = new Float32Array(bp.segs.length);
+        const segEndX = new Float32Array(bp.segs.length);
+        const segEndY = new Float32Array(bp.segs.length);
+        const segAng = new Float32Array(bp.segs.length);
+        const groupSprings = Array.from({ length: 5 }, () => ({ off: 0, vel: 0 }));
+
+        prog.fill(1);
+        plantState = {
+          kind,
+          bp,
+          total: n,
+          attachedCount: n,
+          carpetAlpha: 1,
+          state,
+          prog,
+          delay,
+          worldX,
+          worldY,
+          segStartX,
+          segStartY,
+          segEndX,
+          segEndY,
+          segAng,
+          groupSprings,
+          windBend: 0,
+          windBendVel: 0,
+          ambientTimer: 0.25,
+          shimmerTime: 0,
+        };
+        plantStorm = null;
+        plantLeaves = [];
+        plantGround = [];
+        typingBoost = 0;
+
+        // Seed a few gentle slow drifting leaves right away so the scene feels peacefully alive on mount.
+        const anchor = getPlantAnchor();
+        if (spanWidth > 0) {
+          computePlantKinematics(anchor.x, anchor.y);
+          for (let i = 0; i < 6; i++) {
+            const idx = Math.floor(Math.random() * n);
+            const lf = spawnPlantLeafFromCluster(idx, false, 1);
+            if (lf) {
+              // Spread initial calm leaves gently across the air to the left of the plant.
+              const t = Math.random() * 2.2;
+              lf.x += lf.vx * t;
+              lf.y = clampVal(lf.y + lf.vy * t, 14, boxOffsetY - 4);
+            }
+          }
+        }
+        notifyState();
+      }
+
+      function getPlantAnchor() {
+        const spec = (plantState && plantState.bp.spec) || PLANT_SPECS[mode] || PLANT_SPECS.sakura;
+        const inset = spec.rightInset || 58;
+        const minX = spanOffsetX + 44;
+        const maxX = Math.max(minX, spanOffsetX + spanWidth - 34);
+        const x = clampVal(spanOffsetX + spanWidth - inset, minX, maxX);
+        return { x, y: boxOffsetY + 0.5 };
+      }
+
+      function computePlantKinematics(anchorX, anchorY) {
+        if (!plantState) return;
+        const ps = plantState;
+        const { segs, canopy } = ps.bp;
+        const { segStartX, segStartY, segEndX, segEndY, segAng, groupSprings, worldX, worldY } = ps;
+        const bend = ps.windBend; // negative = bending leftward in gale!
+
+        for (let i = 0; i < segs.length; i++) {
+          const seg = segs[i];
+          const gOff = groupSprings[seg.group] ? groupSprings[seg.group].off : 0;
+          const depthMul = seg.depth === 0 ? 0.22 : seg.depth === 1 ? 0.52 : seg.depth === 2 ? 0.82 : 1.12;
+          const deltaAng = (bend * depthMul) + (gOff * (0.35 + seg.depth * 0.25));
+          if (seg.parent < 0) {
+            segStartX[i] = seg.x0;
+            segStartY[i] = seg.y0;
+            segAng[i] = seg.absAng + deltaAng;
+          } else {
+            const p = seg.parent;
+            const t = seg.attachT;
+            segStartX[i] = segStartX[p] + (segEndX[p] - segStartX[p]) * t;
+            segStartY[i] = segStartY[p] + (segEndY[p] - segStartY[p]) * t;
+            segAng[i] = segAng[p] + seg.relAng + deltaAng * 0.55;
+          }
+          segEndX[i] = segStartX[i] + Math.cos(segAng[i]) * seg.len;
+          segEndY[i] = segStartY[i] + Math.sin(segAng[i]) * seg.len;
+        }
+
+        // Project every canopy cluster from its parent branch tip into canvas CSS coordinates.
+        for (let i = 0; i < canopy.length; i++) {
+          const c = canopy[i];
+          const si = c.segIdx;
+          const dAng = segAng[si] - segs[si].absAng;
+          const ca = Math.cos(dAng), sa = Math.sin(dAng);
+          const rx = c.offX * ca - c.offY * sa;
+          const ry = c.offX * sa + c.offY * ca;
+          worldX[i] = anchorX + (segEndX[si] + rx) * PLANT_PX;
+          worldY[i] = anchorY + (segEndY[si] + ry) * PLANT_PX;
+        }
+      }
+
+      function spawnPlantLeafFromCluster(clusterIdx, isStorm, speedScale = 1) {
+        if (!plantState || plantLeaves.length >= MAX_PLANT_LEAVES) return null;
+        const ps = plantState;
+        const c = ps.bp.canopy[clusterIdx];
+        if (!c) return null;
+        const ls = ps.bp.spec.leafSpread;
+        const x = ps.worldX[clusterIdx] + (Math.random() - 0.5) * 4;
+        const y = ps.worldY[clusterIdx] + (Math.random() - 0.5) * 4;
+        let vx, vy, swayAmp, swayFreq, spinVel;
+        if (isStorm) {
+          // Graceful, unhurried billowing leftward breeze (slower cinematic drift, zero streaks!)
+          vx = -(74 + Math.random() * 96);
+          vy = -16 + Math.random() * 34;
+          swayAmp = 14 + Math.random() * 20;
+          swayFreq = 2.0 + Math.random() * 2.2;
+          spinVel = (Math.random() - 0.5) * 5.2;
+        } else {
+          // Serene slow leftward & downward drift (accelerates smoothly via typingBoost!)
+          vx = (ls.minVx + Math.random() * (ls.maxVx - ls.minVx)) * speedScale;
+          vy = (ls.minVy + Math.random() * (ls.maxVy - ls.minVy)) * speedScale;
+          swayAmp = ls.swayAmp * (0.7 + Math.random() * 0.6);
+          swayFreq = 1.2 + Math.random() * 1.4;
+          spinVel = (Math.random() - 0.5) * 2.8;
+        }
+        const leaf = {
+          x, y, vx, vy,
+          toneIdx: c.toneIdx,
+          sizeIdx: Math.random() < 0.62 ? 0 : 1,
+          swayAmp, swayFreq,
+          phase: Math.random() * Math.PI * 2,
+          rot: Math.random() * Math.PI * 2,
+          spinVel,
+          storm: !!isStorm,
+          alpha: 0.92 + Math.random() * 0.08,
+          age: 0,
+          maxAge: isStorm ? (3.6 + Math.random() * 1.8) : (5.5 + Math.random() * 3.0),
+        };
+        plantLeaves.push(leaf);
+        return leaf;
+      }
+
+      function detachPlantClusters(count, isStorm) {
+        if (!plantState || plantState.attachedCount <= 0) return 0;
+        const ps = plantState;
+        const attached = [];
+        for (let i = 0; i < ps.total; i++) {
+          if (ps.state[i] === 0) attached.push(i);
+        }
+        if (!attached.length) return 0;
+        let removed = 0;
+        const n = Math.min(count, attached.length);
+        for (let k = 0; k < n; k++) {
+          const pickIdx = Math.floor(Math.random() * attached.length);
+          const ci = attached[pickIdx];
+          attached[pickIdx] = attached[attached.length - 1];
+          attached.pop();
+          ps.state[ci] = 1;
+          ps.prog[ci] = 0;
+          ps.attachedCount--;
+          removed++;
+          spawnPlantLeafFromCluster(ci, isStorm, 1);
+        }
+        if (removed > 0) notifyState();
+        return removed;
+      }
+
+      function triggerPlantWind() {
+        if (!plantState) return;
+        const ps = plantState;
+        // Start graceful sustained leftward wind that bends the branches & gently billows 100% of leaves away!
+        plantStorm = { elapsed: 0, duration: 3.45, stripTime: 2.05 };
+        ps.windBendVel -= 2.1;
+        for (let g = 0; g < ps.groupSprings.length; g++) {
+          ps.groupSprings[g].vel -= 0.85 + Math.random() * 0.7;
+        }
+        // Lift any fallen petals/leaves resting along the input card top edge gently into the breeze!
+        if (plantGround.length) {
+          for (let i = 0; i < plantGround.length; i++) {
+            const gp = plantGround[i];
+            if (plantLeaves.length < MAX_PLANT_LEAVES) {
+              plantLeaves.push({
+                x: gp.x, y: boxOffsetY - 1.5 - Math.random() * 3,
+                vx: -(68 + Math.random() * 90), vy: -(16 + Math.random() * 32),
+                toneIdx: gp.toneIdx, sizeIdx: 1,
+                swayAmp: 14, swayFreq: 2.2, phase: Math.random() * Math.PI * 2,
+                rot: Math.random() * Math.PI * 2, spinVel: (Math.random() - 0.5) * 5,
+                storm: true, alpha: 0.9, age: 0, maxAge: 3.5,
+              });
+            }
+          }
+          plantGround = [];
+        }
+        notifyState();
+        startLoop();
+      }
+
+      function triggerPlantRegrow() {
+        if (!plantState) return;
+        const ps = plantState;
+        const wasStorm = !!plantStorm;
+        plantStorm = null;
+        // Spring branches smoothly upright!
+        ps.windBendVel += Math.max(0.8, -ps.windBend * 6.0);
+        for (let g = 0; g < ps.groupSprings.length; g++) {
+          ps.groupSprings[g].vel += (Math.random() - 0.5) * 0.9;
+        }
+        let regrewAny = false;
+        const { canopy } = ps.bp;
+        for (let i = 0; i < ps.total; i++) {
+          if (ps.state[i] !== 0) {
+            ps.state[i] = 2; // regrowing
+            ps.prog[i] = 0;
+            // Stagger outward from inner branches to outer crown tips (~0..280ms), matching FeralUI Grow back!
+            ps.delay[i] = canopy[i].regrowOrder * 0.28;
+            regrewAny = true;
+          }
+        }
+        if (!regrewAny) {
+          // Already 100% full: trigger a crisp spring-bloom pop shimmer across the canopy!
+          ps.shimmerTime = 0.42;
+        }
+        if (regrewAny || wasStorm) notifyState();
+        startLoop();
+      }
+
       function buildGradients() {
-        if (!ctx || typeof ctx.createLinearGradient !== 'function') return;
+        if (!ctx) return;
         const topY = boxOffsetY;
         const snow = ctx.createLinearGradient(0, topY - 8.5, 0, topY + 1);
-        snow.addColorStop(0, '#ffffff');
-        snow.addColorStop(0.48, '#edf4fc');
-        snow.addColorStop(0.84, '#c6d8ec');
-        snow.addColorStop(1, 'rgba(164, 188, 214, 0.62)');
+        if (lightTheme) {
+          snow.addColorStop(0, 'rgba(218, 235, 251, 0.92)');
+          snow.addColorStop(0.45, 'rgba(203, 225, 247, 0.94)');
+          snow.addColorStop(0.84, 'rgba(186, 214, 243, 0.96)');
+          snow.addColorStop(1, 'rgba(162, 199, 237, 0.96)');
+        } else {
+          snow.addColorStop(0, '#ffffff');
+          snow.addColorStop(0.48, '#edf4fc');
+          snow.addColorStop(0.84, '#c6d8ec');
+          snow.addColorStop(1, 'rgba(164, 188, 214, 0.62)');
+        }
 
         const plowSnow = ctx.createLinearGradient(0, -24, 0, 2);
-        plowSnow.addColorStop(0, '#ffffff');
-        plowSnow.addColorStop(0.65, '#edf6ff');
-        plowSnow.addColorStop(1, '#c8dff4');
+        if (lightTheme) {
+          plowSnow.addColorStop(0, '#dcedfa');
+          plowSnow.addColorStop(0.6, '#c4def6');
+          plowSnow.addColorStop(1, '#a6c9ee');
+        } else {
+          plowSnow.addColorStop(0, '#ffffff');
+          plowSnow.addColorStop(0.65, '#edf6ff');
+          plowSnow.addColorStop(1, '#c8dff4');
+        }
 
-        grads = { snow, plowSnow };
+        const rain = ctx.createLinearGradient(0, topY - 6, 0, topY + 2);
+        rain.addColorStop(0, 'rgba(224, 244, 255, 0.9)');
+        rain.addColorStop(0.6, 'rgba(130, 198, 252, 0.72)');
+        rain.addColorStop(1, 'rgba(84, 158, 235, 0.55)');
+
+        const sakura = ctx.createLinearGradient(0, topY - 12, 0, topY + 2);
+        sakura.addColorStop(0, '#ffe8f2');
+        sakura.addColorStop(0.55, '#ffb8d6');
+        sakura.addColorStop(1, 'rgba(224, 126, 170, 0.88)');
+
+        const maple = ctx.createLinearGradient(0, topY - 12, 0, topY + 2);
+        maple.addColorStop(0, '#ffd67a');
+        maple.addColorStop(0.52, '#f27c34');
+        maple.addColorStop(1, 'rgba(182, 56, 36, 0.9)');
+
+        const grassBack = ctx.createLinearGradient(0, topY - 34, 0, topY + 2);
+        grassBack.addColorStop(0, '#5ec47a');
+        grassBack.addColorStop(0.6, '#368555');
+        grassBack.addColorStop(1, '#23593a');
+
+        const grassFront = ctx.createLinearGradient(0, topY - 32, 0, topY + 2);
+        grassFront.addColorStop(0, '#c6f48c');
+        grassFront.addColorStop(0.45, '#6cd477');
+        grassFront.addColorStop(1, '#2f7a4b');
+
+        grads = { snow, plowSnow, rain, sakura, maple, grassBack, grassFront };
       }
 
       /* Pre-render Antigravity-style crystalline frost needles & frost dust, clipped
@@ -1094,8 +2318,8 @@ window.__ModuleLoader__.load({
         if (boxW < 40 || boxH < 24) { frostBitmap = null; return; }
         const w = Math.ceil(boxW), h = Math.ceil(boxH);
         const surf = makeSurface(Math.max(1, Math.round(w * dpr)), Math.max(1, Math.round(h * dpr)));
-        const g = surf && surf.getContext ? surf.getContext('2d') : null;
-        if (!g || typeof g.createRadialGradient !== 'function') { frostBitmap = null; return; }
+        const g = surf.getContext('2d');
+        if (!g) { frostBitmap = null; return; }
         g.setTransform(dpr, 0, 0, dpr, 0, 0);
 
         const bw = clampVal(boxBorder, 0, 3);
@@ -1147,16 +2371,27 @@ window.__ModuleLoader__.load({
         let seed = 48271;
         const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
 
+        // Palette switches cleanly to icy sky-blue in light theme while keeping dark theme unchanged.
+        const isLight = lightTheme;
+        const needleRgb0 = isLight ? '88, 146, 210' : '226, 240, 255';
+        const needleRgb1 = isLight ? '108, 162, 220' : '214, 232, 250';
+        const needleRgb2 = isLight ? '138, 186, 234' : '206, 226, 248';
+        const barbRgb0 = isLight ? '96, 152, 214' : '224, 238, 255';
+        const barbRgb1 = isLight ? '138, 186, 234' : '210, 228, 248';
+        const dustRgb = isLight ? '104, 158, 218' : '226, 240, 255';
+
         // Draw a delicate frost crystal needle anchored on the glass edge: crisp at root,
         // tapering smoothly to transparent at tip, with hexagonal ~56-degree side ice barbs.
         const drawNeedle = (sx, sy, angle, len, alpha, barbPairs) => {
+          const effA = isLight ? Math.min(0.80, alpha * 1.62) : alpha;
           const ex = sx + Math.cos(angle) * len;
           const ey = sy + Math.sin(angle) * len;
           const grad = g.createLinearGradient(sx, sy, ex, ey);
-          grad.addColorStop(0, `rgba(226, 240, 255, ${alpha.toFixed(3)})`);
-          grad.addColorStop(0.65, `rgba(214, 232, 250, ${(alpha * 0.58).toFixed(3)})`);
-          grad.addColorStop(1, 'rgba(206, 226, 248, 0)');
+          grad.addColorStop(0, `rgba(${needleRgb0}, ${effA.toFixed(3)})`);
+          grad.addColorStop(0.65, `rgba(${needleRgb1}, ${(effA * 0.58).toFixed(3)})`);
+          grad.addColorStop(1, `rgba(${needleRgb2}, 0)`);
 
+          // Main crystal shaft with a whisper of natural micro-bend.
           const mx = (sx + ex) * 0.5 + Math.cos(angle + Math.PI * 0.5) * (rnd() - 0.5) * 1.4;
           const my = (sy + ey) * 0.5 + Math.sin(angle + Math.PI * 0.5) * (rnd() - 0.5) * 1.4;
           g.strokeStyle = grad;
@@ -1177,14 +2412,14 @@ window.__ModuleLoader__.load({
             const baseLen = len * (0.30 - t * 0.14);
             for (const side of [-1, 1]) {
               if (k > 0 && rnd() < 0.22) continue;
-              const bAng = angle + side * (0.86 + rnd() * 0.22);
+              const bAng = angle + side * (0.86 + rnd() * 0.22); // ~50..62 deg hexagonal frost angle
               const bLen = Math.max(2.6, baseLen * (0.72 + rnd() * 0.52));
               const bex = bx + Math.cos(bAng) * bLen;
               const bey = by + Math.sin(bAng) * bLen;
-              const bAlpha = alpha * (1 - t * 0.45) * 0.82;
+              const bAlpha = effA * (1 - t * 0.45) * 0.82;
               const bGrad = g.createLinearGradient(bx, by, bex, bey);
-              bGrad.addColorStop(0, `rgba(224, 238, 255, ${bAlpha.toFixed(3)})`);
-              bGrad.addColorStop(1, 'rgba(210, 228, 248, 0)');
+              bGrad.addColorStop(0, `rgba(${barbRgb0}, ${bAlpha.toFixed(3)})`);
+              bGrad.addColorStop(1, `rgba(${barbRgb1}, 0)`);
               g.strokeStyle = bGrad;
               g.lineWidth = 0.65;
               g.beginPath();
@@ -1199,18 +2434,38 @@ window.__ModuleLoader__.load({
         const trSpanX = Math.min(188, iw * 0.30);
         const trSpanY = Math.min(82, ih * 0.78);
         const trApex = trPt(0.5);
-        const trMist = g.createRadialGradient(trApex[0], trApex[1], 1, trApex[0] - 8, trApex[1] + 8, trSpanX * 0.92);
-        trMist.addColorStop(0, 'rgba(222, 238, 255, 0.12)');
-        trMist.addColorStop(0.38, 'rgba(212, 230, 248, 0.05)');
-        trMist.addColorStop(1, 'rgba(208, 226, 246, 0)');
-        g.fillStyle = trMist;
-        g.fillRect(x1 - trSpanX, y0, trSpanX, trSpanY);
+        if (isLight) {
+          g.save();
+          g.translate(trApex[0], trApex[1]);
+          g.scale(1, Math.max(0.25, trSpanY / Math.max(1, trSpanX)));
+          const trMist = g.createRadialGradient(0, 0, 1, 0, 0, trSpanX);
+          trMist.addColorStop(0, 'rgba(138, 184, 232, 0.24)');
+          trMist.addColorStop(0.42, 'rgba(154, 194, 236, 0.09)');
+          trMist.addColorStop(1, 'rgba(168, 204, 240, 0)');
+          g.fillStyle = trMist;
+          g.fillRect(-trSpanX, -trSpanX, trSpanX * 2, trSpanX * 2);
+          g.restore();
+        } else {
+          const trMist = g.createRadialGradient(trApex[0], trApex[1], 1, trApex[0] - 8, trApex[1] + 8, trSpanX * 0.92);
+          trMist.addColorStop(0, 'rgba(222, 238, 255, 0.12)');
+          trMist.addColorStop(0.38, 'rgba(212, 230, 248, 0.05)');
+          trMist.addColorStop(1, 'rgba(208, 226, 246, 0)');
+          g.fillStyle = trMist;
+          g.fillRect(x1 - trSpanX, y0, trSpanX, trSpanY);
+        }
 
+        // Whisper-thin frosted sheen tracing the exact top-right superellipse curve.
         if (rTR > 2) {
           const rimGrad = g.createRadialGradient(trApex[0], trApex[1], 1, trApex[0], trApex[1], rTR * 1.65);
-          rimGrad.addColorStop(0, 'rgba(228, 242, 255, 0.24)');
-          rimGrad.addColorStop(0.65, 'rgba(214, 232, 252, 0.10)');
-          rimGrad.addColorStop(1, 'rgba(210, 228, 250, 0)');
+          if (isLight) {
+            rimGrad.addColorStop(0, 'rgba(104, 158, 218, 0.44)');
+            rimGrad.addColorStop(0.65, 'rgba(128, 176, 228, 0.18)');
+            rimGrad.addColorStop(1, 'rgba(144, 188, 234, 0)');
+          } else {
+            rimGrad.addColorStop(0, 'rgba(228, 242, 255, 0.24)');
+            rimGrad.addColorStop(0.65, 'rgba(214, 232, 252, 0.10)');
+            rimGrad.addColorStop(1, 'rgba(210, 228, 250, 0)');
+          }
           g.strokeStyle = rimGrad;
           g.lineWidth = 1.5;
           g.beginPath();
@@ -1221,6 +2476,7 @@ window.__ModuleLoader__.load({
           g.stroke();
         }
 
+        // Intersecting crystalline frost needles anchored MATHEMATICALLY on the exact top-right curve.
         const trCurveNeedles = [
           [0.06, Math.PI * 0.59, 34, 0.34, 3],
           [0.24, Math.PI * 0.67, 38, 0.32, 3],
@@ -1233,6 +2489,7 @@ window.__ModuleLoader__.load({
           drawNeedle(pt[0], pt[1], ang, len, a, bp);
         }
 
+        // Delicate frost needle ticks spaced organically leftward along the top edge (matches corner_tr.png).
         const topEdgeNeedles = [
           [8,   23, 0.56, 0.27, 2],
           [26,  18, 0.58, 0.23, 2],
@@ -1247,6 +2504,7 @@ window.__ModuleLoader__.load({
           if (nx > x0 + rTL + 20) drawNeedle(nx, y0, Math.PI * ang, len, a, bp);
         }
 
+        // Subtle short frost needles descending along the right straight edge.
         const rightEdgeNeedles = [
           [9,  19, 1.01, 0.21, 1],
           [25, 14, 1.04, 0.15, 0],
@@ -1257,12 +2515,13 @@ window.__ModuleLoader__.load({
           if (ny < y1 - rBR - 8) drawNeedle(x1, ny, Math.PI * ang, len, a, bp);
         }
 
+        // Whisper-fine frosted dust grains clustered in top-right corner.
         for (let i = 0; i < 72; i++) {
           const d = Math.pow(rnd(), 1.55);
           const fx = x1 - 2 - d * trSpanX;
           const fy = y0 + 2 + Math.pow(rnd(), 1.45) * trSpanY;
-          const a = (1 - d) * (0.04 + rnd() * 0.15);
-          g.fillStyle = `rgba(226, 240, 255, ${a.toFixed(3)})`;
+          const a = (1 - d) * (isLight ? (0.09 + rnd() * 0.28) : (0.04 + rnd() * 0.15));
+          g.fillStyle = `rgba(${dustRgb}, ${a.toFixed(3)})`;
           const sz = 0.65 + rnd() * 0.85;
           g.fillRect(fx, fy, sz, sz);
         }
@@ -1271,18 +2530,37 @@ window.__ModuleLoader__.load({
         const blSpanX = Math.min(88, iw * 0.16);
         const blSpanY = Math.min(58, ih * 0.62);
         const blApex = blPt(0.5);
-        const blMist = g.createRadialGradient(blApex[0], blApex[1], 1, blApex[0] + 6, blApex[1] - 6, blSpanX);
-        blMist.addColorStop(0, 'rgba(222, 238, 255, 0.10)');
-        blMist.addColorStop(0.45, 'rgba(212, 230, 248, 0.038)');
-        blMist.addColorStop(1, 'rgba(208, 226, 246, 0)');
-        g.fillStyle = blMist;
-        g.fillRect(x0, y1 - blSpanY, blSpanX, blSpanY);
+        if (isLight) {
+          g.save();
+          g.translate(blApex[0], blApex[1]);
+          g.scale(1, Math.max(0.25, blSpanY / Math.max(1, blSpanX)));
+          const blMist = g.createRadialGradient(0, 0, 1, 0, 0, blSpanX);
+          blMist.addColorStop(0, 'rgba(138, 184, 232, 0.20)');
+          blMist.addColorStop(0.45, 'rgba(154, 194, 236, 0.07)');
+          blMist.addColorStop(1, 'rgba(168, 204, 240, 0)');
+          g.fillStyle = blMist;
+          g.fillRect(-blSpanX, -blSpanX, blSpanX * 2, blSpanX * 2);
+          g.restore();
+        } else {
+          const blMist = g.createRadialGradient(blApex[0], blApex[1], 1, blApex[0] + 6, blApex[1] - 6, blSpanX);
+          blMist.addColorStop(0, 'rgba(222, 238, 255, 0.10)');
+          blMist.addColorStop(0.45, 'rgba(212, 230, 248, 0.038)');
+          blMist.addColorStop(1, 'rgba(208, 226, 246, 0)');
+          g.fillStyle = blMist;
+          g.fillRect(x0, y1 - blSpanY, blSpanX, blSpanY);
+        }
 
         if (rBL > 2) {
           const blRim = g.createRadialGradient(blApex[0], blApex[1], 1, blApex[0], blApex[1], rBL * 1.45);
-          blRim.addColorStop(0, 'rgba(226, 240, 255, 0.20)');
-          blRim.addColorStop(0.65, 'rgba(214, 232, 252, 0.08)');
-          blRim.addColorStop(1, 'rgba(210, 228, 250, 0)');
+          if (isLight) {
+            blRim.addColorStop(0, 'rgba(104, 158, 218, 0.38)');
+            blRim.addColorStop(0.65, 'rgba(128, 176, 228, 0.15)');
+            blRim.addColorStop(1, 'rgba(144, 188, 234, 0)');
+          } else {
+            blRim.addColorStop(0, 'rgba(226, 240, 255, 0.20)');
+            blRim.addColorStop(0.65, 'rgba(214, 232, 252, 0.08)');
+            blRim.addColorStop(1, 'rgba(210, 228, 250, 0)');
+          }
           g.strokeStyle = blRim;
           g.lineWidth = 1.4;
           g.beginPath();
@@ -1311,8 +2589,8 @@ window.__ModuleLoader__.load({
           const d = Math.pow(rnd(), 1.5);
           const fx = x0 + 2 + d * blSpanX;
           const fy = y1 - 2 - Math.pow(rnd(), 1.45) * blSpanY;
-          const a = (1 - d) * (0.04 + rnd() * 0.13);
-          g.fillStyle = `rgba(226, 240, 255, ${a.toFixed(3)})`;
+          const a = (1 - d) * (isLight ? (0.08 + rnd() * 0.24) : (0.04 + rnd() * 0.13));
+          g.fillStyle = `rgba(${dustRgb}, ${a.toFixed(3)})`;
           const sz = 0.65 + rnd() * 0.75;
           g.fillRect(fx, fy, sz, sz);
         }
@@ -1321,27 +2599,37 @@ window.__ModuleLoader__.load({
       }
 
       function computeHasAcc() {
+        if (isPlantMode(mode) || mode === 'rain') return true;
         if (!bins) return false;
-        for (let i = 0; i < bins; i++) if (heights[i] > 0.55) return true;
+        const th = mode === 'winter' ? 0.55 : 1.0;
+        for (let i = 0; i < bins; i++) if (heights[i] > th) return true;
         return false;
       }
 
       function notifyState() {
         const acc = computeHasAcc();
-        const busy = !!plow;
-        if (acc !== hasAccCached || busy !== busyCached) {
+        const busy = !!sweeper || !!plantStorm;
+        const pAtt = plantState ? plantState.attachedCount : -1;
+        const pTot = plantState ? plantState.total : -1;
+        const pStorm = !!plantStorm;
+        if (acc !== hasAccCached || busy !== busyCached || pAtt !== plantAttachedCached || pTot !== plantTotalCached || pStorm !== plantStormCached) {
           hasAccCached = acc;
           busyCached = busy;
-          onStateChange({ hasAcc: acc, busy });
+          plantAttachedCached = pAtt;
+          plantTotalCached = pTot;
+          plantStormCached = pStorm;
+          onStateChange({ hasAcc: acc, busy, plantAttached: pAtt, plantTotal: pTot, plantStorming: pStorm });
         }
       }
 
-      function spawnDrop(x, y, vx, vy, r, life) {
+      function spawnDrop(x, y, vx, vy, r, life, variant) {
         if (dropCount >= MAX_DROPS) return;
         const i = dropCount++;
         dX[i] = x; dY[i] = y; dVx[i] = vx; dVy[i] = vy;
-        dR[i] = r; dAge[i] = 0; dLife[i] = life;
+        dR[i] = r; dAge[i] = 0; dLife[i] = life; dVar[i] = variant || 0;
       }
+
+      let relaxDir = false;
 
       function buildCapProfile() {
         capProfile = new Float32Array(bins);
@@ -1368,113 +2656,1549 @@ window.__ModuleLoader__.load({
       function createFlake(randomY) {
         const sw = spanWidth || 520;
         const topY = boxOffsetY;
+        if (mode === 'rain') {
+          return { x: spanOffsetX + Math.random() * (sw + 30), y: randomY ? Math.random() * topY : Math.random() * 14, len: 8 + Math.random() * 8, vx: -38 - Math.random() * 18, vy: 250 + Math.random() * 95, alpha: 0.34 + Math.random() * 0.4, deposit: 0.22 + Math.random() * 0.14 };
+        }
         const layer = Math.random();
+        // Serene, crisp circular snow specks; each flake visibly deposits a tiny local mound right where it lands!
         const r = layer < 0.55 ? 0.8 + Math.random() * 0.5 : layer < 0.88 ? 1.25 + Math.random() * 0.45 : 1.65 + Math.random() * 0.35;
-        return {
-          x: spanOffsetX + Math.random() * sw,
-          y: randomY ? Math.random() * topY : Math.random() * 14,
-          r,
-          vy: 20 + r * 12 + Math.random() * 11,
-          swayAmp: 3.5 + Math.random() * 7.5,
-          swayFreq: 0.55 + Math.random() * 0.9,
-          phase: Math.random() * Math.PI * 2,
-          alpha: 0.3 + Math.random() * 0.62,
-          deposit: 0.48 + r * 0.48,
-        };
+        return { x: spanOffsetX + Math.random() * sw, y: randomY ? Math.random() * topY : Math.random() * 14, r, crystal: false, vy: 20 + r * 12 + Math.random() * 11, swayAmp: 3.5 + Math.random() * 7.5, swayFreq: 0.55 + Math.random() * 0.9, phase: Math.random() * Math.PI * 2, alpha: 0.3 + Math.random() * 0.62, deposit: 0.48 + r * 0.48 };
       }
 
       function seedFlakes() {
+        if (isPlantMode(mode) || mode === 'rain') { flakes = []; return; }
         const sw = spanWidth || 520;
         const count = Math.min(48, Math.max(24, Math.round(sw * 0.056)));
         flakes = Array.from({ length: count }, () => createFlake(true));
       }
 
-      function resetSnow() {
-        if (!bins) return;
-        // Start completely bare (0) so snow visibly builds up right where each flake lands.
-        heights.fill(0);
-        relaxSteps = 0;
-        notifyState();
+      function seedDusting() {
+        if (!bins || isPlantMode(mode) || mode === 'rain') return;
+        if (mode === 'winter') {
+          // Start completely bare (0) so snow visibly builds up organically right where each flake lands!
+          heights.fill(0);
+          relaxSteps = 0;
+          notifyState();
+          return;
+        }
+      }
+
+      /* ---------- Apple Weather Rain + Card-Edge Splash + Occasional Forked Lightning Engine ----------
+         Models multi-depth tapered translucent raindrops colliding with the exact CSS superellipse(K)
+         top contour of [data-composer-card], emitting glossy ballistic splash droplets + flattened
+         micro-ripples + subtle clinging glass rim beads, and firing occasional recursive fractal
+         lightning bolts with realistic double-strike flicker and feathered overhead cloud glow. */
+
+      function cardTopContour(x) {
+        const bw = clampVal(boxBorder, 0, 3);
+        const left = (boxW > 0 ? boxOffsetX : spanOffsetX) + bw * 0.5;
+        const width = (boxW > 0 ? boxW : spanWidth) - bw;
+        const right = left + width;
+        const top = boxOffsetY + bw * 0.5;
+        if (x < left || x > right || width <= 8) return null;
+        const maxR = Math.min(width, boxH || 80) * 0.48;
+        const rTL = clampVal((boxRadii[0] || 16) - bw * 0.5, 0, maxR);
+        const rTR = clampVal((boxRadii[1] || rTL) - bw * 0.5, 0, maxR);
+        const pExp = Math.pow(2, clampVal(cornerK || 1, 0.2, 4));
+        if (rTL > 1 && x < left + rTL) {
+          const u = clampVal((left + rTL - x) / rTL, 0, 0.985);
+          const up = Math.pow(u, pExp);
+          const v = Math.pow(Math.max(0.0001, 1 - up), 1 / pExp);
+          const y = top + rTL * (1 - v);
+          // Derivative dv/du = -(u/v)^(p-1) -> dy/dx = -rTL * dv/du * (-1/rTL) = -(u/v)^(p-1)
+          const slope = -Math.pow(u / Math.max(0.06, v), pExp - 1);
+          const nLen = Math.hypot(slope, -1) || 1;
+          return { y, nx: slope / nLen, ny: -1 / nLen, corner: -1 };
+        }
+        if (rTR > 1 && x > right - rTR) {
+          const u = clampVal((x - (right - rTR)) / rTR, 0, 0.985);
+          const up = Math.pow(u, pExp);
+          const v = Math.pow(Math.max(0.0001, 1 - up), 1 / pExp);
+          const y = top + rTR * (1 - v);
+          const slope = Math.pow(u / Math.max(0.06, v), pExp - 1);
+          const nLen = Math.hypot(slope, -1) || 1;
+          return { y, nx: slope / nLen, ny: -1 / nLen, corner: 1 };
+        }
+        return { y: top, nx: 0, ny: -1, corner: 0 };
+      }
+
+      function resetRain() {
+        rainPool.count = 0;
+        rainSplash.count = 0;
+        rainRipples.count = 0;
+        rainRimHeat.fill(0);
+        rainBeads = [];
+        glassDrops = [];
+        glassSpawnTimer = 0;
+        rainBolts = [];
+        rainFlash = 0;
+        rainBoost = 0;
+      }
+
+      /* Trace exact mathematical inner superellipse(K) boundary of [data-composer-card] (same geometry as winter snow frost!). */
+      function traceInnerCardSuperellipse(g) {
+        if (boxW < 36 || boxH < 20) return false;
+        const bw = clampVal(boxBorder, 0, 3);
+        const x0 = boxOffsetX + bw, y0 = boxOffsetY + bw;
+        const x1 = boxOffsetX + boxW - bw, y1 = boxOffsetY + boxH - bw;
+        const iw = Math.max(10, x1 - x0), ih = Math.max(10, y1 - y0);
+        const maxR = Math.min(iw, ih) * 0.5;
+        const rTL = clampVal((boxRadii[0] || 16) - bw, 0, maxR);
+        const rTR = clampVal((boxRadii[1] || 16) - bw, 0, maxR);
+        const rBR = clampVal((boxRadii[2] || 16) - bw, 0, maxR);
+        const rBL = clampVal((boxRadii[3] || 16) - bw, 0, maxR);
+        const pExp = Math.pow(2, clampVal(cornerK, 0.2, 4));
+        const invP = 2 / pExp;
+        const sPow = v => (v <= 0 ? 0 : Math.pow(v, invP));
+        const STEPS = 14;
+        g.beginPath();
+        g.moveTo(x0 + rTL, y0);
+        g.lineTo(x1 - rTR, y0);
+        if (rTR > 0.5) {
+          for (let i = 1; i <= STEPS; i++) {
+            const t = (i / STEPS) * Math.PI * 0.5;
+            g.lineTo((x1 - rTR) + rTR * sPow(Math.sin(t)), (y0 + rTR) - rTR * sPow(Math.cos(t)));
+          }
+        }
+        g.lineTo(x1, y1 - rBR);
+        if (rBR > 0.5) {
+          for (let i = 1; i <= STEPS; i++) {
+            const t = (i / STEPS) * Math.PI * 0.5;
+            g.lineTo((x1 - rBR) + rBR * sPow(Math.cos(t)), (y1 - rBR) + rBR * sPow(Math.sin(t)));
+          }
+        }
+        g.lineTo(x0 + rBL, y1);
+        if (rBL > 0.5) {
+          for (let i = 1; i <= STEPS; i++) {
+            const t = (i / STEPS) * Math.PI * 0.5;
+            g.lineTo((x0 + rBL) - rBL * sPow(Math.sin(t)), (y1 - rBL) + rBL * sPow(Math.cos(t)));
+          }
+        }
+        g.lineTo(x0, y0 + rTL);
+        if (rTL > 0.5) {
+          for (let i = 1; i <= STEPS; i++) {
+            const t = (i / STEPS) * Math.PI * 0.5;
+            g.lineTo((x0 + rTL) - rTL * sPow(Math.cos(t)), (y0 + rTL) - rTL * sPow(Math.sin(t)));
+          }
+        }
+        g.closePath();
+        return true;
+      }
+
+      /* SardineFish/raindrop-fx inspired glass-surface droplet simulator strictly scoped inside [data-composer-card]:
+         - Clinging surface-tension adhesion, periodic randomMotion stick-slip sliding, organic horizontal shifting,
+           velocity-coupled vertical elongation (spreadY), momentum-conserving coalescing (merge),
+           shimmering trailing micro-droplets (split), and slow evaporation!
+         - Spatially weighted toward the glass edges & corners (matching winter frost's non-intrusive card framing)
+           with sparse light beads elsewhere so input text always stays crystal-clear. */
+      function makeGlassDrop(x, y, r, isTrail = false, parentId = 0) {
+        const mass = r * r;
+        const d = {
+          id: glassNextId++,
+          x, y, r, mass,
+          vy: 0, vx: 0,
+          spreadX: isTrail ? 0.08 : 0.24,
+          spreadY: isTrail ? (0.16 + Math.random() * 0.22) : 0.20,
+          resistance: 0,
+          shifting: 0,
+          nextMotionAt: elapsed + 0.12 + Math.random() * 0.55,
+          lastTrailX: x, lastTrailY: y,
+          nextTrailDist: 5.2 + Math.random() * 5.6,
+          parentId,
+          isTrail,
+          age: 0,
+          maxAge: isTrail ? (2.8 + Math.random() * 2.4) : (10.5 + Math.random() * 12.0),
+          alpha: isTrail ? (0.54 + Math.random() * 0.24) : (0.80 + Math.random() * 0.18),
+        };
+        randomizeGlassMotion(d);
+        return d;
+      }
+
+      function randomizeGlassMotion(d) {
+        const storm = rainStormMix;
+        const grav = 26 + storm * 16;
+        // Larger glass beads gradually overcome surface tension & glide calmly down; small dew beads cling patiently!
+        const slipRadius = 1.72 - storm * 0.24;
+        const maxResist = grav * (slipRadius * slipRadius) * (1.26 - storm * 0.20);
+        d.resistance = d.isTrail ? (maxResist * 6.0) : (Math.random() * maxResist);
+        d.shifting = (Math.random() - 0.5) * 0.22;
+      }
+
+      function pickGlassSpawnPos(fromTopX) {
+        if (boxW < 40 || boxH < 24) return null;
+        const bw = clampVal(boxBorder, 0, 3);
+        const x0 = boxOffsetX + bw + 5, x1 = boxOffsetX + boxW - bw - 5;
+        const y0 = boxOffsetY + bw + 4, y1 = boxOffsetY + boxH - bw - 6;
+        const iw = Math.max(20, x1 - x0), ih = Math.max(14, y1 - y0);
+        if (fromTopX !== undefined) {
+          return { x: clampVal(fromTopX, x0 + 6, x1 - 6), y: y0 + Math.random() * 4.5 };
+        }
+        // Organic Apple Weather framing distribution (reference: winter snow frost corners & glass edges):
+        // ~44% right glass side, ~28% left glass side, ~18% upper glass rim, ~10% sparse gentle mid-glass mist!
+        const zone = Math.random();
+        if (zone < 0.44) {
+          const rightSpan = Math.min(185, iw * 0.27);
+          return { x: x1 - Math.pow(Math.random(), 1.4) * rightSpan, y: y0 + Math.random() * ih * 0.86 };
+        }
+        if (zone < 0.72) {
+          const leftSpan = Math.min(115, iw * 0.17);
+          return { x: x0 + Math.pow(Math.random(), 1.4) * leftSpan, y: y0 + Math.random() * ih * 0.86 };
+        }
+        if (zone < 0.90) {
+          return { x: x0 + Math.random() * iw, y: y0 + Math.pow(Math.random(), 1.65) * Math.min(24, ih * 0.30) };
+        }
+        return { x: x0 + iw * (0.16 + Math.random() * 0.68), y: y0 + Math.random() * ih * 0.72 };
+      }
+
+      function spawnGlassDrop(fromTopX, allowSlider = true) {
+        if (glassDrops.length >= MAX_GLASS_DROPS || boxW < 40 || boxH < 24) return;
+        const pos = pickGlassSpawnPos(fromTopX);
+        if (!pos) return;
+        const storm = rainStormMix;
+        const sliderRoll = Math.random();
+        const isBig = allowSlider && sliderRoll < (0.22 + storm * 0.16);
+        // Delicate refined glass bead sizes (never bulky!)
+        const r = isBig
+          ? (1.65 + Math.random() * (0.72 + storm * 0.32))
+          : (0.78 + Math.random() * 0.72);
+        const d = makeGlassDrop(pos.x, pos.y, r, false, 0);
+        // Subtle lower opacity in central typing area so prompt text always stays effortlessly legible!
+        const bw = clampVal(boxBorder, 0, 3);
+        const relX = (pos.x - (boxOffsetX + bw)) / Math.max(1, boxW - bw * 2);
+        const relY = (pos.y - (boxOffsetY + bw)) / Math.max(1, boxH - bw * 2);
+        if (relX > 0.16 && relX < 0.76 && relY > 0.22) {
+          d.alpha *= 0.56;
+          if (d.r > 1.75) { d.r = 1.75; d.mass = d.r * d.r; }
+        }
+        glassDrops.push(d);
+      }
+
+      function seedGlassDrops() {
+        glassDrops = [];
+        if (boxW < 40 || boxH < 24) return;
+        const count = clampVal(Math.round(boxW * (0.020 + rainStormMix * 0.014)), 12, 30);
+        for (let i = 0; i < count; i++) {
+          spawnGlassDrop(undefined, i < Math.ceil(count * 0.28));
+          const d = glassDrops[glassDrops.length - 1];
+          if (d) {
+            d.age = Math.random() * d.maxAge * 0.55;
+            d.spreadX = 0.02;
+            d.spreadY = 0.03;
+          }
+        }
+      }
+
+      function stepGlassDrops(dt) {
+        if (boxW < 40 || boxH < 24) return;
+        const storm = rainStormMix;
+        const bw = clampVal(boxBorder, 0, 3);
+        const x0 = boxOffsetX + bw + 3, x1 = boxOffsetX + boxW - bw - 3;
+        const y0 = boxOffsetY + bw + 3, y1 = boxOffsetY + boxH - bw - 3;
+        const grav = 26 + storm * 16;
+        const targetCount = clampVal(Math.round(boxW * (0.022 + storm * 0.015)), 14, 34);
+
+        // Unhurried organic glass condensation spawner
+        glassSpawnTimer -= dt * (1 + storm * 1.15 + rainBoost * 0.5);
+        if (glassSpawnTimer <= 0 && glassDrops.length < targetCount) {
+          glassSpawnTimer = 0.42 + Math.random() * 0.55;
+          spawnGlassDrop(undefined, true);
+        }
+
+        // 1. Calm stick-slip physics, subtle elongation, micro-trail shedding, natural bottom roll-off & evaporation!
+        const newTrails = [];
+        for (let i = glassDrops.length - 1; i >= 0; i--) {
+          const d = glassDrops[i];
+          d.age += dt;
+          const evapRate = d.isTrail ? 0.22 : (0.08 + (d.age > d.maxAge ? 0.48 : 0));
+          d.mass -= evapRate * dt;
+          if (d.mass <= 0.18 || d.age > d.maxAge + 3.2 || d.y > y1 + d.r * 1.6) {
+            glassDrops.splice(i, 1);
+            continue;
+          }
+          d.r = Math.sqrt(d.mass);
+
+          if (!d.isTrail) {
+            if (elapsed >= d.nextMotionAt) {
+              d.nextMotionAt = elapsed + (0.42 + Math.random() * 0.85) * (1.1 - storm * 0.25);
+              randomizeGlassMotion(d);
+            }
+            const force = grav * d.mass - d.resistance;
+            const acc = force / Math.max(0.4, d.mass);
+            d.vy = clampVal(d.vy + acc * dt, 0, 32 + storm * 24);
+            d.vx = d.vy * d.shifting;
+            d.x = clampVal(d.x + d.vx * dt, x0 + d.r, x1 - d.r);
+            d.y += d.vy * dt;
+
+            // Gentle graceful elongation as a bead glides down the glass; relaxes back to convex pearl when clinging!
+            const velSpread = 0.44 * (2 / Math.PI) * Math.atan(d.vy * 0.065);
+            d.spreadY = Math.max(d.spreadY, velSpread);
+            const shrink = Math.pow(0.18, dt);
+            d.spreadX *= shrink;
+            d.spreadY *= shrink;
+
+            // Leave delicate dotted trail of tiny shimmering water micro-droplets behind sliding drops!
+            if (d.vy > 5 && d.r >= 1.38 && d.y < y1 - 3) {
+              const tdx = d.x - d.lastTrailX, tdy = d.y - d.lastTrailY;
+              if (tdx * tdx + tdy * tdy >= d.nextTrailDist * d.nextTrailDist) {
+                const tr = clampVal(d.r * (0.28 + Math.random() * 0.14), 0.50, 0.92);
+                const trailMass = tr * tr;
+                if (d.mass - trailMass > 1.05 && glassDrops.length + newTrails.length < MAX_GLASS_DROPS) {
+                  d.mass -= trailMass;
+                  d.r = Math.sqrt(d.mass);
+                  const td = makeGlassDrop(d.x + (Math.random() - 0.5) * 0.9, d.y - d.r * 0.90, tr, true, d.id);
+                  td.alpha = Math.min(d.alpha, 0.52 + Math.random() * 0.22);
+                  newTrails.push(td);
+                  d.lastTrailX = d.x;
+                  d.lastTrailY = d.y;
+                  d.nextTrailDist = 5.2 + Math.random() * 5.6;
+                }
+              }
+            }
+
+            // As a drop glides across the bottom superellipse rim, let it roll cleanly off the glass!
+            if (d.y > y1 - d.r * 0.5) {
+              d.vy = Math.max(d.vy, 10 + storm * 8);
+            }
+          } else {
+            const shrink = Math.pow(0.28, dt);
+            d.spreadX *= shrink;
+            d.spreadY *= shrink;
+          }
+        }
+        for (let k = 0; k < newTrails.length; k++) glassDrops.push(newTrails[k]);
+
+        // 2. Coalescing (merging): when two glass beads collide, the heavier absorbs the lighter with momentum conservation!
+        const n = glassDrops.length;
+        for (let i = 0; i < n; i++) {
+          const a = glassDrops[i];
+          if (!a || a.mass <= 0) continue;
+          for (let j = i + 1; j < n; j++) {
+            const b = glassDrops[j];
+            if (!b || b.mass <= 0) continue;
+            if (a.parentId === b.id || b.parentId === a.id || (a.parentId && a.parentId === b.parentId)) continue;
+            const dx = a.x - b.x, dy = a.y - b.y;
+            const md = (a.r + b.r) * 0.86;
+            if (dx * dx + dy * dy < md * md) {
+              const big = a.mass >= b.mass ? a : b;
+              const sml = a.mass >= b.mass ? b : a;
+              const tot = big.mass + sml.mass;
+              big.vy = (big.vy * big.mass + sml.vy * sml.mass) / tot;
+              big.mass = Math.min(8.6, tot); // cap merged glass drop radius at ~2.93px so it stays refined & delicate!
+              big.r = Math.sqrt(big.mass);
+              big.isTrail = false;
+              big.spreadX = Math.min(0.26, big.spreadX + 0.12);
+              big.alpha = Math.max(big.alpha, sml.alpha);
+              sml.mass = 0;
+            }
+          }
+        }
+        for (let i = glassDrops.length - 1; i >= 0; i--) {
+          if (glassDrops[i].mass <= 0) glassDrops.splice(i, 1);
+        }
+      }
+
+      function drawGlassDrops(isLight, flash) {
+        if (!glassDrops.length || boxW < 40 || boxH < 24) return;
+        ctx.save();
+        if (!traceInnerCardSuperellipse(ctx)) { ctx.restore(); return; }
+        ctx.clip();
+
+        // Ultra-subtle cool glass moisture sheen in top-right & bottom-left corners (echoes winter snow frost framing!)
+        const bw = clampVal(boxBorder, 0, 3);
+        const x0 = boxOffsetX + bw, y0 = boxOffsetY + bw;
+        const x1 = boxOffsetX + boxW - bw, y1 = boxOffsetY + boxH - bw;
+        const mistA = (0.048 + rainStormMix * 0.036 + flash * 0.065);
+        const sheenR = Math.min(165, boxW * 0.25);
+        ctx.save();
+        ctx.translate(x1, y0);
+        ctx.scale(1, Math.max(0.32, (boxH * 0.78) / Math.max(1, sheenR)));
+        const trG = ctx.createRadialGradient(0, 0, 1, 0, 0, sheenR);
+        trG.addColorStop(0, isLight ? `rgba(136, 182, 232, ${(mistA * 1.75).toFixed(3)})` : `rgba(176, 214, 252, ${mistA.toFixed(3)})`);
+        trG.addColorStop(0.55, isLight ? `rgba(154, 196, 238, ${(mistA * 0.55).toFixed(3)})` : `rgba(156, 198, 246, ${(mistA * 0.35).toFixed(3)})`);
+        trG.addColorStop(1, 'rgba(156, 198, 246, 0)');
+        ctx.fillStyle = trG;
+        ctx.fillRect(-sheenR, -sheenR, sheenR * 2, sheenR * 2);
+        ctx.restore();
+
+        const blR = Math.min(110, boxW * 0.17);
+        ctx.save();
+        ctx.translate(x0, y1);
+        ctx.scale(1, Math.max(0.32, (boxH * 0.62) / Math.max(1, blR)));
+        const blG = ctx.createRadialGradient(0, 0, 1, 0, 0, blR);
+        blG.addColorStop(0, isLight ? `rgba(136, 182, 232, ${(mistA * 1.35).toFixed(3)})` : `rgba(170, 210, 250, ${(mistA * 0.78).toFixed(3)})`);
+        blG.addColorStop(0.55, isLight ? `rgba(154, 196, 238, ${(mistA * 0.42).toFixed(3)})` : `rgba(150, 194, 244, ${(mistA * 0.26).toFixed(3)})`);
+        blG.addColorStop(1, 'rgba(150, 194, 244, 0)');
+        ctx.fillStyle = blG;
+        ctx.fillRect(-blR, -blR, blR * 2, blR * 2);
+        ctx.restore();
+
+        // Draw every clinging, sliding & trailing 3D optical convex water droplet clipped inside the card glass!
+        const sprite = isLight ? glassDropSpriteLight : glassDropSpriteDark;
+        for (let i = 0; i < glassDrops.length; i++) {
+          const d = glassDrops[i];
+          const fadeIn = d.age < 0.28 ? (d.age / 0.28) : 1;
+          const fadeSmall = d.r < 0.72 ? clampVal((d.r - 0.42) / 0.30, 0, 1) : 1;
+          const a = clampVal(d.alpha * fadeIn * fadeSmall * (0.92 + flash * 0.35), 0, 1);
+          if (a <= 0.025) continue;
+          const rw = d.r * (1 + d.spreadX) * 1.56;
+          const rh = d.r * (1 + d.spreadY) * 1.56;
+          ctx.globalAlpha = a;
+          ctx.drawImage(sprite, d.x - rw, d.y - rh, rw * 2, rh * 2);
+        }
+        ctx.globalAlpha = 1;
+        ctx.restore();
+      }
+
+      function rainTargetDropCount() {
+        const w = boxW > 0 ? boxW : (spanWidth || 520);
+        // Restrained serene drizzle (~40..62 ultra-fine vertical threads) vs crisp storm (~88..150 slanted threads)!
+        const drizzleN = clampVal(Math.round(w * 0.068), 38, 62);
+        const stormN = clampVal(Math.round(w * 0.148), 84, MAX_RAIN);
+        return clampVal(Math.round(drizzleN + (stormN - drizzleN) * rainStormMix), 34, MAX_RAIN);
+      }
+
+      function spawnRainDropAt(i, randomY) {
+        const storm = rainStormMix;
+        const left = (boxW > 0 ? boxOffsetX : spanOffsetX) - (10 + storm * 22);
+        const width = (boxW > 0 ? boxW : spanWidth) + (20 + storm * 68);
+        const r = Math.random();
+        const layer = r < (0.42 - storm * 0.05) ? 0 : r < (0.78 - storm * 0.04) ? 1 : 2;
+        rainPool.layer[i] = layer;
+        rainPool.x[i] = left + Math.random() * Math.max(80, width);
+        rainPool.y[i] = randomY ? (Math.random() * Math.max(24, boxOffsetY)) : (-12 - Math.random() * 34);
+        if (layer === 0) {
+          rainPool.vy[i] = (200 + Math.random() * 54) + storm * (85 + Math.random() * 42);
+          rainPool.len[i] = (11 + Math.random() * 4.5) + storm * (5.5 + Math.random() * 4.0);
+          // Gossamer-slender Apple / web-weather falling rain streaks (~0.44px core width in sw=12 sprite!)
+          rainPool.wTop[i] = 1.40 + storm * 0.14;
+          rainPool.wBot[i] = 0;
+          rainPool.alpha[i] = (0.34 + Math.random() * 0.14) + storm * 0.10;
+          rainPool.slant[i] = 0.72 + Math.random() * 0.20;
+        } else if (layer === 1) {
+          rainPool.vy[i] = (260 + Math.random() * 64) + storm * (120 + Math.random() * 54);
+          rainPool.len[i] = (14.5 + Math.random() * 5.5) + storm * (7.5 + Math.random() * 5.0);
+          rainPool.wTop[i] = 1.80 + storm * 0.18;
+          rainPool.wBot[i] = 0;
+          rainPool.alpha[i] = (0.52 + Math.random() * 0.16) + storm * 0.12;
+          rainPool.slant[i] = 0.88 + Math.random() * 0.18;
+        } else {
+          rainPool.vy[i] = (325 + Math.random() * 76) + storm * (160 + Math.random() * 64);
+          rainPool.len[i] = (18.5 + Math.random() * 6.0) + storm * (10 + Math.random() * 6.0);
+          rainPool.wTop[i] = 2.20 + storm * 0.22;
+          rainPool.wBot[i] = 0;
+          rainPool.alpha[i] = (0.72 + Math.random() * 0.18) + storm * 0.10;
+          rainPool.slant[i] = 0.96 + Math.random() * 0.18;
+        }
+      }
+
+      function spawnRainBead() {
+        const left = (boxW > 0 ? boxOffsetX : spanOffsetX) + 8;
+        const width = Math.max(24, (boxW > 0 ? boxW : spanWidth) - 16);
+        const x = left + Math.random() * width;
+        const c = cardTopContour(x);
+        return {
+          x,
+          r: 0.85 + Math.random() * 1.10,
+          alpha: 0.28 + Math.random() * 0.34,
+          age: 0,
+          life: 5.0 + Math.random() * 6.5,
+          slideVel: c && c.corner !== 0 ? c.corner * (1.2 + Math.random() * 2.4) : 0,
+        };
+      }
+
+      function initRain() {
+        resetRain();
+        const isStorm = rainIntensity === 'storm';
+        rainStormMix = isStorm ? 1 : 0;
+        const w = boxW > 0 ? boxW : (spanWidth || 520);
+        const target = rainTargetDropCount();
+        rainPool.count = target;
+        for (let i = 0; i < target; i++) spawnRainDropAt(i, true);
+        const beadCount = clampVal(Math.round(w * (isStorm ? 0.026 : 0.018)), 10, 22);
+        rainBeads = Array.from({ length: beadCount }, () => {
+          const b = spawnRainBead();
+          b.age = Math.random() * b.life * 0.7;
+          return b;
+        });
+        rainWind = isStorm ? (-48 - Math.random() * 14) : 0;
+        rainWindTarget = rainWind;
+        // Natural thunderbolts occur in storm mode (~7..14s cadence); drizzle stays serene (manual button works anytime!).
+        nextLightningIn = isStorm ? (2.2 + Math.random() * 2.4) : 999;
+        rainFlashX = (boxW > 0 ? boxOffsetX + boxW * 0.5 : spanOffsetX + spanWidth * 0.5);
+        seedGlassDrops();
+      }
+
+      function spawnRainSplash(x, y, nx, ny, layer, boostMul = 1) {
+        const storm = rainStormMix;
+        const tx = -ny, ty = nx;
+        // Drizzle: serene 1..2 gentle Apple micro-beads; Storm: lively 3..5 fountain droplets!
+        const count = storm < 0.4
+          ? (layer === 2 ? (Math.random() < 0.55 ? 2 : 1) : 1)
+          : (layer === 2 ? (3 + (Math.random() < 0.55 ? 2 : 1)) : layer === 1 ? (2 + (Math.random() < 0.45 ? 1 : 0)) : 1);
+        for (let k = 0; k < count; k++) {
+          if (rainSplash.count >= MAX_RAIN_SPLASH) break;
+          const idx = rainSplash.count++;
+          const spreadDir = count === 1 ? (Math.random() - 0.5) * 1.7 : ((k / (count - 1)) * 2 - 1) + (Math.random() - 0.5) * 0.45;
+          const isHighArc = storm > 0.35 && layer === 2 && k === Math.floor(count / 2) && Math.random() < 0.55;
+          const sideBase = (14 + storm * 14) + Math.random() * (layer === 2 ? (24 + storm * 42) : (16 + storm * 26));
+          const upBase = isHighArc
+            ? (76 + Math.random() * 48)
+            : ((24 + storm * 22) + Math.random() * (layer === 2 ? (34 + storm * 44) : (20 + storm * 28)));
+          const sideSpd = spreadDir * sideBase * boostMul + rainWind * 0.10;
+          const upSpd = upBase * boostMul;
+          rainSplash.x[idx] = x + tx * spreadDir * 1.1;
+          rainSplash.y[idx] = y + ny * 0.9;
+          rainSplash.vx[idx] = nx * upSpd + tx * sideSpd;
+          rainSplash.vy[idx] = ny * upSpd + ty * sideSpd;
+          rainSplash.r[idx] = (layer === 2 ? (0.75 + Math.random() * 0.52) : (0.58 + Math.random() * 0.38)) * (0.9 + storm * 0.18);
+          rainSplash.age[idx] = 0;
+          rainSplash.life[idx] = (isHighArc ? 0.38 : layer === 2 ? (0.24 + storm * 0.08) : 0.19) + Math.random() * 0.12;
+          rainSplash.alpha[idx] = (layer === 2 ? 0.72 : 0.52) + Math.random() * 0.22;
+          rainSplash.bright[idx] = layer === 2 && k === 0 ? 1 : 0;
+        }
+        // Subtle Apple liquid micro-ripple right on the card top edge
+        if ((layer === 2 || (layer === 1 && Math.random() < (0.45 + storm * 0.45))) && rainRipples.count < MAX_RAIN_RIPPLES) {
+          const ri = rainRipples.count++;
+          rainRipples.x[ri] = x;
+          rainRipples.y[ri] = y;
+          rainRipples.ang[ri] = Math.atan2(ty, tx);
+          rainRipples.age[ri] = 0;
+          rainRipples.life[ri] = (layer === 2 ? 0.24 : 0.19) + Math.random() * 0.07;
+          rainRipples.maxRx[ri] = (layer === 2 ? (4.4 + storm * 2.8) : (3.2 + storm * 1.6)) + Math.random() * 2.0;
+          rainRipples.crownH[ri] = storm > 0.3 ? (layer === 2 ? (2.2 + Math.random() * 1.8) : (1.1 + Math.random() * 0.9)) : (layer === 2 ? (0.9 + Math.random() * 0.7) : 0);
+          rainRipples.alpha[ri] = layer === 2 ? (0.56 + storm * 0.20) : (0.36 + storm * 0.14);
+        }
+        // Subtle specular sheen along impacted segment of card top rim
+        const left = boxW > 0 ? boxOffsetX : spanOffsetX;
+        const width = boxW > 0 ? boxW : spanWidth;
+        if (width > 10) {
+          const bin = clampVal(Math.floor(((x - left) / width) * RAIN_RIM_BINS), 0, RAIN_RIM_BINS - 1);
+          const heatAdd = (layer === 2 ? 0.30 : 0.16) * (0.72 + storm * 0.45);
+          rainRimHeat[bin] = Math.min(1, rainRimHeat[bin] + heatAdd);
+          if (bin > 0) rainRimHeat[bin - 1] = Math.min(1, rainRimHeat[bin - 1] + heatAdd * 0.35);
+          if (bin < RAIN_RIM_BINS - 1) rainRimHeat[bin + 1] = Math.min(1, rainRimHeat[bin + 1] + heatAdd * 0.35);
+        }
+      }
+
+      /* High-craft hierarchical fractal lightning generator:
+         - 5-level micro-jagged sinuous plasma main trunk (32 segments, zero clunky low-poly angles!)
+         - Smoothly tapered primary forks (16 segs), delicate secondary sub-forks (8 segs),
+           and hairline ionized capillary filaments (4 segs) crackling off organic bends
+         - Hot junction plasma nodes + top-to-bottom leader propagation timing + card-rim micro-arcs */
+      function buildLightningBolt(startX, startY, endX, endY, hitCard) {
+        const segs = [];
+        const junctions = [];
+        const rimSparks = [];
+
+        const buildChain = (ax, ay, bx, by, disp, iter, w0, w1, tier, t0, t1) => {
+          const pts = [{ x: ax, y: ay, t: t0 }, { x: bx, y: by, t: t1 }];
+          let curDisp = disp;
+          for (let lv = 0; lv < iter; lv++) {
+            const next = [pts[0]];
+            for (let i = 0; i < pts.length - 1; i++) {
+              const p0 = pts[i], p1 = pts[i + 1];
+              const dx = p1.x - p0.x, dy = p1.y - p0.y;
+              const len = Math.hypot(dx, dy) || 1;
+              // Perpendicular offset with gentle macro curve + sharp high-frequency electrical micro-kinks!
+              const nx = -dy / len, ny = dx / len;
+              const jitter = (Math.random() - 0.5) * curDisp;
+              const mx = (p0.x + p1.x) * 0.5 + nx * jitter;
+              const my = (p0.y + p1.y) * 0.5 + ny * jitter * 0.38;
+              next.push({ x: mx, y: my, t: (p0.t + p1.t) * 0.5 }, p1);
+            }
+            pts.length = 0;
+            for (let k = 0; k < next.length; k++) pts.push(next[k]);
+            curDisp *= lv === 0 ? 0.56 : 0.54;
+          }
+          const n = pts.length - 1;
+          const out = [];
+          for (let i = 0; i < n; i++) {
+            const f = (i + 0.5) / n;
+            const w = w0 + (w1 - w0) * Math.pow(f, 0.85);
+            const seg = { x0: pts[i].x, y0: pts[i].y, x1: pts[i + 1].x, y1: pts[i + 1].y, w, tier, t0: pts[i].t, t1: pts[i + 1].t };
+            segs.push(seg);
+            out.push(seg);
+          }
+          return out;
+        };
+
+        const spanH = Math.max(48, Math.abs(endY - startY));
+        // Subtle natural S-sweep intermediate waypoint so main trunk flows organically like a real sky bolt!
+        const midY = startY + spanH * (0.44 + Math.random() * 0.14);
+        const midX = (startX + endX) * 0.5 + (Math.random() - 0.5) * 26;
+        const upper = buildChain(startX, startY, midX, midY, Math.max(14, spanH * 0.22), 4, 1.05, 0.88, 0, 0, 0.50);
+        const lower = buildChain(midX, midY, endX, endY, Math.max(14, spanH * 0.20), 4, 0.88, hitCard ? 0.70 : 0.26, 0, 0.50, 1.0);
+        const trunk = upper.concat(lower);
+
+        // 4..6 graceful tapered primary forks (tier 1) + delicate secondary forks (tier 2) + hairline capillary filaments (tier 3)
+        const primaryCount = 4 + (Math.random() < 0.55 ? 2 : 1);
+        const usedSlots = new Set();
+        for (let b = 0; b < primaryCount; b++) {
+          const frac = 0.14 + (b / primaryCount) * 0.64 + (Math.random() - 0.5) * 0.07;
+          const slot = clampVal(Math.floor(frac * trunk.length), 3, trunk.length - 4);
+          if (usedSlots.has(slot)) continue;
+          usedSlots.add(slot);
+          const origin = trunk[slot];
+          const side = (b % 2 === 0 ? 1 : -1) * (Math.random() < 0.86 ? 1 : -1);
+          const remY = Math.max(18, boxOffsetY - 4 - origin.y0);
+          const brLenY = remY * (0.36 + Math.random() * 0.42);
+          // Graceful wider outward fork fan (28..52 deg) so primary branches separate cleanly from the trunk!
+          const brLenX = side * (24 + Math.random() * 44) * (0.75 + (1 - frac) * 0.45);
+          const bx1 = origin.x0 + brLenX;
+          const by1 = Math.min(boxOffsetY - 3, origin.y0 + brLenY);
+          const bDist = Math.hypot(bx1 - origin.x0, by1 - origin.y0);
+          const startW = origin.w * (0.48 + Math.random() * 0.14);
+          const branchSegs = buildChain(origin.x0, origin.y0, bx1, by1, Math.max(9, bDist * 0.25), 4, startW, 0.08, 1, origin.t0, Math.min(1, origin.t0 + 0.34));
+          if (b < 4) {
+            junctions.push({ x: origin.x0, y: origin.y0, r: 5.5 + origin.w * 4.2, t: origin.t0 });
+          }
+
+          // Secondary sub-forks (tier 2) splitting off each primary fork
+          const subCount = Math.random() < 0.72 ? 2 : 1;
+          for (let s = 0; s < subCount; s++) {
+            const sIdx = clampVal(Math.floor((0.26 + s * 0.34 + Math.random() * 0.14) * branchSegs.length), 2, branchSegs.length - 3);
+            const sp = branchSegs[sIdx];
+            if (!sp) continue;
+            const sSide = Math.random() < 0.65 ? side : -side;
+            const sLenY = Math.max(8, brLenY * (0.28 + Math.random() * 0.24));
+            const sLenX = sSide * (8 + Math.random() * 18);
+            const sx1 = sp.x0 + sLenX;
+            const sy1 = Math.min(boxOffsetY - 3, sp.y0 + sLenY);
+            const sDist = Math.hypot(sx1 - sp.x0, sy1 - sp.y0);
+            const subSegs = buildChain(sp.x0, sp.y0, sx1, sy1, Math.max(5, sDist * 0.28), 3, sp.w * 0.62, 0.05, 2, sp.t0, Math.min(1, sp.t0 + 0.22));
+            // Hairline capillary tip filament (tier 3)
+            if (Math.random() < 0.7 && subSegs.length > 3) {
+              const cp = subSegs[Math.floor(subSegs.length * 0.45)];
+              const cSide = -sSide;
+              const cx1 = cp.x0 + cSide * (5 + Math.random() * 10);
+              const cy1 = Math.min(boxOffsetY - 2, cp.y0 + 5 + Math.random() * 10);
+              buildChain(cp.x0, cp.y0, cx1, cy1, 4.5, 2, cp.w * 0.62, 0.04, 3, cp.t0, Math.min(1, cp.t0 + 0.16));
+            }
+          }
+        }
+
+        // Delicate high-voltage hairline electrical wisps crackling right off the main channel bends!
+        const wispCount = 5 + Math.floor(Math.random() * 4);
+        for (let wi = 0; wi < wispCount; wi++) {
+          const wSlot = clampVal(Math.floor((0.15 + Math.random() * 0.75) * trunk.length), 2, trunk.length - 2);
+          const wp = trunk[wSlot];
+          const wSide = Math.random() < 0.5 ? 1 : -1;
+          const wx1 = wp.x0 + wSide * (7 + Math.random() * 15);
+          const wy1 = Math.min(boxOffsetY - 3, wp.y0 + 6 + Math.random() * 14);
+          buildChain(wp.x0, wp.y0, wx1, wy1, 5.5, 2, 0.22, 0.04, 3, wp.t0, Math.min(1, wp.t0 + 0.14));
+        }
+
+        // Skimming miniature electric surface arcs right along the card top contour when bolt hits the card!
+        if (hitCard) {
+          const sparkCount = 2 + (Math.random() < 0.5 ? 2 : 0);
+          for (let k = 0; k < sparkCount; k++) {
+            const dir = k % 2 === 0 ? 1 : -1;
+            const reach = 10 + Math.random() * 16;
+            const steps = 4;
+            const pts = [{ x: endX, y: endY }];
+            for (let s = 1; s <= steps; s++) {
+              const px = endX + dir * (reach * (s / steps));
+              const cc = cardTopContour(px);
+              const py = cc ? (cc.y - 1.2 - Math.random() * 2.8) : (endY - Math.random() * 2.5);
+              pts.push({ x: px, y: py });
+            }
+            rimSparks.push(pts);
+          }
+        }
+
+        return {
+          segs,
+          junctions,
+          rimSparks,
+          x: startX,
+          endX,
+          endY,
+          hitCard,
+          age: 0,
+          duration: 0.58 + Math.random() * 0.16,
+          flashPeak: hitCard ? 0.96 : 0.82,
+        };
+      }
+
+      function triggerLightning(manual = false) {
+        if (mode !== 'rain' || reduced || spanWidth <= 0) return;
+        const left = boxW > 0 ? boxOffsetX : spanOffsetX;
+        const width = boxW > 0 ? boxW : spanWidth;
+        const topY = boxOffsetY;
+        const startX = left + width * (0.16 + Math.random() * 0.68);
+        const hitCard = manual ? (Math.random() < 0.72) : (Math.random() < 0.48);
+        const endX = clampVal(startX + (Math.random() - 0.5) * 68, left + 22, left + width - 22);
+        const contour = hitCard ? cardTopContour(endX) : null;
+        const endY = contour ? (contour.y - 1) : Math.max(58, topY - 10 - Math.random() * 22);
+        const bolt = buildLightningBolt(startX, 0, endX, endY, !!contour);
+        rainBolts.push(bolt);
+        if (rainBolts.length > 2) rainBolts.shift();
+        rainFlashX = (startX + endX) * 0.5;
+        rainFlash = Math.max(rainFlash, bolt.flashPeak);
+        if (rainStormMix > 0.35 || manual) {
+          rainBoost = Math.min(1, rainBoost + (manual ? 0.38 : 0.22));
+        }
+        if (contour) {
+          spawnRainSplash(endX, contour.y, contour.nx, contour.ny, 2, 1.32);
+        }
+        nextLightningIn = rainIntensity === 'storm' ? (7.5 + Math.random() * 7.5) : 999;
+        startLoop();
+      }
+
+      function lightningEnvelope(bolt) {
+        const t = bolt.age;
+        if (t < 0 || t >= bolt.duration) return { trunk: 0, branch: 0, cap: 0, reveal: 0, cool: 0 };
+        // 1. Progressive 48ms stepped-leader crackle-down from cloud top!
+        if (t < 0.048) {
+          const r = t / 0.048;
+          return { trunk: 0.75 + 0.25 * r, branch: 0.62 + 0.30 * r, cap: 0.55, reveal: r, cool: 0 };
+        }
+        // 2. Blazing primary return stroke (100% peak plasma white!)
+        if (t < 0.110) {
+          return { trunk: 1.0, branch: 0.96, cap: 0.85, reveal: 1.0, cool: 0 };
+        }
+        // 3. Brief dramatic dark ionization dip (branches dim faster than hot main channel)
+        if (t < 0.172) {
+          const p = (t - 0.110) / 0.062;
+          const v = 0.20 + 0.08 * Math.sin(p * Math.PI);
+          return { trunk: v, branch: v * 0.45, cap: v * 0.22, reveal: 1.0, cool: 0.35 };
+        }
+        // 4. Crisp secondary restrike pulsing down the ionized channel!
+        if (t < 0.245) {
+          const p = (t - 0.172) / 0.073;
+          const v = 0.90 * (1 - p * 0.22);
+          return { trunk: v, branch: v * 0.72, cap: v * 0.42, reveal: 1.0, cool: 0.12 };
+        }
+        // 5. Silky ionized lavender-blue afterglow cooling cleanly into storm mist
+        const tail = (t - 0.245) / Math.max(0.06, bolt.duration - 0.245);
+        const fade = Math.pow(1 - tail, 2.0);
+        return { trunk: fade * 0.56, branch: fade * 0.32, cap: fade * 0.14, reveal: 1.0, cool: 0.35 + tail * 0.65 };
+      }
+
+      function stepRain(dt) {
+        if (spanWidth <= 0) return;
+        const left = boxW > 0 ? boxOffsetX : spanOffsetX;
+        const width = boxW > 0 ? boxW : spanWidth;
+        const right = left + width;
+        const topY = boxOffsetY;
+
+        // Smooth live morph between serene vertical Drizzle (0) and dramatic slanted Storm (1)!
+        const targetMix = rainIntensity === 'storm' ? 1 : 0;
+        if (Math.abs(targetMix - rainStormMix) > 0.002) {
+          rainStormMix += (targetMix - rainStormMix) * Math.min(1, dt * 3.4);
+        } else {
+          rainStormMix = targetMix;
+        }
+        const storm = rainStormMix;
+
+        // Dynamically adjust active raindrop count smoothly without visual popping!
+        const desiredCount = rainTargetDropCount();
+        if (rainPool.count < desiredCount) {
+          const add = Math.min(desiredCount - rainPool.count, Math.max(1, Math.ceil(dt * 95)));
+          for (let k = 0; k < add; k++) {
+            spawnRainDropAt(rainPool.count++, false);
+          }
+        } else if (rainPool.count > desiredCount) {
+          const remove = Math.min(rainPool.count - desiredCount, Math.max(1, Math.ceil(dt * 85)));
+          rainPool.count = Math.max(desiredCount, rainPool.count - remove);
+        }
+
+        // Smooth decay of typing/squall boost + vertical calm wind (drizzle) vs gusting slant (storm)
+        rainBoost *= Math.pow(0.32, dt);
+        if (rainBoost < 0.004) rainBoost = 0;
+        if (storm < 0.05) {
+          // Pure Apple light rain: straight vertical descent!
+          rainWindTarget = 0;
+        } else if (Math.random() < dt * 0.28) {
+          rainWindTarget = (-44 - Math.random() * 28) * storm;
+        } else if (storm < 0.98) {
+          rainWindTarget = -54 * storm;
+        }
+        rainWind += (rainWindTarget - rainWind) * Math.min(1, dt * 2.4);
+
+        // Occasional natural lightning ONLY in storm mode (drizzle stays tranquil; manual button always works!)
+        if (!reduced && rainIntensity === 'storm') {
+          nextLightningIn -= dt;
+          if (nextLightningIn <= 0) {
+            triggerLightning(false);
+          }
+        }
+
+        // Update active lightning bolts + atmospheric sheet flash
+        let maxBoltGlow = 0;
+        for (let i = rainBolts.length - 1; i >= 0; i--) {
+          const b = rainBolts[i];
+          b.age += dt;
+          if (b.age >= b.duration) {
+            rainBolts.splice(i, 1);
+            continue;
+          }
+          const env = lightningEnvelope(b);
+          const g = env.trunk * b.flashPeak;
+          if (g > maxBoltGlow) maxBoltGlow = g;
+        }
+        if (maxBoltGlow > rainFlash) {
+          rainFlash = maxBoltGlow;
+        } else {
+          rainFlash = Math.max(maxBoltGlow, rainFlash - dt * 3.6);
+          if (rainFlash < 0.003) rainFlash = 0;
+        }
+
+        // Decay wet rim specular heat
+        const rimDecay = Math.pow(0.04, dt);
+        for (let i = 0; i < RAIN_RIM_BINS; i++) {
+          if (rainRimHeat[i] > 0.002) rainRimHeat[i] *= rimDecay;
+          else rainRimHeat[i] = 0;
+        }
+
+        // Step Apple liquid teardrop raindrops & exact rounded card-edge collision!
+        const speedMul = 1.0 + rainBoost * (0.12 + storm * 0.22);
+        const maxFallY = topY + Math.min(44, (boxH || 60) * 0.45);
+        for (let i = 0; i < rainPool.count; i++) {
+          const vy = rainPool.vy[i] * speedMul;
+          const vx = rainWind * rainPool.slant[i] * (1 + rainBoost * 0.15);
+          const prevY = rainPool.y[i];
+          const nx = rainPool.x[i] + vx * dt;
+          const ny = prevY + vy * dt;
+          rainPool.x[i] = nx;
+          rainPool.y[i] = ny;
+
+          const len = rainPool.len[i];
+          const tipX = nx + (vx / Math.max(1, vy)) * len;
+          const tipY = ny + len;
+
+          // Exact Apple Weather rounded-card-top interception!
+          if (tipX >= left + 1 && tipX <= right - 1 && tipY >= topY - 1) {
+            const c = cardTopContour(tipX);
+            if (c && tipY >= c.y && prevY + len <= c.y + vy * dt + 8) {
+              const layer = rainPool.layer[i];
+              const splashChance = layer === 2 ? 1.0 : layer === 1 ? (0.48 + storm * 0.42) : (0.12 + storm * 0.25);
+              if (Math.random() < splashChance) {
+                spawnRainSplash(tipX, c.y, c.nx, c.ny, layer, 1 + rainBoost * 0.14);
+              }
+              // Occasionally feed a clinging droplet onto the upper glass surface of [data-composer-card]!
+              if (layer === 2 && Math.random() < (0.045 + storm * 0.045)) {
+                spawnGlassDrop(tipX, true);
+              }
+              spawnRainDropAt(i, false);
+              continue;
+            }
+          }
+          if (ny > maxFallY || nx < left - 44 || nx > right + 54) {
+            spawnRainDropAt(i, false);
+          }
+        }
+
+        // Step ballistic splash micro-droplets (zero-GC swap-pop; cleanly absorbed on re-entry into card top!)
+        const grav = 420 + storm * 70;
+        const drag = Math.pow(0.44, dt);
+        let si = 0;
+        while (si < rainSplash.count) {
+          rainSplash.age[si] += dt;
+          rainSplash.vy[si] += grav * dt;
+          rainSplash.vx[si] *= drag;
+          rainSplash.x[si] += rainSplash.vx[si] * dt;
+          rainSplash.y[si] += rainSplash.vy[si] * dt;
+          let dead = rainSplash.age[si] >= rainSplash.life[si];
+          if (!dead && rainSplash.vy[si] > 0 && rainSplash.x[si] > left + 3 && rainSplash.x[si] < right - 3 && rainSplash.y[si] > topY + 0.5) {
+            const sc = cardTopContour(rainSplash.x[si]);
+            if (sc && rainSplash.y[si] >= sc.y + 0.6) dead = true;
+          }
+          if (dead) {
+            const last = --rainSplash.count;
+            if (si < last) {
+              rainSplash.x[si] = rainSplash.x[last];
+              rainSplash.y[si] = rainSplash.y[last];
+              rainSplash.vx[si] = rainSplash.vx[last];
+              rainSplash.vy[si] = rainSplash.vy[last];
+              rainSplash.r[si] = rainSplash.r[last];
+              rainSplash.age[si] = rainSplash.age[last];
+              rainSplash.life[si] = rainSplash.life[last];
+              rainSplash.alpha[si] = rainSplash.alpha[last];
+              rainSplash.bright[si] = rainSplash.bright[last];
+            }
+            continue;
+          }
+          si++;
+        }
+
+        // Step expanding horizontal micro-ripples & mini splash crowns (zero-GC swap-pop!)
+        let ri = 0;
+        while (ri < rainRipples.count) {
+          rainRipples.age[ri] += dt;
+          if (rainRipples.age[ri] >= rainRipples.life[ri]) {
+            const last = --rainRipples.count;
+            if (ri < last) {
+              rainRipples.x[ri] = rainRipples.x[last];
+              rainRipples.y[ri] = rainRipples.y[last];
+              rainRipples.ang[ri] = rainRipples.ang[last];
+              rainRipples.age[ri] = rainRipples.age[last];
+              rainRipples.life[ri] = rainRipples.life[last];
+              rainRipples.maxRx[ri] = rainRipples.maxRx[last];
+              rainRipples.crownH[ri] = rainRipples.crownH[last];
+              rainRipples.alpha[ri] = rainRipples.alpha[last];
+            }
+            continue;
+          }
+          ri++;
+        }
+
+        // Step subtle clinging rain beads along the top glass contour
+        for (let i = 0; i < rainBeads.length; i++) {
+          const b = rainBeads[i];
+          b.age += dt;
+          if (b.slideVel !== 0) b.x += b.slideVel * dt;
+          if (b.age >= b.life || b.x < left + 2 || b.x > right - 2) {
+            rainBeads[i] = spawnRainBead();
+          }
+        }
+
+        // Step SardineFish/raindrop-fx inspired clinging, coalescing & sliding 3D water beads inside card glass!
+        if (!reduced) {
+          stepGlassDrops(dt);
+        }
+      }
+
+      function traceTopCardContourPath(xStart, xEnd, steps = 44) {
+        ctx.beginPath();
+        let started = false;
+        for (let i = 0; i <= steps; i++) {
+          const x = xStart + ((xEnd - xStart) * i) / steps;
+          const c = cardTopContour(x);
+          if (!c) continue;
+          if (!started) { ctx.moveTo(x, c.y); started = true; }
+          else ctx.lineTo(x, c.y);
+        }
+        return started;
+      }
+
+      function drawRain() {
+        if (spanWidth <= 0) return;
+        const left = boxW > 0 ? boxOffsetX : spanOffsetX;
+        const width = boxW > 0 ? boxW : spanWidth;
+        const right = left + width;
+        const topY = boxOffsetY;
+        const flash = rainFlash;
+        const storm = rainStormMix;
+        const isLight = lightTheme;
+
+        ctx.save();
+
+        // 0. Apple Weather / raindrop-fx clinging & sliding 3D optical glass droplets clipped strictly inside [data-composer-card]!
+        drawGlassDrops(isLight, flash);
+
+        // 1. Fully-feathered elliptical overhead rain-cloud veil + sheet-lightning sky glow
+        //    Very restrained in drizzle mode, atmospheric in storm mode; ALWAYS fades cleanly to 0 before all canvas edges!
+        const skyH = Math.max(48, topY);
+        const cloudA = (0.012 + storm * 0.036) + flash * 0.085;
+        if (cloudA > 0.015) {
+          const cloudCenters = [0.24, 0.52, 0.78];
+          for (let ci = 0; ci < cloudCenters.length; ci++) {
+            const cx = left + width * cloudCenters[ci];
+            const cy = skyH * 0.36;
+            const rx = Math.min(width * 0.32, 185);
+            const ry = skyH * 0.35;
+            const distBoost = flash > 0.01 ? Math.max(0, 1 - Math.abs(cx - rainFlashX) / (width * 0.65)) : 0;
+            const baseA = (0.012 + storm * 0.034) + flash * (0.07 + distBoost * 0.14);
+            ctx.save();
+            ctx.translate(cx, cy);
+            ctx.scale(1, ry / Math.max(1, rx));
+            const g = ctx.createRadialGradient(0, 0, 2, 0, 0, rx);
+            if (isLight) {
+              g.addColorStop(0, flash > 0.05 ? `rgba(128, 164, 232, ${(baseA * 1.15).toFixed(3)})` : `rgba(116, 150, 200, ${baseA.toFixed(3)})`);
+              g.addColorStop(0.55, flash > 0.05 ? `rgba(140, 174, 238, ${(baseA * 0.42).toFixed(3)})` : `rgba(130, 162, 210, ${(baseA * 0.30).toFixed(3)})`);
+              g.addColorStop(1, 'rgba(140, 174, 232, 0)');
+            } else {
+              g.addColorStop(0, flash > 0.05 ? `rgba(176, 206, 255, ${baseA.toFixed(3)})` : `rgba(108, 144, 196, ${baseA.toFixed(3)})`);
+              g.addColorStop(0.55, flash > 0.05 ? `rgba(126, 166, 246, ${(baseA * 0.36).toFixed(3)})` : `rgba(96, 132, 184, ${(baseA * 0.28).toFixed(3)})`);
+              g.addColorStop(1, 'rgba(106, 148, 224, 0)');
+            }
+            ctx.fillStyle = g;
+            ctx.fillRect(-rx, -rx, rx * 2, rx * 2);
+            ctx.restore();
+          }
+        }
+
+        if (flash > 0.02) {
+          const fx = clampVal(rainFlashX, left + 28, right - 28);
+          const fy = skyH * 0.42;
+          const fRx = Math.min(Math.max(135, width * 0.38), 240);
+          const fRy = skyH * 0.41;
+          ctx.save();
+          ctx.translate(fx, fy);
+          ctx.scale(1, fRy / Math.max(1, fRx));
+          const fg = ctx.createRadialGradient(0, 0, 3, 0, 0, fRx);
+          fg.addColorStop(0, isLight ? `rgba(146, 176, 246, ${(flash * 0.28).toFixed(3)})` : `rgba(206, 224, 255, ${(flash * 0.32).toFixed(3)})`);
+          fg.addColorStop(0.45, isLight ? `rgba(130, 166, 238, ${(flash * 0.12).toFixed(3)})` : `rgba(132, 172, 252, ${(flash * 0.14).toFixed(3)})`);
+          fg.addColorStop(1, 'rgba(116, 158, 248, 0)');
+          ctx.fillStyle = fg;
+          ctx.fillRect(-fRx, -fRx, fRx * 2, fRx * 2);
+          ctx.restore();
+        }
+
+        // 2. Exquisite multi-tier fractal lightning bolts (progressive leader zip, continuous smooth width tapering,
+        //    electric lavender-blue plasma bloom + incandescent white core + ionized junction flares + rim micro-arcs!)
+        if (!reduced && rainBolts.length) {
+          ctx.lineCap = 'round';
+          ctx.lineJoin = 'round';
+          for (let bi = 0; bi < rainBolts.length; bi++) {
+            const bolt = rainBolts[bi];
+            const env = lightningEnvelope(bolt);
+            if (env.trunk <= 0.02) continue;
+
+            // Upper cloud plasma burst epicenter behind bolt root (strictly feathered inside sky band)
+            const burstR = Math.min(skyH * 0.34, 48);
+            const bx = clampVal(bolt.x, left + burstR, right - burstR);
+            const by = Math.min(skyH * 0.36, burstR + 2);
+            ctx.save();
+            ctx.translate(bx, by);
+            ctx.scale(1.45, 0.72);
+            const bg = ctx.createRadialGradient(0, 0, 1, 0, 0, burstR);
+            bg.addColorStop(0, `rgba(224, 236, 255, ${(env.trunk * (isLight ? 0.32 : 0.44)).toFixed(3)})`);
+            bg.addColorStop(0.45, `rgba(146, 178, 255, ${(env.trunk * 0.18).toFixed(3)})`);
+            bg.addColorStop(1, 'rgba(116, 152, 248, 0)');
+            ctx.fillStyle = bg;
+            ctx.fillRect(-burstR, -burstR, burstR * 2, burstR * 2);
+            ctx.restore();
+
+            // 5 quantized optical width tiers so tapered branches render crisply in minimal stroke calls!
+            const widthBuckets = [0.10, 0.24, 0.44, 0.72, 1.02];
+            const passes = isLight
+              ? [
+                  { rgb: '58, 94, 212',   a: env.trunk * 0.24, wm: 9.8,  minTier: 0, maxTier: 1 },
+                  { rgb: '96, 140, 240',  a: env.trunk * 0.50, wm: 4.8,  minTier: 0, maxTier: 2 },
+                  { rgb: '176, 208, 255', a: env.trunk * 0.80, wm: 2.3,  minTier: 0, maxTier: 3 },
+                  { rgb: '255, 255, 255', a: env.trunk * 0.99, wm: 1.15, minTier: 0, maxTier: 2 },
+                ]
+              : [
+                  { rgb: '92, 126, 252',  a: env.trunk * 0.16, wm: 13.0, minTier: 0, maxTier: 1 },
+                  { rgb: '136, 172, 255', a: env.trunk * 0.36, wm: 6.0,  minTier: 0, maxTier: 2 },
+                  { rgb: '204, 224, 255', a: env.trunk * 0.72, wm: 2.5,  minTier: 0, maxTier: 3 },
+                  { rgb: '255, 255, 255', a: env.trunk * (0.99 - env.cool * 0.32), wm: 1.15, minTier: 0, maxTier: 3 },
+                ];
+
+            const topFadeFrac = Math.min(0.28, 24 / Math.max(28, bolt.endY));
+            for (let pi = 0; pi < passes.length; pi++) {
+              const pass = passes[pi];
+              if (pass.a <= 0.015) continue;
+              for (let bIdx = 0; bIdx < widthBuckets.length; bIdx++) {
+                const lw = Math.max(0.35, widthBuckets[bIdx] * pass.wm);
+                // Tier intensity scale: capillaries dim naturally faster during dark dip & afterglow!
+                const bucketTierScale = bIdx <= 1 ? (env.cap / Math.max(0.01, env.trunk)) : bIdx === 2 ? (env.branch / Math.max(0.01, env.trunk)) : 1;
+                const effA = clampVal(pass.a * bucketTierScale, 0, 1);
+                if (effA <= 0.015) continue;
+                const gStroke = ctx.createLinearGradient(0, 0, 0, Math.max(28, bolt.endY));
+                gStroke.addColorStop(0, `rgba(${pass.rgb}, 0)`);
+                gStroke.addColorStop(topFadeFrac, `rgba(${pass.rgb}, ${effA.toFixed(3)})`);
+                gStroke.addColorStop(1, `rgba(${pass.rgb}, ${effA.toFixed(3)})`);
+                ctx.strokeStyle = gStroke;
+                ctx.lineWidth = lw;
+                ctx.beginPath();
+                let hasSeg = false;
+                for (let k = 0; k < bolt.segs.length; k++) {
+                  const sg = bolt.segs[k];
+                  if (sg.tier < pass.minTier || sg.tier > pass.maxTier) continue;
+                  if (sg.t0 > env.reveal) continue;
+                  // Map continuous segment width sg.w into quantized bucket bIdx
+                  const segB = sg.w < 0.16 ? 0 : sg.w < 0.34 ? 1 : sg.w < 0.58 ? 2 : sg.w < 0.86 ? 3 : 4;
+                  if (segB !== bIdx) continue;
+                  const frac = sg.t1 <= env.reveal ? 1 : clampVal((env.reveal - sg.t0) / Math.max(0.001, sg.t1 - sg.t0), 0, 1);
+                  ctx.moveTo(sg.x0, sg.y0);
+                  ctx.lineTo(sg.x0 + (sg.x1 - sg.x0) * frac, sg.y0 + (sg.y1 - sg.y0) * frac);
+                  hasSeg = true;
+                }
+                if (hasSeg) ctx.stroke();
+              }
+            }
+
+            // Ionized plasma hot-nodes right at major fork junctions!
+            if (env.trunk > 0.28) {
+              for (let ji = 0; ji < bolt.junctions.length; ji++) {
+                const jn = bolt.junctions[ji];
+                if (jn.t > env.reveal || jn.y < 14) continue;
+                const jg = ctx.createRadialGradient(jn.x, jn.y, 0.3, jn.x, jn.y, jn.r);
+                jg.addColorStop(0, `rgba(255, 255, 255, ${(env.trunk * 0.72).toFixed(3)})`);
+                jg.addColorStop(0.45, `rgba(176, 206, 255, ${(env.trunk * 0.34).toFixed(3)})`);
+                jg.addColorStop(1, 'rgba(130, 168, 255, 0)');
+                ctx.fillStyle = jg;
+                ctx.fillRect(jn.x - jn.r, jn.y - jn.r, jn.r * 2, jn.r * 2);
+              }
+            }
+
+            // Electric contact plasma bloom + skimming rim micro-arcs cleanly above card border!
+            if (bolt.hitCard && env.reveal >= 0.96 && env.trunk > 0.22) {
+              const rad = 20;
+              ctx.save();
+              ctx.translate(bolt.endX, bolt.endY - 1);
+              ctx.scale(1.55, 0.48);
+              const ig = ctx.createRadialGradient(0, 0, 1, 0, 0, rad);
+              ig.addColorStop(0, `rgba(255, 255, 255, ${(env.trunk * 0.92).toFixed(3)})`);
+              ig.addColorStop(0.38, `rgba(178, 210, 255, ${(env.trunk * 0.48).toFixed(3)})`);
+              ig.addColorStop(1, 'rgba(120, 164, 255, 0)');
+              ctx.fillStyle = ig;
+              ctx.fillRect(-rad, -rad, rad * 2, rad * 2);
+              ctx.restore();
+
+              if (bolt.age < 0.26 && bolt.rimSparks.length) {
+                const sa = env.trunk * (1 - bolt.age / 0.26);
+                ctx.strokeStyle = `rgba(174, 210, 255, ${(sa * 0.65).toFixed(3)})`;
+                ctx.lineWidth = 1.6;
+                ctx.beginPath();
+                for (let si = 0; si < bolt.rimSparks.length; si++) {
+                  const pts = bolt.rimSparks[si];
+                  ctx.moveTo(pts[0].x, pts[0].y);
+                  for (let p = 1; p < pts.length; p++) ctx.lineTo(pts[p].x, pts[p].y);
+                }
+                ctx.stroke();
+                ctx.strokeStyle = `rgba(255, 255, 255, ${(sa * 0.92).toFixed(3)})`;
+                ctx.lineWidth = 0.7;
+                ctx.stroke();
+              }
+            }
+          }
+        }
+
+        // 3. Apple Weather glossy wet rim sheen along exact top superellipse contour (clean corner taper, ZERO whiskers!)
+        const maxR = Math.min(width, boxH || 80) * 0.48;
+        const rTL = clampVal(boxRadii[0] || 16, 0, maxR);
+        const rTR = clampVal(boxRadii[1] || rTL, 0, maxR);
+        const rimStart = left + Math.max(4, rTL * 0.26);
+        const rimEnd = right - Math.max(4, rTR * 0.26);
+        if (rimEnd - rimStart > 20 && traceTopCardContourPath(rimStart, rimEnd, 48)) {
+          const rimGrad = ctx.createLinearGradient(rimStart, topY, rimEnd, topY);
+          const rimAlpha = (0.14 + storm * 0.14) + flash * 0.48;
+          if (isLight) {
+            rimGrad.addColorStop(0, 'rgba(116, 168, 224, 0)');
+            rimGrad.addColorStop(0.08, `rgba(104, 160, 222, ${(rimAlpha * 0.78).toFixed(3)})`);
+            rimGrad.addColorStop(0.5, `rgba(136, 186, 238, ${(rimAlpha * 1.05).toFixed(3)})`);
+            rimGrad.addColorStop(0.92, `rgba(104, 160, 222, ${(rimAlpha * 0.78).toFixed(3)})`);
+            rimGrad.addColorStop(1, 'rgba(116, 168, 224, 0)');
+          } else {
+            rimGrad.addColorStop(0, 'rgba(148, 198, 252, 0)');
+            rimGrad.addColorStop(0.08, `rgba(166, 212, 255, ${(rimAlpha * 0.72).toFixed(3)})`);
+            rimGrad.addColorStop(0.5, `rgba(222, 242, 255, ${rimAlpha.toFixed(3)})`);
+            rimGrad.addColorStop(0.92, `rgba(166, 212, 255, ${(rimAlpha * 0.72).toFixed(3)})`);
+            rimGrad.addColorStop(1, 'rgba(148, 198, 252, 0)');
+          }
+          ctx.strokeStyle = rimGrad;
+          ctx.lineWidth = 1.0 + storm * 0.3 + flash * 0.65;
+          ctx.lineCap = 'round';
+          ctx.stroke();
+        }
+
+        // Localized wet-rim sparkle pulses restricted cleanly to flat & gentle shoulder curve (zero corner poke-outs!)
+        const heatMinX = left + Math.max(8, rTL * 0.52);
+        const heatMaxX = right - Math.max(8, rTR * 0.52);
+        for (let i = 0; i < RAIN_RIM_BINS; i++) {
+          const heat = rainRimHeat[i];
+          if (heat <= 0.06) continue;
+          const rx = left + ((i + 0.5) / RAIN_RIM_BINS) * width;
+          if (rx < heatMinX || rx > heatMaxX) continue;
+          const c = cardTopContour(rx);
+          if (!c) continue;
+          const segW = Math.min(11, Math.max(5, (width / RAIN_RIM_BINS) * 0.9));
+          ctx.save();
+          ctx.translate(rx, c.y);
+          ctx.rotate(Math.atan2(c.nx, -c.ny));
+          ctx.fillStyle = isLight
+            ? `rgba(104, 162, 226, ${(heat * (0.44 + flash * 0.38)).toFixed(3)})`
+            : `rgba(224, 242, 255, ${(heat * (0.40 + flash * 0.42)).toFixed(3)})`;
+          ctx.fillRect(-segW * 0.5, -0.6, segW, 1.2);
+          ctx.restore();
+        }
+
+        // 4. Tiny clinging liquid-glass rain beads along the rounded card top edge
+        const beadSprite = isLight ? beadSpriteLight : beadSpriteDark;
+        for (let i = 0; i < rainBeads.length; i++) {
+          const b = rainBeads[i];
+          if (b.x < rimStart || b.x > rimEnd) continue;
+          const c = cardTopContour(b.x);
+          if (!c) continue;
+          const fade = b.age < 0.45 ? b.age / 0.45 : b.age > b.life - 0.8 ? Math.max(0, (b.life - b.age) / 0.8) : 1;
+          const a = b.alpha * fade * (0.85 + flash * 0.3);
+          if (a <= 0.03) continue;
+          const bx = b.x + c.nx * (b.r * 0.45);
+          const by = c.y + c.ny * (b.r * 0.45);
+          const sz = b.r * 2.5;
+          ctx.globalAlpha = Math.min(1, a);
+          ctx.drawImage(beadSprite, bx - sz * 0.5, by - sz * 0.5, sz, sz);
+        }
+        ctx.globalAlpha = 1;
+
+        // 5. Authentic Apple Weather translucent liquid teardrop raindrops (vertical in drizzle, smoothly slanted in storm!)
+        if (!reduced) {
+          const sprites = isLight ? rainSpritesLight : rainSpritesDark;
+          const speedMul = 1.0 + rainBoost * (0.12 + storm * 0.22);
+          const maxFallY = topY + Math.min(44, (boxH || 60) * 0.45);
+          const hasSlant = Math.abs(rainWind) > 1.2;
+          for (let i = 0; i < rainPool.count; i++) {
+            const y0 = rainPool.y[i];
+            const len = rainPool.len[i];
+            const by = y0 + len;
+            if (by < 4) continue;
+            const x0 = rainPool.x[i];
+            const topFade = clampVal((by - 2) / 36, 0, 1);
+            const botFade = by > topY + 6 ? clampVal(1 - (by - (topY + 6)) / Math.max(12, maxFallY - topY), 0, 1) : 1;
+            const sideFade = clampVal(Math.min((x0 - (left - 24)) / 26, ((right + 24) - x0) / 26), 0, 1);
+            const a = clampVal(rainPool.alpha[i] * topFade * botFade * sideFade * (1 + flash * 0.35), 0, 1);
+            if (a <= 0.02) continue;
+            const layer = rainPool.layer[i];
+            const spr = sprites[layer];
+            const dw = rainPool.wTop[i];
+            ctx.globalAlpha = a;
+            if (!hasSlant) {
+              // Fast zero-transform vertical Apple droplet blit!
+              ctx.drawImage(spr, x0 - dw * 0.5, y0, dw, len);
+            } else {
+              const vy = rainPool.vy[i] * speedMul;
+              const vx = rainWind * rainPool.slant[i] * (1 + rainBoost * 0.15);
+              const tilt = -Math.atan2(vx, Math.max(1, vy));
+              ctx.save();
+              ctx.translate(x0, y0);
+              ctx.rotate(tilt);
+              ctx.drawImage(spr, -dw * 0.5, 0, dw, len);
+              ctx.restore();
+            }
+          }
+          ctx.globalAlpha = 1;
+
+          // 6. Subtle Apple Weather impact micro-ripples & miniature splash crowns right on the card top edge!
+          for (let i = 0; i < rainRipples.count; i++) {
+            const p = rainRipples.age[i] / rainRipples.life[i];
+            const inv = 1 - p;
+            const rx = 1.2 + rainRipples.maxRx[i] * (1 - inv * inv);
+            const ry = 0.55 + (rx * 0.22);
+            const a = rainRipples.alpha[i] * inv * (1 + flash * 0.35);
+            ctx.save();
+            ctx.translate(rainRipples.x[i], rainRipples.y[i]);
+            ctx.rotate(rainRipples.ang[i]);
+            ctx.strokeStyle = isLight
+              ? `rgba(104, 160, 224, ${Math.min(1, a * 0.85).toFixed(3)})`
+              : `rgba(182, 220, 255, ${Math.min(1, a * 0.85).toFixed(3)})`;
+            ctx.lineWidth = 0.85;
+            ctx.beginPath();
+            ctx.ellipse(0, 0, rx, ry, 0, Math.PI, Math.PI * 2);
+            ctx.stroke();
+            if (p < 0.42 && rainRipples.crownH[i] > 0.7) {
+              const cp = p / 0.42;
+              const ch = rainRipples.crownH[i] * Math.sin(cp * Math.PI);
+              const cw = 1.5 + cp * 3.2;
+              ctx.strokeStyle = isLight
+                ? `rgba(122, 174, 232, ${Math.min(1, (1 - cp) * 0.75).toFixed(3)})`
+                : `rgba(228, 244, 255, ${Math.min(1, (1 - cp) * 0.78).toFixed(3)})`;
+              ctx.lineWidth = 0.8;
+              ctx.beginPath();
+              ctx.moveTo(-cw, 0);
+              ctx.quadraticCurveTo(-cw * 0.45, -ch, -cw * 0.12, -ch * 0.45);
+              ctx.moveTo(cw, 0);
+              ctx.quadraticCurveTo(cw * 0.45, -ch, cw * 0.12, -ch * 0.45);
+              ctx.stroke();
+            }
+            ctx.restore();
+          }
+
+          // 7. Glossy liquid-glass bouncing splash micro-droplets arcing cleanly off the rounded card edge!
+          if (rainSplash.count > 0) {
+            for (let i = 0; i < rainSplash.count; i++) {
+              const inv = 1 - rainSplash.age[i] / rainSplash.life[i];
+              const sz = rainSplash.r[i] * (0.45 + 0.55 * inv) * 3.15;
+              const a = clampVal(rainSplash.alpha[i] * inv * (0.88 + flash * 0.25), 0, 1);
+              if (a <= 0.03) continue;
+              ctx.globalAlpha = a;
+              ctx.drawImage(beadSprite, rainSplash.x[i] - sz * 0.5, rainSplash.y[i] - sz * 0.5, sz, sz);
+            }
+            ctx.globalAlpha = 1;
+          }
+        }
+
+        ctx.restore();
       }
 
       function deposit(localX, amount) {
-        const center = Math.floor(localX);
+        const center = Math.floor(localX / binSize);
         if (center < 1 || center >= bins - 1) return;
-        if (capProfile.length !== bins) buildCapProfile();
-        const spread = Math.round(3 + amount * 3.0);
-        const sigma2 = Math.max(3.2, spread * spread * 0.34);
-        const jitter = 0.85 + Math.random() * 0.3;
+        if (mode === 'winter') {
+          if (capProfile.length !== bins) buildCapProfile();
+          // Localized fine-grain snow mound right at the exact impact coordinate (radius ~5..7px)!
+          const spread = Math.round(3 + amount * 3.0);
+          const sigma2 = Math.max(3.2, spread * spread * 0.34);
+          const jitter = 0.85 + Math.random() * 0.3;
+          for (let d = -spread; d <= spread; d++) {
+            const idx = center + d;
+            if (idx < 1 || idx >= bins - 1) continue;
+            const cap = capProfile[idx] || 0;
+            if (cap <= 0.05) continue;
+            const headroom = Math.max(0, cap - heights[idx]);
+            if (headroom <= 0.01) continue;
+            const weight = Math.exp(-(d * d) / sigma2);
+            // Soft saturation into an undulating organic ceiling so mature snow NEVER flat-tops!
+            const damp = Math.min(1, headroom / Math.max(1.2, cap * 0.45));
+            heights[idx] = Math.min(cap, heights[idx] + amount * jitter * weight * damp);
+          }
+          relaxSteps = 3;
+          notifyState();
+          return;
+        }
+        const spread = 4;
+        const denom = 9;
         for (let d = -spread; d <= spread; d++) {
           const idx = center + d;
           if (idx < 1 || idx >= bins - 1) continue;
-          const cap = capProfile[idx] || 0;
-          if (cap <= 0.05) continue;
-          const headroom = Math.max(0, cap - heights[idx]);
-          if (headroom <= 0.01) continue;
-          const weight = Math.exp(-(d * d) / sigma2);
-          const damp = Math.min(1, headroom / Math.max(1.2, cap * 0.45));
-          heights[idx] = Math.min(cap, heights[idx] + amount * jitter * weight * damp);
+          const t = idx / Math.max(1, bins - 1);
+          const cap = maxHeight * Math.pow(Math.sin(t * Math.PI), 0.65);
+          heights[idx] = Math.min(cap, heights[idx] + amount * Math.exp(-(d * d) / denom));
         }
-        relaxSteps = 3;
+        relaxSteps = 4;
         notifyState();
       }
 
       function relaxHeights() {
         if (relaxSteps <= 0) return;
         relaxSteps--;
-        // True symmetric powder angle-of-repose: ONLY slump steep overhangs (> 0.38px per 1px).
-        const repose = 0.38;
-        relaxDir = !relaxDir;
-        if (relaxDir) {
-          for (let i = 1; i < bins - 1; i++) {
-            const dl = heights[i] - heights[i - 1];
-            if (dl > repose) { const m = (dl - repose) * 0.30; heights[i] -= m; heights[i - 1] += m; }
-            const dr = heights[i] - heights[i + 1];
-            if (dr > repose) { const m = (dr - repose) * 0.30; heights[i] -= m; heights[i + 1] += m; }
+        if (mode === 'winter') {
+          // True symmetric powder angle-of-repose: ONLY slump steep overhangs (> 0.38px per 1px);
+          // gentle snow mounds stay sculpted and NEVER melt into a flat pancake!
+          const repose = 0.38;
+          relaxDir = !relaxDir;
+          if (relaxDir) {
+            for (let i = 1; i < bins - 1; i++) {
+              const dl = heights[i] - heights[i - 1];
+              if (dl > repose) { const m = (dl - repose) * 0.30; heights[i] -= m; heights[i - 1] += m; }
+              const dr = heights[i] - heights[i + 1];
+              if (dr > repose) { const m = (dr - repose) * 0.30; heights[i] -= m; heights[i + 1] += m; }
+            }
+          } else {
+            for (let i = bins - 2; i >= 1; i--) {
+              const dr = heights[i] - heights[i + 1];
+              if (dr > repose) { const m = (dr - repose) * 0.30; heights[i] -= m; heights[i + 1] += m; }
+              const dl = heights[i] - heights[i - 1];
+              if (dl > repose) { const m = (dl - repose) * 0.30; heights[i] -= m; heights[i - 1] += m; }
+            }
           }
-        } else {
-          for (let i = bins - 2; i >= 1; i--) {
-            const dr = heights[i] - heights[i + 1];
-            if (dr > repose) { const m = (dr - repose) * 0.30; heights[i] -= m; heights[i + 1] += m; }
-            const dl = heights[i] - heights[i - 1];
-            if (dl > repose) { const m = (dl - repose) * 0.30; heights[i] -= m; heights[i - 1] += m; }
-          }
+          heights[0] = 0;
+          heights[bins - 1] = 0;
+          return;
         }
-        heights[0] = 0;
-        heights[bins - 1] = 0;
+        const factor = 0.24;
+        for (let i = 1; i < bins - 1; i++) {
+          const avg = (heights[i - 1] + heights[i] * 2 + heights[i + 1]) * 0.25;
+          heights[i] += (avg - heights[i]) * factor;
+        }
+        if (bins > 2) {
+          heights[0] = 0; heights[bins - 1] = 0;
+          heights[1] *= 0.65; heights[bins - 2] *= 0.65;
+        }
       }
 
-      function updatePlow(dt) {
-        const s = plow;
+      function stepPlant(dt) {
+        if (!plantState || spanWidth <= 0) return;
+        const ps = plantState;
+        const topY = boxOffsetY;
+        const anchor = getPlantAnchor();
+
+        // Smooth exponential decay of typing speed boost (~1.6s grace tail back to gentle slow fall).
+        typingBoost *= Math.pow(0.24, dt);
+        if (typingBoost < 0.005) typingBoost = 0;
+        if (ps.shimmerTime > 0) ps.shimmerTime = Math.max(0, ps.shimmerTime - dt);
+
+        // 1. Graceful sustained leftward wind physics (slower billowing drift, zero wind lines, 100% leaf strip!).
+        let targetBend = -0.024 * (0.5 + 0.5 * Math.sin(elapsed * 1.15)) - 0.014 * Math.sin(elapsed * 2.4) - typingBoost * 0.06;
+        if (plantStorm) {
+          plantStorm.elapsed += dt;
+          const t = plantStorm.elapsed;
+          const env = t < 0.36 ? (t / 0.36)
+            : t < 2.25 ? 1.0
+            : Math.max(0, 1 - (t - 2.25) / Math.max(0.25, plantStorm.duration - 2.25));
+          const gust = env * (0.82 + 0.22 * Math.sin(t * 7.5) + 0.12 * Math.cos(t * 13.0));
+          targetBend -= 0.28 * gust;
+
+          // Strip canopy clusters in unhurried rolling leftward waves until 100% bare by stripTime!
+          const stripFrac = clampVal(t / plantStorm.stripTime, 0, 1);
+          const thresh = stripFrac >= 0.99 ? 9.9 : (stripFrac * 1.25);
+          let strippedNow = 0;
+          const { canopy } = ps.bp;
+          for (let i = 0; i < ps.total; i++) {
+            if (ps.state[i] !== 1 && canopy[i].stripOrder <= thresh) {
+              if (ps.state[i] === 0) ps.attachedCount--;
+              ps.state[i] = 1;
+              ps.prog[i] = 0;
+              strippedNow++;
+              spawnPlantLeafFromCluster(i, true, 1);
+            }
+          }
+          // Blow away base fallen petal/leaf carpet gently during the wind too!
+          if (ps.carpetAlpha > 0 && !ps.bp.spec.baseCarpet.grassStrip) {
+            const prevA = ps.carpetAlpha;
+            ps.carpetAlpha = Math.max(0, ps.carpetAlpha - dt * 0.85);
+            if (prevA > 0.05 && Math.random() < dt * 18 && plantLeaves.length < MAX_PLANT_LEAVES) {
+              const bc = ps.bp.spec.baseCarpet;
+              plantLeaves.push({
+                x: anchor.x + (Math.random() - 0.5) * bc.halfW * 2 * PLANT_PX,
+                y: topY - 1.5 - Math.random() * 4,
+                vx: -(72 + Math.random() * 94),
+                vy: -(16 + Math.random() * 34),
+                toneIdx: Math.floor(Math.random() * ps.bp.spec.tones.length),
+                sizeIdx: 1,
+                swayAmp: 15, swayFreq: 2.3, phase: Math.random() * Math.PI * 2,
+                rot: Math.random() * Math.PI * 2, spinVel: (Math.random() - 0.5) * 5,
+                storm: true, alpha: 0.92, age: 0, maxAge: 3.4,
+              });
+            }
+          }
+          if (strippedNow > 0) notifyState();
+          if (t >= plantStorm.duration) {
+            plantStorm = null;
+            notifyState();
+          }
+        }
+
+        // 2. Integrate elastic trunk + branch group springs.
+        const bendSpringK = plantStorm ? 15 : 14;
+        const bendDamp = Math.pow(plantStorm ? 0.08 : 0.04, dt);
+        ps.windBendVel += (targetBend - ps.windBend) * bendSpringK * dt;
+        ps.windBendVel *= bendDamp;
+        ps.windBend = clampVal(ps.windBend + ps.windBendVel * dt, -0.48, 0.24);
+
+        const gDamp = Math.pow(0.05, dt);
+        for (let g = 0; g < ps.groupSprings.length; g++) {
+          const sp = ps.groupSprings[g];
+          const gWave = -0.020 * Math.sin(elapsed * (1.6 + g * 0.31) + g * 1.4) * (1 + typingBoost * 1.4);
+          sp.vel += (gWave - sp.off) * 22 * dt;
+          sp.vel *= gDamp;
+          sp.off = clampVal(sp.off + sp.vel * dt, -0.32, 0.32);
+        }
+
+        // Update deformed world coordinates for all skeleton segments & canopy clusters!
+        computePlantKinematics(anchor.x, anchor.y);
+
+        // 3. Advance organic regrowth (重生) staggered pop-in animation!
+        let finishedRegrow = 0;
+        let anyRegrowing = false;
+        for (let i = 0; i < ps.total; i++) {
+          if (ps.state[i] === 2) {
+            anyRegrowing = true;
+            if (ps.delay[i] > 0) {
+              ps.delay[i] = Math.max(0, ps.delay[i] - dt);
+            } else {
+              ps.prog[i] = Math.min(1, ps.prog[i] + dt / 0.16);
+              if (ps.prog[i] >= 1) {
+                ps.state[i] = 0;
+                ps.prog[i] = 1;
+                ps.attachedCount++;
+                finishedRegrow++;
+              }
+            }
+          }
+        }
+        if (anyRegrowing || (!plantStorm && ps.attachedCount > ps.total * 0.5 && ps.carpetAlpha < 1)) {
+          ps.carpetAlpha = Math.min(1, ps.carpetAlpha + dt * 2.2);
+        }
+        if (finishedRegrow > 0) notifyState();
+
+        // 4. Slow ambient drifting leaves (ONLY when leaves exist on the canopy!) + faster cadence while typing!
+        if (!plantStorm && ps.attachedCount > 0 && !reduced) {
+          ps.ambientTimer -= dt * (1.0 + typingBoost * 3.8);
+          if (ps.ambientTimer <= 0) {
+            ps.ambientTimer = 0.34 + Math.random() * 0.28;
+            let picked = -1;
+            for (let tries = 0; tries < 10; tries++) {
+              const cand = Math.floor(Math.random() * ps.total);
+              if (ps.state[cand] === 0) { picked = cand; break; }
+            }
+            if (picked >= 0) spawnPlantLeafFromCluster(picked, false, 1);
+          }
+        }
+
+        // 5. Update active drifting / storm-blown leaves (typingBoost visibly speeds up ALL falling leaves!).
+        const speedMul = 1.0 + typingBoost * 2.5;
+        const minLeft = spanOffsetX - PAD_X - 24;
+        const maxRight = spanOffsetX + spanWidth + PAD_X + 24;
+        const maxBottom = Math.max(canvasH, topY + BELOW_H);
+
+        for (let i = plantLeaves.length - 1; i >= 0; i--) {
+          const lf = plantLeaves[i];
+          lf.age += dt;
+          if (lf.storm) {
+            // Unhurried billowing leftward breeze staying cleanly ABOVE the input card baseline!
+            const lift = Math.sin(elapsed * lf.swayFreq + lf.phase) * lf.swayAmp;
+            lf.vx -= 14 * dt;
+            lf.vy += (5.5 + lift * 1.15) * dt;
+            if (lf.y > topY - 12) lf.vy -= (lf.y - (topY - 12)) * 7.5 * dt;
+            lf.vy = clampVal(lf.vy, -42, 26);
+            lf.x += lf.vx * dt;
+            lf.y = Math.min(topY - 1.5, lf.y + lf.vy * dt);
+            lf.rot += lf.spinVel * dt;
+            if (lf.age >= lf.maxAge || lf.x < minLeft || lf.x > maxRight || lf.y < -28) {
+              plantLeaves[i] = plantLeaves[plantLeaves.length - 1];
+              plantLeaves.pop();
+            }
+          } else {
+            // Gentle slow float at rest -> up to 3.5x faster fall & drift while typing!
+            const effMul = speedMul;
+            const sway = Math.sin(elapsed * lf.swayFreq * (0.85 + typingBoost * 0.75) + lf.phase) * lf.swayAmp;
+            lf.x += (lf.vx * effMul + sway * (0.65 + typingBoost * 0.55) + wind * 0.35) * dt;
+            lf.y += (lf.vy * effMul + Math.cos(elapsed * lf.swayFreq + lf.phase) * 3.5) * dt;
+            lf.rot += lf.spinVel * (0.8 + typingBoost * 1.1) * dt;
+
+            // Gently settle onto the top edge of the input card as a crisp pixel petal/leaf speck!
+            if (lf.y >= topY - 1.2 && lf.y <= topY + 6 && lf.x >= spanOffsetX + 4 && lf.x <= spanOffsetX + spanWidth - 4) {
+              if (plantGround.length >= 52) plantGround.shift();
+              plantGround.push({
+                x: Math.round(lf.x),
+                toneIdx: lf.toneIdx,
+                w: lf.sizeIdx === 0 ? 2 : 1,
+                h: 1,
+              });
+              plantLeaves[i] = plantLeaves[plantLeaves.length - 1];
+              plantLeaves.pop();
+              continue;
+            }
+            if (lf.age >= lf.maxAge || lf.x < minLeft || lf.x > maxRight || lf.y > maxBottom) {
+              plantLeaves[i] = plantLeaves[plantLeaves.length - 1];
+              plantLeaves.pop();
+            }
+          }
+        }
+      }
+
+      function updateSweeper(dt) {
+        const s = sweeper;
         if (!s || spanWidth <= 0) return;
         const prevX = s.x;
         s.x += s.speed * dt;
-        s.wheelRot += (s.speed * dt) / 6.2;
+        if (s.kind === 'plow') s.wheelRot += (s.speed * dt) / 6.2;
 
-        const bladeX = s.x + 35;
-        const prevBladeX = prevX + 35;
+        const leadOffset = s.kind === 'plow' ? 35 : 22;
+        const bladeX = s.x + leadOffset;
+        const prevBladeX = prevX + leadOffset;
         const rightEdge = spanOffsetX + spanWidth - 2;
         const topY = boxOffsetY;
 
+        // Smooth continuous accumulation along swept distance (eliminates discrete stair-stepping!).
         if (bins && bladeX > spanOffsetX && prevBladeX < rightEdge + 4) {
-          const sampleBin = clampVal(Math.floor(bladeX - spanOffsetX), 0, bins - 1);
+          const sampleBin = clampVal(Math.floor((bladeX - spanOffsetX) / binSize), 0, bins - 1);
           const localH = heights[sampleBin];
           if (localH > 0.05) {
-            s.targetPile = Math.min(28, s.targetPile + localH * (bladeX - prevBladeX) * 0.065);
+            s.targetPile = Math.min(28, s.targetPile + localH * ((bladeX - prevBladeX) / Math.max(1, binSize)) * (binSize === 1 ? 0.065 : 0.22));
           }
-          const clearTo = Math.min(bins - 1, Math.floor(bladeX - spanOffsetX - 2));
-          const clearFrom = Math.max(0, Math.floor(prevBladeX - spanOffsetX - 4));
+          // Clear bins strictly behind the curved blade so continuous clip meets cleared array seamlessly.
+          const clearTo = Math.min(bins - 1, Math.floor((bladeX - spanOffsetX - 2) / binSize));
+          const clearFrom = Math.max(0, Math.floor((prevBladeX - spanOffsetX - 4) / binSize));
+          const sprayProb = binSize === 1 ? 0.14 : 0.35;
           for (let i = clearFrom; i <= clearTo; i++) {
             const h = heights[i];
             if (h > 0.05) {
               heights[i] = 0;
-              if (Math.random() < 0.14) {
-                spawnDrop(bladeX + 2 + Math.random() * 6, topY - Math.min(h, 10), 26 + Math.random() * 42, -22 - Math.random() * 30, 2.1, 0.7);
+              if (Math.random() < sprayProb) {
+                const up = -22 - Math.random() * 30;
+                const vx = 26 + Math.random() * 42;
+                spawnDrop(bladeX + 2 + Math.random() * 6, topY - Math.min(h, 10), vx, up, s.kind === 'wiper' ? 1.6 : 2.1, 0.7, Math.floor(Math.random() * 3));
               }
             }
           }
         }
 
+        // Smoothly interpolate visual pushed snow mound.
         s.pile += (s.targetPile - s.pile) * Math.min(1, dt * 14);
 
         if (bladeX >= rightEdge && s.pile > 0.35) {
@@ -1483,12 +4207,12 @@ window.__ModuleLoader__.load({
           s.targetPile = s.pile;
           const count = Math.max(1, Math.ceil(spill * 1.1));
           for (let i = 0; i < count; i++) {
-            spawnDrop(rightEdge + 4 + Math.random() * 10, topY - 2 - Math.random() * Math.max(5, s.pile * 0.6), 34 + Math.random() * 54, -6 + Math.random() * 42, 2.2, 0.75);
+            spawnDrop(rightEdge + 4 + Math.random() * 10, topY - 2 - Math.random() * Math.max(5, s.pile * 0.6), 34 + Math.random() * 54, -6 + Math.random() * 42, s.kind === 'wiper' ? 1.8 : 2.2, 0.75, Math.floor(Math.random() * 3));
           }
         }
 
         if (s.x > spanOffsetX + spanWidth + 74) {
-          plow = null;
+          sweeper = null;
           notifyState();
         }
       }
@@ -1496,11 +4220,18 @@ window.__ModuleLoader__.load({
       function step(dt) {
         elapsed += dt;
         const topY = boxOffsetY;
-        frostAlpha += (1 - frostAlpha) * Math.min(1, dt * 1.4);
+        if (mode === 'winter') {
+          const targetFrost = 1;
+          frostAlpha += (targetFrost - frostAlpha) * Math.min(1, dt * 1.4);
+        }
         if (Math.random() < dt * 0.25) windTarget = (Math.random() - 0.5) * 14;
         wind += (windTarget - wind) * Math.min(1, dt * 0.7);
 
-        if (spanWidth > 0) {
+        if (isPlantMode(mode)) {
+          stepPlant(dt);
+        } else if (mode === 'rain') {
+          stepRain(dt);
+        } else if (spanWidth > 0) {
           const minX = spanOffsetX, maxX = spanOffsetX + spanWidth;
           for (let i = 0; i < flakes.length; i++) {
             const f = flakes[i];
@@ -1508,9 +4239,9 @@ window.__ModuleLoader__.load({
             f.x += (wind + sway) * dt;
             f.y += f.vy * dt;
             if (bins && f.x >= minX + 2 && f.x <= maxX - 2) {
-              const lx = f.x - minX, bin = clampVal(Math.floor(lx), 0, bins - 1);
+              const lx = f.x - minX, bin = clampVal(Math.floor(lx / binSize), 0, bins - 1);
               if (f.y >= topY - heights[bin] && f.y <= topY + 6) {
-                if (!plow || f.x > plow.x + 38) deposit(lx, f.deposit);
+                if (!sweeper || f.x > sweeper.x + 38) deposit(lx, f.deposit);
                 flakes[i] = createFlake(false); continue;
               }
             }
@@ -1519,9 +4250,10 @@ window.__ModuleLoader__.load({
           if (bins) relaxHeights();
         }
 
-        if (plow) updatePlow(dt);
+        if (sweeper) updateSweeper(dt);
 
-        const grav = 480;
+        // Zero-GC swap-remove update of falling drops!
+        const grav = isPlantMode(mode) ? 190 : 480;
         const drag = Math.pow(0.55, dt);
         const maxY = Math.max(canvasH, topY + BELOW_H);
         for (let i = dropCount - 1; i >= 0; i--) {
@@ -1530,7 +4262,7 @@ window.__ModuleLoader__.load({
             const last = --dropCount;
             if (i !== last) {
               dX[i] = dX[last]; dY[i] = dY[last]; dVx[i] = dVx[last]; dVy[i] = dVy[last];
-              dR[i] = dR[last]; dAge[i] = dAge[last]; dLife[i] = dLife[last];
+              dR[i] = dR[last]; dAge[i] = dAge[last]; dLife[i] = dLife[last]; dVar[i] = dVar[last];
             }
             continue;
           }
@@ -1541,10 +4273,10 @@ window.__ModuleLoader__.load({
         }
       }
 
-      function drawSnowBank() {
-        if (!bins || !hasAccCached || typeof ctx.lineTo !== 'function') return;
+      function drawSurfaceBank() {
+        if (!bins || !hasAccCached || isPlantMode(mode)) return;
         const left = spanOffsetX, top = boxOffsetY, width = spanWidth;
-        const clipLeft = plow ? (plow.x + 35) : 0;
+        const clipLeft = sweeper ? (sweeper.x + (sweeper.kind === 'plow' ? 35 : 22)) : 0;
 
         ctx.save();
         if (clipLeft > left) {
@@ -1553,85 +4285,319 @@ window.__ModuleLoader__.load({
           ctx.clip();
         }
 
-        const smoothH = i => (i <= 0 || i >= bins - 1)
-          ? heights[i]
-          : (heights[i - 1] * 0.2 + heights[i] * 0.6 + heights[i + 1] * 0.2);
+        if (mode === 'winter') {
+          // 1px-resolution snow contours ONLY across actual accumulated snow patches (bare spots stay 100% bare!).
+          const smoothH = i => (i <= 0 || i >= bins - 1)
+            ? heights[i]
+            : (heights[i - 1] * 0.2 + heights[i] * 0.6 + heights[i + 1] * 0.2);
 
-        ctx.fillStyle = grads.snow || '#edf5fc';
-        ctx.beginPath();
-        let inRun = false;
-        for (let i = 0; i < bins; i++) {
-          const h = smoothH(i);
-          const x = left + i;
-          if (h > 0.06) {
-            if (!inRun) { ctx.moveTo(x - 0.5, top + 0.3); inRun = true; }
-            ctx.lineTo(x, top - h);
-          } else if (inRun) {
-            ctx.lineTo(x + 0.5, top + 0.3);
-            ctx.closePath();
-            inRun = false;
+          ctx.fillStyle = grads.snow || (lightTheme ? '#cbe1f7' : '#edf5fc');
+          ctx.beginPath();
+          let inRun = false;
+          for (let i = 0; i < bins; i++) {
+            const h = smoothH(i);
+            const x = left + i * binSize;
+            if (h > 0.06) {
+              if (!inRun) {
+                ctx.moveTo(x - 0.5, top + 0.3);
+                inRun = true;
+              }
+              ctx.lineTo(x, top - h);
+            } else if (inRun) {
+              ctx.lineTo(x + 0.5, top + 0.3);
+              ctx.closePath();
+              inRun = false;
+            }
           }
-        }
-        if (inRun) { ctx.lineTo(left + width, top + 0.3); ctx.closePath(); }
-        ctx.fill();
+          if (inRun) {
+            ctx.lineTo(left + width, top + 0.3);
+            ctx.closePath();
+          }
+          ctx.fill();
 
-        if (typeof ctx.stroke === 'function') {
-          ctx.strokeStyle = 'rgba(255, 255, 255, 0.86)';
-          ctx.lineWidth = 0.95;
+          // Silky snow-crust contour highlight ONLY along actual snow mounds.
+          ctx.strokeStyle = lightTheme ? 'rgba(148, 190, 234, 0.90)' : 'rgba(255, 255, 255, 0.86)';
+          ctx.lineWidth = lightTheme ? 1.0 : 0.95;
           ctx.lineJoin = 'round';
           ctx.lineCap = 'round';
           ctx.beginPath();
           let inCrust = false;
           for (let i = 1; i < bins - 1; i++) {
             const h = smoothH(i);
-            const x = left + i;
+            const x = left + i * binSize;
             if (h > 0.35) {
-              if (!inCrust) { ctx.moveTo(x, top - h + 0.35); inCrust = true; }
-              else ctx.lineTo(x, top - h + 0.35);
+              if (!inCrust) {
+                ctx.moveTo(x, top - h + 0.35);
+                inCrust = true;
+              } else {
+                ctx.lineTo(x, top - h + 0.35);
+              }
             } else if (inCrust) {
               inCrust = false;
             }
           }
           ctx.stroke();
+          ctx.restore();
+          return;
         }
+
+        ctx.beginPath();
+        ctx.moveTo(left, top + 0.5);
+        for (let i = 0; i < bins; i++) {
+          const x = left + i * binSize, y = top - heights[i];
+          if (i === 0) ctx.lineTo(x, y);
+          else {
+            const px = left + (i - 1) * binSize, py = top - heights[i - 1];
+            ctx.quadraticCurveTo(px, py, (px + x) * 0.5, (py + y) * 0.5);
+          }
+        }
+        ctx.lineTo(left + width, top + 0.5);
+        ctx.closePath();
+
+        ctx.fillStyle = grads.rain || '#8ecaff';
+        ctx.fill();
         ctx.restore();
       }
 
-      function drawPlow() {
-        const s = plow;
-        if (!s || typeof ctx.arc !== 'function') return;
+      /* Crisp pixel-stepped articulated woody skeleton renderer:
+         - True 8-connected Bresenham 1px stepping for fine twigs (zero clunky double-pixel blobs!)
+         - Sculpted multi-tone bark shading + organic curved root flare for thick trunks & boughs! */
+      function drawPlantSkeleton(anchorX, anchorY) {
+        const ps = plantState;
+        const { segs, spec } = ps.bp;
+        const [bDark, bMid, bHi] = spec.bark;
+        const baseX = Math.round(anchorX);
+        const baseY = Math.round(anchorY);
+        const lightSign = spec.lightX >= 0 ? 1 : -1;
+
+        for (let i = 0; i < segs.length; i++) {
+          const seg = segs[i];
+          const x0 = ps.segStartX[i], y0 = ps.segStartY[i];
+          const x1 = ps.segEndX[i], y1 = ps.segEndY[i];
+
+          // Razor-fine 1px Bresenham stepping for hair-thin outer twigs & forked spurs!
+          if (seg.w0 <= 1.25 && seg.w1 <= 1.25) {
+            let ix = Math.round(x0), iy = Math.round(y0);
+            const ex = Math.round(x1), ey = Math.round(y1);
+            const adx = Math.abs(ex - ix), ady = Math.abs(ey - iy);
+            const sx = ix < ex ? 1 : -1, sy = iy < ey ? 1 : -1;
+            let err = adx - ady;
+            ctx.fillStyle = seg.depth >= 3 ? bMid : bDark;
+            for (let guard = 0; guard < 220; guard++) {
+              if (iy <= 0) ctx.fillRect(baseX + ix * PLANT_PX, baseY + iy * PLANT_PX, PLANT_PX, PLANT_PX);
+              if (ix === ex && iy === ey) break;
+              const e2 = err * 2;
+              if (e2 > -ady) { err -= ady; ix += sx; }
+              if (e2 < adx) { err += adx; iy += sy; }
+            }
+            continue;
+          }
+
+          const dx = x1 - x0, dy = y1 - y0;
+          const dist = Math.hypot(dx, dy) || 1;
+          const nx = -dy / dist, ny = dx / dist;
+          const steps = Math.max(3, Math.ceil(dist * 1.65));
+
+          for (let s = 0; s <= steps; s++) {
+            const t = s / steps;
+            const cx = x0 + dx * t;
+            const cy = y0 + dy * t;
+            // Smooth exponential root buttress flare planted flat against the ground line (sakura & maple)
+            const rootFlare = (seg.parent < 0 && ps.kind !== 'meadow' && t < 0.42)
+              ? Math.pow(1 - t / 0.42, 1.55) * (ps.kind === 'maple' ? 4.2 : 2.6) : 0;
+            const w = seg.w0 + (seg.w1 - seg.w0) * t + rootFlare;
+            const pxW = Math.max(1, Math.round(w));
+            // Smoothly blend normal from flat-ground horizontal to perpendicular so trunk edge has zero notch!
+            let rNx = nx, rNy = ny;
+            if (seg.parent < 0 && t < 0.45) {
+              const b = clampVal(t / 0.45, 0, 1);
+              const bx = 1 * (1 - b) + nx * b;
+              const by = ny * b;
+              const bLen = Math.hypot(bx, by) || 1;
+              rNx = bx / bLen; rNy = by / bLen;
+            }
+
+            if (pxW <= 1) {
+              const gx = Math.round(cx), gy = Math.min(0, Math.round(cy));
+              ctx.fillStyle = bMid;
+              ctx.fillRect(baseX + gx * PLANT_PX, baseY + gy * PLANT_PX, PLANT_PX, PLANT_PX);
+            } else {
+              const half = (pxW - 1) * 0.5;
+              for (let k = 0; k < pxW; k++) {
+                const off = k - half;
+                const gx = Math.round(cx + rNx * off);
+                const gy = Math.min(0, Math.round(cy + rNy * off));
+                const isLitEdge = pxW >= 4 && (lightSign < 0 ? k === 0 : k === pxW - 1) && ((s + i) % 3 !== 0);
+                const isShadowEdge = (lightSign < 0 ? k >= pxW - (pxW >= 6 ? 2 : 1) : k < (pxW >= 6 ? 2 : 1));
+                ctx.fillStyle = isLitEdge ? bHi : isShadowEdge ? bDark : bMid;
+                ctx.fillRect(baseX + gx * PLANT_PX, baseY + gy * PLANT_PX, PLANT_PX, PLANT_PX);
+              }
+            }
+          }
+        }
+      }
+
+      function drawPlant() {
+        if (!plantState || spanWidth <= 0) return;
+        const ps = plantState;
+        const { bp, state, prog, worldX, worldY } = ps;
+        const { canopy, clusterSprites, leafSprites, carpetPixels, spec } = bp;
+        const anchor = getPlantAnchor();
+        const baseX = Math.round(anchor.x);
+        const baseY = Math.round(anchor.y);
+
+        // Keep kinematics fresh in case resize happened right before first draw.
+        if (ps.segEndY.length && ps.segEndY[0] === 0 && ps.segStartY[0] === 0) {
+          computePlantKinematics(anchor.x, anchor.y);
+        }
+
+        ctx.save();
+        ctx.imageSmoothingEnabled = false;
+
+        // 1. Back ground carpet / grass strip around root base + settled fallen petals/leaves along input border.
+        for (let i = 0; i < carpetPixels.length; i++) {
+          const cp = carpetPixels[i];
+          if (cp.front || (!cp.static && ps.carpetAlpha <= 0.02)) continue;
+          ctx.globalAlpha = cp.static ? 1 : ps.carpetAlpha;
+          ctx.fillStyle = cp.col;
+          ctx.fillRect(baseX + cp.x * PLANT_PX, baseY + (cp.y - 1) * PLANT_PX, (cp.w || 1) * PLANT_PX, PLANT_PX);
+        }
+        ctx.globalAlpha = 1;
+        for (let i = 0; i < plantGround.length; i++) {
+          const gp = plantGround[i];
+          ctx.fillStyle = spec.tones[gp.toneIdx % spec.tones.length];
+          ctx.fillRect(gp.x, baseY - PLANT_PX, gp.w * PLANT_PX, PLANT_PX);
+        }
+
+        const drawCanopyPass = isBehind => {
+          for (let i = 0; i < canopy.length; i++) {
+            const c = canopy[i];
+            if (c.behind !== isBehind) continue;
+            const st = state[i];
+            if (st === 1) continue; // blown off!
+            let scale = 1;
+            if (st === 2) {
+              const p = prog[i];
+              if (p <= 0.01) continue;
+              // Crisp elastic overshoot pop-in (FeralUI Grow back feel!)
+              const inv = 1 - p;
+              scale = clampVal(1 - inv * inv * (1.15 - 1.55 * p), 0.25, 1.15);
+            } else if (ps.shimmerTime > 0) {
+              const wave = Math.sin((0.42 - ps.shimmerTime) * 18 - c.regrowOrder * 4.5);
+              scale = 1 + Math.max(0, wave) * 0.12;
+            }
+            const sprite = clusterSprites[c.toneIdx][c.variant];
+            const dw = sprite.width * PLANT_PX * scale;
+            const dh = sprite.height * PLANT_PX * scale;
+            const dx = Math.round(worldX[i] - dw * 0.5);
+            const dy = Math.round(worldY[i] - dh * 0.5);
+            ctx.drawImage(sprite, dx, dy, dw, dh);
+          }
+        };
+
+        // 2. Back shadow canopy layer (behind woody skeleton)
+        drawCanopyPass(true);
+
+        // 3. Articulated crisp pixel-art woody skeleton (always visible through gaps & when stripped bare!)
+        drawPlantSkeleton(anchor.x, anchor.y);
+
+        // 3b. Front root-hugging fallen leaf/petal flecks so trunk base nestles organically into the ground bed!
+        for (let i = 0; i < carpetPixels.length; i++) {
+          const cp = carpetPixels[i];
+          if (!cp.front || (!cp.static && ps.carpetAlpha <= 0.02)) continue;
+          ctx.globalAlpha = cp.static ? 1 : ps.carpetAlpha;
+          ctx.fillStyle = cp.col;
+          ctx.fillRect(baseX + cp.x * PLANT_PX, baseY + (cp.y - 1) * PLANT_PX, (cp.w || 1) * PLANT_PX, PLANT_PX);
+        }
+        ctx.globalAlpha = 1;
+
+        // 4. Midtone & sunlit foreground canopy clusters
+        drawCanopyPass(false);
+
+        // 5. Active drifting & storm-blown pixel leaves/petals (zero wind lines!)
+        if (!reduced) {
+          for (let i = 0; i < plantLeaves.length; i++) {
+            const lf = plantLeaves[i];
+            const fade = lf.age < 0.08 ? lf.age / 0.08 : lf.age > lf.maxAge - 0.35 ? Math.max(0, (lf.maxAge - lf.age) / 0.35) : 1;
+            const alpha = lf.alpha * fade;
+            if (alpha <= 0.02) continue;
+            const sprite = leafSprites[lf.toneIdx % leafSprites.length][lf.sizeIdx];
+            const w = sprite.width * PLANT_PX;
+            const h = sprite.height * PLANT_PX;
+            // Flutter squash/flip without blurry subpixel distortion
+            const flipX = Math.cos(lf.rot) < 0 ? -1 : 1;
+            const tilt = Math.round((Math.sin(lf.rot) * 0.45) * 4) / 4;
+            ctx.save();
+            ctx.globalAlpha = alpha;
+            ctx.translate(Math.round(lf.x), Math.round(lf.y));
+            ctx.rotate(tilt);
+            ctx.scale(flipX, 1);
+            ctx.drawImage(sprite, -w * 0.5, -h * 0.5, w, h);
+            ctx.restore();
+          }
+          // Send-drop particles if any
+          for (let i = 0; i < dropCount; i++) {
+            ctx.globalAlpha = (1 - dAge[i] / dLife[i]) * 0.92;
+            const sprite = leafSprites[dVar[i] % leafSprites.length][1];
+            const w = sprite.width * PLANT_PX, h = sprite.height * PLANT_PX;
+            ctx.drawImage(sprite, Math.round(dX[i] - w * 0.5), Math.round(dY[i] - h * 0.5), w, h);
+          }
+          ctx.globalAlpha = 1;
+        }
+
+        ctx.restore();
+      }
+
+      function drawSweeper() {
+        const s = sweeper;
+        if (!s) return;
         const y = boxOffsetY, rightEnd = spanOffsetX + spanWidth;
         const fadeIn = clampVal((s.x - (spanOffsetX - 52)) / 28, 0, 1);
         const fadeOut = s.x > rightEnd - 6 ? clampVal(1 - (s.x - (rightEnd - 6)) / 64, 0, 1) : 1;
 
         ctx.save();
         ctx.globalAlpha = fadeIn * fadeOut;
-        ctx.translate(s.x, y);
-        if (s.pile > 0.5) {
-          const mh = clampVal(6 + s.pile * 0.78, 6, 26);
-          const mw = clampVal(12 + s.pile * 1.05, 12, 34);
-          ctx.beginPath();
-          ctx.moveTo(31, 1);
-          ctx.quadraticCurveTo(34 + mw * 0.35, -mh * 1.18, 32 + mw, 1);
-          ctx.closePath();
-          ctx.fillStyle = grads.plowSnow || '#edf6ff';
-          ctx.fill();
-        }
-        if (plowBitmap) ctx.drawImage(plowBitmap, -39, -39, 78, 44);
-        const pulse = 0.45 + 0.55 * Math.sin(elapsed * 14);
-        ctx.fillStyle = `rgba(255, 152, 38, ${pulse.toFixed(2)})`;
-        ctx.beginPath(); ctx.arc(4.5, -35.5, 2.6, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = `rgba(255, 196, 92, ${(pulse * 0.3).toFixed(2)})`;
-        ctx.beginPath(); ctx.arc(4.5, -35.5, 6.0, 0, Math.PI * 2); ctx.fill();
-        const cos = Math.cos(s.wheelRot) * 2.2, sin = Math.sin(s.wheelRot) * 2.2;
-        for (let k = 0; k < 2; k++) {
-          const wx = k === 0 ? -20 : 8, wy = -4.8;
-          ctx.fillStyle = '#0f172a'; ctx.beginPath(); ctx.arc(wx, wy, 5.6, 0, Math.PI * 2); ctx.fill();
-          ctx.fillStyle = '#cbd5e1'; ctx.beginPath(); ctx.arc(wx, wy, 2.5, 0, Math.PI * 2); ctx.fill();
-          ctx.strokeStyle = '#475569'; ctx.lineWidth = 1.1; ctx.beginPath();
-          ctx.moveTo(wx - cos, wy - sin); ctx.lineTo(wx + cos, wy + sin);
-          ctx.moveTo(wx + sin, wy - cos); ctx.lineTo(wx - sin, wy + cos);
-          ctx.stroke();
+        if (s.kind === 'plow') {
+          ctx.translate(s.x, y);
+          if (s.pile > 0.5) {
+            const mh = clampVal(6 + s.pile * 0.78, 6, 26);
+            const mw = clampVal(12 + s.pile * 1.05, 12, 34);
+            ctx.beginPath();
+            ctx.moveTo(31, 1);
+            ctx.quadraticCurveTo(34 + mw * 0.35, -mh * 1.18, 32 + mw, 1);
+            ctx.closePath();
+            ctx.fillStyle = grads.plowSnow || (lightTheme ? '#c4def6' : '#edf6ff');
+            ctx.fill();
+            if (lightTheme) {
+              ctx.strokeStyle = 'rgba(148, 190, 234, 0.85)';
+              ctx.lineWidth = 0.9;
+              ctx.stroke();
+            }
+          }
+          if (bitmaps.plow) ctx.drawImage(bitmaps.plow, -39, -39, 78, 44);
+          const pulse = 0.45 + 0.55 * Math.sin(elapsed * 14);
+          ctx.fillStyle = `rgba(255, 152, 38, ${pulse.toFixed(2)})`;
+          ctx.beginPath(); ctx.arc(4.5, -35.5, 2.6, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = `rgba(255, 196, 92, ${(pulse * 0.3).toFixed(2)})`;
+          ctx.beginPath(); ctx.arc(4.5, -35.5, 6.0, 0, Math.PI * 2); ctx.fill();
+          const cos = Math.cos(s.wheelRot) * 2.2, sin = Math.sin(s.wheelRot) * 2.2;
+          for (let k = 0; k < 2; k++) {
+            const wx = k === 0 ? -20 : 8, wy = -4.8;
+            ctx.fillStyle = '#0f172a'; ctx.beginPath(); ctx.arc(wx, wy, 5.6, 0, Math.PI * 2); ctx.fill();
+            ctx.fillStyle = '#cbd5e1'; ctx.beginPath(); ctx.arc(wx, wy, 2.5, 0, Math.PI * 2); ctx.fill();
+            ctx.strokeStyle = '#475569'; ctx.lineWidth = 1.1; ctx.beginPath();
+            ctx.moveTo(wx - cos, wy - sin); ctx.lineTo(wx + cos, wy + sin);
+            ctx.moveTo(wx + sin, wy - cos); ctx.lineTo(wx - sin, wy + cos);
+            ctx.stroke();
+          }
+        } else if (s.kind === 'wiper') {
+          ctx.translate(s.x, y);
+          if (s.pile > 0.3) {
+            const mw = clampVal(8 + s.pile * 0.9, 8, 22), mh = clampVal(3 + s.pile * 0.32, 3, 10);
+            ctx.beginPath(); ctx.moveTo(20, 1); ctx.quadraticCurveTo(22 + mw * 0.4, -mh, 22 + mw, 1); ctx.closePath();
+            ctx.fillStyle = 'rgba(165, 222, 255, 0.85)'; ctx.fill();
+          }
+          if (bitmaps.wiper) ctx.drawImage(bitmaps.wiper, -24, -27, 48, 28.5);
         }
         ctx.restore();
       }
@@ -1640,33 +4606,41 @@ window.__ModuleLoader__.load({
         if (!ctx || !canvasW || !canvasH) return;
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         ctx.clearRect(0, 0, canvasW, canvasH);
-        if (!active || suspended) return;
+        if (!mode || suspended) return;
 
-        if (frostBitmap && frostAlpha > 0.02 && boxW > 0 && boxH > 0) {
+        if (isPlantMode(mode)) {
+          drawPlant();
+          return;
+        }
+        if (mode === 'rain') {
+          drawRain();
+          return;
+        }
+
+        if (mode === 'winter' && frostBitmap && frostAlpha > 0.02 && boxW > 0 && boxH > 0) {
           ctx.globalAlpha = frostAlpha;
           ctx.drawImage(frostBitmap, boxOffsetX, boxOffsetY, boxW, boxH);
           ctx.globalAlpha = 1;
         }
-        drawSnowBank();
-        drawPlow();
+        drawSurfaceBank();
+        drawSweeper();
 
         if (!reduced) {
-          if (typeof ctx.arc === 'function') {
-            ctx.fillStyle = '#eef6ff';
-            for (let i = 0; i < flakes.length; i++) {
-              const f = flakes[i];
-              const alpha = f.alpha * (f.y < 28 ? f.y / 28 : 1);
-              if (alpha <= 0.02) continue;
-              ctx.globalAlpha = alpha;
-              ctx.beginPath();
-              ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-              ctx.fill();
-            }
+          ctx.fillStyle = lightTheme ? '#88b4e3' : '#eef6ff';
+          for (let i = 0; i < flakes.length; i++) {
+            const f = flakes[i];
+            const alpha = f.alpha * (f.y < 28 ? f.y / 28 : 1);
+            if (alpha <= 0.02) continue;
+            ctx.globalAlpha = alpha;
+            ctx.beginPath();
+            ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+            ctx.fill();
           }
+          const dropSprite = lightTheme ? flakeSpriteLight : flakeSprite;
           for (let i = 0; i < dropCount; i++) {
             ctx.globalAlpha = (1 - dAge[i] / dLife[i]) * 0.92;
             const s = dR[i] * 2.2;
-            ctx.drawImage(flakeSprite, dX[i] - s * 0.5, dY[i] - s * 0.5, s, s);
+            ctx.drawImage(dropSprite, dX[i] - s * 0.5, dY[i] - s * 0.5, s, s);
           }
           ctx.globalAlpha = 1;
         }
@@ -1682,8 +4656,8 @@ window.__ModuleLoader__.load({
 
       function tick(now) {
         raf = 0;
-        if (suspended || !active || spanWidth <= 0) return;
-        const highFps = !!plow || dropCount > 0;
+        if (suspended || !mode || spanWidth <= 0) return;
+        const highFps = isPlantMode(mode) || mode === 'rain' || !!sweeper || dropCount > 0;
         if (!highFps && lastDrawAt && now - lastDrawAt < 32) {
           raf = scheduleFrame(tick);
           return;
@@ -1697,7 +4671,7 @@ window.__ModuleLoader__.load({
       }
 
       function startLoop() {
-        if (raf || suspended || !active || spanWidth <= 0) return;
+        if (raf || suspended || !mode || spanWidth <= 0) return;
         lastTime = performance.now();
         lastDrawAt = 0;
         if (reduced) { draw(); return; }
@@ -1714,30 +4688,74 @@ window.__ModuleLoader__.load({
           switch (msg.type) {
             case 'init':
               reduced = !!msg.reduced;
+              if (msg.light !== undefined) lightTheme = !!msg.light;
+              if (msg.rainIntensity === 'storm' || msg.rainIntensity === 'drizzle') {
+                rainIntensity = msg.rainIntensity;
+                rainStormMix = rainIntensity === 'storm' ? 1 : 0;
+              }
               break;
+            case 'rainIntensity': {
+              const nextI = msg.value === 'storm' ? 'storm' : 'drizzle';
+              if (nextI !== rainIntensity) {
+                rainIntensity = nextI;
+                if (rainIntensity === 'storm') {
+                  // Prompt first storm thunderbolt (~1.4..2.4s) so switching to heavy rain feels immediately alive!
+                  nextLightningIn = Math.min(nextLightningIn, 1.4 + Math.random() * 1.0);
+                } else {
+                  nextLightningIn = 999;
+                }
+                if (mode === 'rain' && !suspended) startLoop();
+              }
+              break;
+            }
+            case 'theme': {
+              const nextLight = !!msg.light;
+              if (nextLight !== lightTheme) {
+                lightTheme = nextLight;
+                if (canvasW > 0 && canvasH > 0) buildGradients();
+                if (boxW > 0 && boxH > 0) buildFrostBitmap();
+                if (!suspended && mode && spanWidth > 0) draw();
+              }
+              break;
+            }
             case 'bitmap':
-              if (msg.name === 'plow') plowBitmap = msg.bitmap;
+              bitmaps[msg.name] = msg.bitmap;
               break;
             case 'mode': {
-              const nextActive = msg.mode === 'winter';
-              const changed = nextActive !== active;
-              active = nextActive;
-              if (!active) {
+              const changed = msg.mode !== mode;
+              mode = msg.mode;
+              binSize = mode === 'winter' ? 1 : 4;
+              maxHeight = mode === 'rain' ? 5.5 : 8.5;
+              if (!mode) {
                 stopLoop();
-                flakes = []; dropCount = 0; plow = null;
+                flakes = []; dropCount = 0; sweeper = null;
+                plantState = null; plantStorm = null; plantLeaves = []; plantGround = []; typingBoost = 0;
+                resetRain();
                 heights = new Float32Array(0); bins = 0;
                 if (ctx && canvasW && canvasH) { ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, canvasW, canvasH); }
                 notifyState();
-              } else if (changed && spanWidth > 0) {
-                flakes = []; dropCount = 0; plow = null; frostAlpha = 0;
-                bins = Math.max(16, Math.ceil(spanWidth));
-                heights = new Float32Array(bins);
-                buildCapProfile();
-                resetSnow();
-                seedFlakes();
-                buildGradients();
-                notifyState();
-                if (!suspended) startLoop();
+              } else if (changed) {
+                flakes = []; dropCount = 0; sweeper = null;
+                plantState = null; plantStorm = null; plantLeaves = []; plantGround = []; typingBoost = 0;
+                resetRain();
+                if (spanWidth > 0) {
+                  if (isPlantMode(mode)) {
+                    bins = 0; heights = new Float32Array(0);
+                    initPlant(mode);
+                  } else if (mode === 'rain') {
+                    bins = 0; heights = new Float32Array(0);
+                    initRain();
+                  } else {
+                    bins = Math.max(16, Math.ceil(spanWidth / binSize));
+                    heights = new Float32Array(bins);
+                    if (mode === 'winter') buildCapProfile();
+                    seedDusting();
+                    seedFlakes();
+                  }
+                  buildGradients();
+                  notifyState();
+                  if (!suspended) startLoop();
+                }
               }
               break;
             }
@@ -1771,21 +4789,36 @@ window.__ModuleLoader__.load({
               if (boxW > 0 && (!frostBitmap || Math.abs(prevBoxW - boxW) > 0.5 || Math.abs(prevBoxH - boxH) > 0.5 || prevRKey !== boxRadii.join(',') || Math.abs(prevBoxBorder - boxBorder) > 0.1 || Math.abs(prevCornerK - cornerK) > 0.05)) {
                 buildFrostBitmap();
               }
-              const nextBins = Math.max(16, Math.ceil(spanWidth));
-              if (!heights.length || msg.reseed) {
-                bins = nextBins;
-                heights = new Float32Array(nextBins);
-                buildCapProfile();
-                if (active) resetSnow();
-              } else if (nextBins !== bins) {
-                const resampled = new Float32Array(nextBins);
-                for (let i = 0; i < nextBins; i++) resampled[i] = heights[Math.min(bins - 1, Math.floor((i / nextBins) * bins))];
-                bins = nextBins; heights = resampled;
-                buildCapProfile();
+              if (isPlantMode(mode)) {
+                if (!plantState || plantState.kind !== mode || msg.reseed) {
+                  initPlant(mode);
+                } else {
+                  const anchor = getPlantAnchor();
+                  computePlantKinematics(anchor.x, anchor.y);
+                }
+              } else if (mode === 'rain') {
+                if (!rainPool.count || msg.reseed || Math.abs(prevBoxW - boxW) > 12) {
+                  initRain();
+                } else if (!glassDrops.length && boxW >= 40) {
+                  seedGlassDrops();
+                }
+              } else {
+                const nextBins = Math.max(16, Math.ceil(spanWidth / binSize));
+                if (!heights.length || msg.reseed) {
+                  bins = nextBins;
+                  heights = new Float32Array(nextBins);
+                  if (mode === 'winter') buildCapProfile();
+                  if (mode) seedDusting();
+                } else if (nextBins !== bins) {
+                  const resampled = new Float32Array(nextBins);
+                  for (let i = 0; i < nextBins; i++) resampled[i] = heights[Math.min(bins - 1, Math.floor((i / nextBins) * bins))];
+                  bins = nextBins; heights = resampled;
+                  if (mode === 'winter') buildCapProfile();
+                }
+                if (mode && (!flakes.length || msg.reseed)) seedFlakes();
               }
-              if (active && (!flakes.length || msg.reseed)) seedFlakes();
               notifyState();
-              if (!suspended && active) startLoop();
+              if (!suspended && mode) startLoop();
               break;
             }
             case 'suspend':
@@ -1796,47 +4829,155 @@ window.__ModuleLoader__.load({
                   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
                   ctx.clearRect(0, 0, canvasW, canvasH);
                 }
-              } else if (active && spanWidth > 0) {
+              } else if (mode && spanWidth > 0) {
                 startLoop();
               }
               break;
             case 'hit': {
-              if (!active || suspended || reduced || spanWidth <= 0 || !bins) break;
+              if (!mode || suspended || reduced || spanWidth <= 0) break;
               const lx = clampVal(msg.x, 0.05, 0.95) * spanWidth;
               const cx = spanOffsetX + lx;
-              const bin = clampVal(Math.floor(lx), 0, bins - 1);
-              const h = heights[bin] || 0;
-              if (h > 1.2) {
-                heights[bin] = Math.max(0, h - 0.18);
-                relaxSteps = 2;
-                spawnDrop(cx + (Math.random() - 0.5) * 6, boxOffsetY - h, (Math.random() - 0.5) * 20, -16 - Math.random() * 14, 1.5, 0.5);
+              const topY = boxOffsetY;
+              if (isPlantMode(mode) && plantState) {
+                // Typing visibly speeds up ALL falling leaves + gives the right-side plant a lively rustle & extra leaf shed!
+                typingBoost = Math.min(1.0, typingBoost + 0.28);
+                plantState.windBendVel -= 0.22;
+                const g = Math.floor(Math.random() * plantState.groupSprings.length);
+                plantState.groupSprings[g].vel += (Math.random() > 0.3 ? -1 : 0.6) * 0.55;
+                if (plantState.attachedCount > 0 && !plantStorm) {
+                  const burst = typingBoost > 0.65 ? 2 : 1;
+                  for (let b = 0; b < burst; b++) {
+                    for (let tries = 0; tries < 8; tries++) {
+                      const cand = Math.floor(Math.random() * plantState.total);
+                      if (plantState.state[cand] === 0) {
+                        spawnPlantLeafFromCluster(cand, false, 1.05 + typingBoost * 0.25);
+                        break;
+                      }
+                    }
+                  }
+                }
+              } else if (mode === 'rain') {
+                rainBoost = Math.min(1, rainBoost + (rainStormMix > 0.35 ? 0.22 : 0.08));
+                const c = cardTopContour(cx);
+                if (c) spawnRainSplash(cx + (Math.random() - 0.5) * 10, c.y, c.nx, c.ny, rainStormMix > 0.35 ? 2 : 1, rainStormMix > 0.35 ? 1.05 : 0.78);
+                if (Math.random() < 0.14) spawnGlassDrop(cx + (Math.random() - 0.5) * 28, true);
+              } else if (bins) {
+                const bin = clampVal(Math.floor(lx / binSize), 0, bins - 1);
+                const h = heights[bin] || 0;
+                if (h > 1.2) { heights[bin] = Math.max(0, h - 0.18); relaxSteps = 2; spawnDrop(cx + (Math.random() - 0.5) * 6, topY - h, (Math.random() - 0.5) * 20, -16 - Math.random() * 14, 1.5, 0.5, 0); }
               }
               break;
             }
+            case 'windAction':
+              if (isPlantMode(mode) && !suspended && spanWidth > 0) {
+                if (!plantState) initPlant(mode);
+                if (reduced) {
+                  for (let i = 0; i < plantState.total; i++) { plantState.state[i] = 1; plantState.prog[i] = 0; }
+                  plantState.attachedCount = 0;
+                  plantState.carpetAlpha = 0;
+                  plantGround = [];
+                  draw();
+                  notifyState();
+                } else {
+                  triggerPlantWind();
+                }
+              }
+              break;
+            case 'regrowAction':
+              if (isPlantMode(mode) && !suspended && spanWidth > 0) {
+                if (!plantState) initPlant(mode);
+                if (reduced) {
+                  for (let i = 0; i < plantState.total; i++) { plantState.state[i] = 0; plantState.prog[i] = 1; }
+                  plantState.attachedCount = plantState.total;
+                  plantState.carpetAlpha = 1;
+                  draw();
+                  notifyState();
+                } else {
+                  triggerPlantRegrow();
+                }
+              }
+              break;
             case 'clearAction': {
-              if (!active || suspended || spanWidth <= 0 || plow) break;
-              if (reduced) { heights.fill(0); draw(); notifyState(); break; }
-              plow = { x: spanOffsetX - 52, speed: clampVal(spanWidth * 0.16, 88, 128), pile: 0, targetPile: 0, wheelRot: 0 };
-              notifyState();
+              if (!mode || suspended || spanWidth <= 0) break;
+              if (isPlantMode(mode)) {
+                if (!plantState) initPlant(mode);
+                if (plantState.attachedCount === 0) triggerPlantRegrow();
+                else triggerPlantWind();
+                break;
+              }
+              if (mode === 'rain') {
+                triggerLightning(true);
+                break;
+              }
+              if (!sweeper) {
+                if (reduced) { heights.fill(0); draw(); notifyState(); break; }
+                if (mode === 'winter') sweeper = { kind: 'plow', x: spanOffsetX - 52, speed: clampVal(spanWidth * 0.16, 88, 128), pile: 0, targetPile: 0, wheelRot: 0 };
+                notifyState();
+              }
               startLoop();
               break;
             }
             case 'send': {
-              if (!active || suspended || spanWidth <= 0 || !bins) break;
-              if (reduced) { heights.fill(0); draw(); notifyState(); break; }
+              if (!mode || suspended || spanWidth <= 0) break;
               const topY = boxOffsetY;
+              if (mode === 'rain') {
+                if (!reduced) {
+                  const stormNow = rainStormMix > 0.35;
+                  rainBoost = Math.min(1, rainBoost + (stormNow ? 0.55 : 0.18));
+                  const left = boxW > 0 ? boxOffsetX : spanOffsetX;
+                  const width = boxW > 0 ? boxW : spanWidth;
+                  const splashCount = stormNow ? 10 : 4;
+                  for (let k = 0; k < splashCount; k++) {
+                    const sx = left + 12 + Math.random() * Math.max(10, width - 24);
+                    const c = cardTopContour(sx);
+                    if (c) spawnRainSplash(sx, c.y, c.nx, c.ny, stormNow ? 2 : 1, stormNow ? 1.15 : 0.85);
+                  }
+                  if (stormNow && Math.random() < 0.35) triggerLightning(false);
+                }
+                startLoop();
+                break;
+              }
+              if (isPlantMode(mode) && plantState) {
+                // Celebratory breezy flutter + drop settled ground petals without stripping the canopy bare!
+                plantState.windBendVel -= 0.75;
+                for (let g = 0; g < plantState.groupSprings.length; g++) {
+                  plantState.groupSprings[g].vel -= 0.5 + Math.random() * 0.5;
+                }
+                if (plantState.attachedCount > 0 && !reduced) {
+                  for (let k = 0; k < 10; k++) {
+                    for (let tries = 0; tries < 8; tries++) {
+                      const cand = Math.floor(Math.random() * plantState.total);
+                      if (plantState.state[cand] === 0) {
+                        spawnPlantLeafFromCluster(cand, false, 1.55);
+                        break;
+                      }
+                    }
+                  }
+                }
+                for (let i = 0; i < plantGround.length; i++) {
+                  const gp = plantGround[i];
+                  spawnDrop(gp.x, topY - 1, -18 - Math.random() * 28, 18 + Math.random() * 44, 2, 0.75, gp.toneIdx);
+                }
+                plantGround = [];
+                startLoop();
+                break;
+              }
+              if (!bins) break;
+              if (reduced) { heights.fill(0); draw(); notifyState(); break; }
               const minSpacing = Math.max(8, spanWidth / 48);
               let lastDropX = -999;
               for (let i = 0; i < bins; i++) {
                 const h = heights[i];
-                if (h > 0.35 && (i - lastDropX) >= minSpacing) {
-                  lastDropX = i;
-                  const cx = spanOffsetX + i;
+                const px = i * binSize;
+                if (h > 0.35 && (px - lastDropX) >= minSpacing) {
+                  lastDropX = px;
+                  const cx = spanOffsetX + px;
                   const chunks = h > 5.5 ? 2 : 1;
                   for (let c = 0; c < chunks; c++) {
                     const cy = topY - (h * (c + 0.45)) / chunks;
-                    const r = clampVal(1.8 + h * 0.16 + Math.random() * 1.1, 1.8, 4.0);
-                    spawnDrop(cx + (Math.random() - 0.5) * 4, cy, (Math.random() - 0.5) * 18, 22 + Math.random() * 52, r, 0.65 + Math.random() * 0.4);
+                    const r = mode === 'rain' ? 1.8 + Math.random() * 1.2 : clampVal(1.8 + h * 0.16 + Math.random() * 1.1, 1.8, 4.0);
+                    const vx = (Math.random() - 0.5) * 18;
+                    spawnDrop(cx + (Math.random() - 0.5) * 4, cy, vx, 22 + Math.random() * 52, r, 0.65 + Math.random() * 0.4, Math.floor(Math.random() * 3));
                   }
                 }
                 heights[i] = 0;
@@ -1845,7 +4986,7 @@ window.__ModuleLoader__.load({
               startLoop();
               break;
             }
-            case 'step':
+            case 'step': // Direct test hook for non-Worker verification
               step(msg.dt || 0.016);
               draw();
               break;
@@ -1857,24 +4998,22 @@ window.__ModuleLoader__.load({
       };
     }
 
-    /* Main-thread coordinator: owns ONLY DOM layout observation, host-modal layering/suspension,
-       hover Clear button, Config-UI suspension ref-count, and thin IPC to the OffscreenCanvas Worker. */
+    /* Main-thread coordinator: owns ONLY DOM layout observation, hover Clear button,
+       Config-UI suspension ref-count, and thin IPC to the OffscreenCanvas Web Worker. */
     class TypingWinterSnow {
       constructor(root, reduced) {
         this.root = root;
         this.reduced = reduced;
         this.destroyed = false;
         this.active = false;
+        this.mode = null;
         this.editor = null;
         this.cachedEditor = null;
         this.container = null;
         this.cachedRadius = 16;
-        this.cachedRadii = [16, 16, 16, 16];
-        this.cachedBorder = 0;
-        this.cachedCornerK = 1;
         this.resumeTimer = 0;
         this.watchTimer = 0;
-        this.bandHeight = 104;
+        this.bandHeight = 124;
         this.padX = 64;
         this.belowHeight = 116;
         this.box = null;
@@ -1882,14 +5021,25 @@ window.__ModuleLoader__.load({
         this.canvasShown = false;
         this.hasAcc = false;
         this.engineBusy = false;
+        this.plantAttached = -1;
+        this.plantTotal = -1;
+        this.plantStorming = false;
         this.suspendLocks = new Set();
-        this.pointer = { x: -999, y: -999, active: false };
+        this.pointer = { x: -999, y: -999, lastX: -999, active: false };
         this.btnHovered = false;
         this.btnVisible = false;
+        this.plantBarHovered = false;
+        this.plantBarVisible = false;
         this.btnWidth = 46;
+        this.plantBarWidth = 118;
         this.dpr = Math.min(2, Math.round(window.devicePixelRatio || 1));
+        this.windowFocused = typeof document === 'undefined' || typeof document.hasFocus !== 'function' ? true : document.hasFocus();
+        this.isLight = isLightTheme();
         this.ro = null;
         this.modalObserver = null;
+        this.themeObserver = null;
+        this.themeMedia = null;
+        this.themeSyncRaf = 0;
 
         // Mount independent GPU canvas layer on document.body at z-index 10:
         // right above DSH's composer seat (z-index 9) and cleanly BELOW every DSH popup,
@@ -1900,13 +5050,16 @@ window.__ModuleLoader__.load({
         this.canvas.style.cssText = 'position:fixed;left:0;top:0;width:0;height:0;display:none;z-index:10;pointer-events:none;contain:strict;will-change:transform;';
         (document.body || root).appendChild(this.canvas);
 
+        // Initialize OffscreenCanvas Web Worker (with transparent fallback to local engine).
         this.worker = null;
         this.workerUrl = null;
         this.localEngine = null;
         this.initEngine();
-        this.loadPlowBitmap();
 
-        // Hover-reveal text-only button directly on document.body at z-index 11 (above snow, below all DSH menus/modals).
+        // Pre-rasterize SVG vehicles once on idle and transfer ImageBitmaps to Worker with zero copy!
+        this.loadVehicleBitmaps();
+
+        // Hover-reveal single button for winter/rain directly on document.body above canvas.
         this.clearBtn = document.createElement('button');
         this.clearBtn.type = 'button';
         this.clearBtn.className = 'wtt-snow-clear-btn';
@@ -1918,6 +5071,126 @@ window.__ModuleLoader__.load({
           this.triggerClearAction();
         });
         (document.body || root).appendChild(this.clearBtn);
+
+        // FeralUI-inspired dual pill actions (起风 / 重生) for sakura, maple, and bush (meadow) — revealed on hover only.
+        this.plantBarHovered = false;
+        this.plantBarFocused = false;
+        this.plantBarLeft = 0;
+        this.plantBar = document.createElement('div');
+        this.plantBar.className = 'wtt-plant-actions';
+        this.plantBar.setAttribute('role', 'group');
+        this.plantBar.addEventListener('pointerenter', () => { this.plantBarHovered = true; this.syncClearButtonVisibility(); });
+        this.plantBar.addEventListener('pointerleave', () => { this.plantBarHovered = false; this.syncClearButtonVisibility(); });
+        this.plantBar.addEventListener('focusin', () => { this.plantBarFocused = true; this.syncClearButtonVisibility(); });
+        this.plantBar.addEventListener('focusout', event => {
+          if (!event.relatedTarget || !this.plantBar.contains(event.relatedTarget)) {
+            this.plantBarFocused = false;
+            this.syncClearButtonVisibility();
+          }
+        });
+
+        const createSvgEl = tag => (typeof document.createElementNS === 'function' ? document.createElementNS('http://www.w3.org/2000/svg', tag) : document.createElement(tag));
+        const makePlantBtn = (cls, iconPath, onClick) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'wtt-plant-btn ' + cls;
+          const svg = createSvgEl('svg');
+          svg.setAttribute('viewBox', '0 0 14 14');
+          svg.setAttribute('width', '11');
+          svg.setAttribute('height', '11');
+          svg.setAttribute('fill', 'none');
+          svg.setAttribute('stroke', 'currentColor');
+          svg.setAttribute('stroke-width', '1.45');
+          svg.setAttribute('stroke-linecap', 'round');
+          svg.setAttribute('stroke-linejoin', 'round');
+          svg.setAttribute('aria-hidden', 'true');
+          const path = createSvgEl('path');
+          path.setAttribute('d', iconPath);
+          svg.appendChild(path);
+          const span = document.createElement('span');
+          btn.appendChild(svg);
+          btn.appendChild(span);
+          btn.addEventListener('click', event => {
+            event.preventDefault();
+            event.stopPropagation();
+            onClick();
+          });
+          return { btn, labelEl: span };
+        };
+
+        const windCtl = makePlantBtn('wtt-plant-wind-btn', 'M1.5 5.5h7.2a1.7 1.7 0 1 0-1.3-2.8M1.5 8.8h9.2a1.6 1.6 0 1 1-1.2 2.6M1.5 11.4h4.5', () => this.triggerPlantWind());
+        const regrowCtl = makePlantBtn('wtt-plant-regrow-btn', 'M7 12V6.5M7 7.2C7 4.4 4.8 2.8 2.2 3.1c.2 2.6 2 4.3 4.8 4.1ZM7 6.8c0-2.5 2-4.1 4.6-3.8-.2 2.5-1.9 4-4.6 3.8Z', () => this.triggerPlantRegrow());
+        this.windBtn = windCtl.btn;
+        this.windBtnLabel = windCtl.labelEl;
+        this.regrowBtn = regrowCtl.btn;
+        this.regrowBtnLabel = regrowCtl.labelEl;
+        this.plantBar.appendChild(this.windBtn);
+        this.plantBar.appendChild(this.regrowBtn);
+        (document.body || root).appendChild(this.plantBar);
+
+        // Hover-reveal Apple Weather rain controls: [微雨 | 暴雨] segmented toggle + [⚡ 闪电] trigger.
+        this.rainBarHovered = false;
+        this.rainBarFocused = false;
+        this.rainBarVisible = false;
+        this.rainBarWidth = 166;
+        this.rainIntensity = config.rainIntensity === 'storm' ? 'storm' : 'drizzle';
+        this.rainBar = document.createElement('div');
+        this.rainBar.className = 'wtt-rain-actions';
+        this.rainBar.setAttribute('role', 'group');
+        this.rainBar.addEventListener('pointerenter', () => { this.rainBarHovered = true; this.syncClearButtonVisibility(); });
+        this.rainBar.addEventListener('pointerleave', () => { this.rainBarHovered = false; this.syncClearButtonVisibility(); });
+        this.rainBar.addEventListener('focusin', () => { this.rainBarFocused = true; this.syncClearButtonVisibility(); });
+        this.rainBar.addEventListener('focusout', event => {
+          if (!event.relatedTarget || !this.rainBar.contains(event.relatedTarget)) {
+            this.rainBarFocused = false;
+            this.syncClearButtonVisibility();
+          }
+        });
+
+        const makeRainSegBtn = (iconPath, onClick) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'wtt-rain-seg-btn';
+          const svg = createSvgEl('svg');
+          svg.setAttribute('viewBox', '0 0 14 14');
+          svg.setAttribute('width', '10');
+          svg.setAttribute('height', '10');
+          svg.setAttribute('fill', 'none');
+          svg.setAttribute('stroke', 'currentColor');
+          svg.setAttribute('stroke-width', '1.45');
+          svg.setAttribute('stroke-linecap', 'round');
+          svg.setAttribute('stroke-linejoin', 'round');
+          svg.setAttribute('aria-hidden', 'true');
+          const path = createSvgEl('path');
+          path.setAttribute('d', iconPath);
+          svg.appendChild(path);
+          const span = document.createElement('span');
+          btn.appendChild(svg);
+          btn.appendChild(span);
+          btn.addEventListener('click', event => {
+            event.preventDefault();
+            event.stopPropagation();
+            onClick();
+          });
+          return { btn, labelEl: span };
+        };
+
+        const rainSeg = document.createElement('div');
+        rainSeg.className = 'wtt-rain-seg';
+        const drizzleCtl = makeRainSegBtn('M7 2.2C7 2.2 4 6.1 4 8.4a3 3 0 0 0 6 0C10 6.1 7 2.2 7 2.2Z', () => this.setRainIntensity('drizzle'));
+        const stormCtl = makeRainSegBtn('M4.5 2.5L3 6.5M8 2.2L6.2 7.2M11.2 2.8L9.6 6.8M5.2 9L3.8 12.2M9.2 9.2L7.8 12.2', () => this.setRainIntensity('storm'));
+        const boltCtl = makePlantBtn('wtt-rain-bolt-btn', 'M8.2 1.5L3.4 7.6h3.5l-1.1 4.9 4.8-6.1H7.1l1.1-4.9Z', () => this.triggerLightningAction());
+        this.drizzleBtn = drizzleCtl.btn;
+        this.drizzleBtnLabel = drizzleCtl.labelEl;
+        this.stormBtn = stormCtl.btn;
+        this.stormBtnLabel = stormCtl.labelEl;
+        this.boltBtn = boltCtl.btn;
+        this.boltBtnLabel = boltCtl.labelEl;
+        rainSeg.appendChild(this.drizzleBtn);
+        rainSeg.appendChild(this.stormBtn);
+        this.rainBar.appendChild(rainSeg);
+        this.rainBar.appendChild(this.boltBtn);
+        (document.body || root).appendChild(this.rainBar);
 
         this.onResize = () => { if (this.active && !this.isSuspended()) this.scheduleResume(80, true); };
         this.onPointerMove = this.onPointerMove.bind(this);
@@ -1932,12 +5205,18 @@ window.__ModuleLoader__.load({
           }
         };
         this.onBlur = () => {
+          this.windowFocused = false;
           this.pointer.active = false;
           this.btnHovered = false;
+          this.plantBarHovered = false;
+          this.plantBarFocused = false;
+          this.rainBarHovered = false;
+          this.rainBarFocused = false;
           this.syncClearButtonVisibility();
           this.suspend('blur', false);
         };
         this.onFocus = () => {
+          this.windowFocused = true;
           this.resume('blur', 140);
         };
         this.onHide = () => {
@@ -1956,6 +5235,8 @@ window.__ModuleLoader__.load({
         window.addEventListener('click', this.onClick, true);
         listeners.add(this.sync);
         this.observeHostModals();
+        this.observeThemeChanges();
+        this.syncClearButtonTheme();
         this.syncState();
       }
 
@@ -1968,13 +5249,13 @@ window.__ModuleLoader__.load({
         if (canWorker) {
           try {
             const offscreen = this.canvas.transferControlToOffscreen();
-            const workerSrc = 'const createWinterEngine = ' + createWinterEngine.toString() + ';\n' +
+            const workerSrc = 'const createNatureEngine = ' + createNatureEngine.toString() + ';\n' +
               'let engine = null;\n' +
               'self.onmessage = e => {\n' +
               '  const d = e.data;\n' +
               '  if (d.type === "canvas") {\n' +
-              '    engine = createWinterEngine(d.canvas, (w, h) => new OffscreenCanvas(w, h), st => self.postMessage(st));\n' +
-              '    engine.handle({ type: "init", reduced: d.reduced });\n' +
+              '    engine = createNatureEngine(d.canvas, (w, h) => new OffscreenCanvas(w, h), st => self.postMessage(st));\n' +
+              '    engine.handle({ type: "init", reduced: d.reduced, light: d.light, rainIntensity: d.rainIntensity });\n' +
               '    return;\n' +
               '  }\n' +
               '  if (engine) engine.handle(d);\n' +
@@ -1983,25 +5264,101 @@ window.__ModuleLoader__.load({
             this.worker = new Worker(this.workerUrl);
             this.worker.onmessage = e => {
               if (!e.data) return;
-              this.hasAcc = !!e.data.hasAcc;
-              this.engineBusy = !!e.data.busy;
-              this.syncClearButtonVisibility();
+              this.applyEngineState(e.data);
             };
-            this.worker.postMessage({ type: 'canvas', canvas: offscreen, reduced: this.reduced }, [offscreen]);
+            this.worker.postMessage({ type: 'canvas', canvas: offscreen, reduced: this.reduced, light: this.isLight, rainIntensity: config.rainIntensity || 'drizzle' }, [offscreen]);
             return;
           } catch (_) {
             if (this.worker) { try { this.worker.terminate(); } catch (__) {} this.worker = null; }
             if (this.workerUrl) { try { URL.revokeObjectURL(this.workerUrl); } catch (__) {} this.workerUrl = null; }
           }
         }
-        this.localEngine = createWinterEngine(this.canvas, (w, h) => {
+        // Fallback: same engine directly on main canvas (used in headless tests / environments without Worker).
+        this.localEngine = createNatureEngine(this.canvas, (w, h) => {
           const c = document.createElement('canvas'); c.width = w; c.height = h; return c;
         }, st => {
-          this.hasAcc = !!st.hasAcc;
-          this.engineBusy = !!st.busy;
-          this.syncClearButtonVisibility();
+          this.applyEngineState(st);
         });
-        this.localEngine.handle({ type: 'init', reduced: this.reduced });
+        this.localEngine.handle({ type: 'init', reduced: this.reduced, light: this.isLight, rainIntensity: config.rainIntensity || 'drizzle' });
+      }
+
+      syncClearButtonTheme() {
+        if (this.clearBtn && this.clearBtn.classList) {
+          this.clearBtn.classList.toggle('wtt-light', !!(this.isLight && this.mode === 'winter'));
+        }
+      }
+
+      syncTheme(force = false) {
+        if (this.destroyed) return;
+        const nextLight = isLightTheme(this.container);
+        if (!force && nextLight === this.isLight) return;
+        this.isLight = nextLight;
+        this.syncClearButtonTheme();
+        this.sendToEngine({ type: 'theme', light: nextLight });
+      }
+
+      scheduleThemeSync() {
+        if (this.destroyed || this.themeSyncRaf) return;
+        this.themeSyncRaf = window.setTimeout(() => {
+          this.themeSyncRaf = 0;
+          this.syncTheme();
+        }, 0);
+      }
+
+      observeThemeChanges() {
+        this.disconnectThemeObserver();
+        this.onThemeChange = () => this.scheduleThemeSync();
+        if (typeof MutationObserver === 'function') {
+          this.themeObserver = new MutationObserver(this.onThemeChange);
+          const opts = { attributes: true, attributeFilter: ['class', 'data-theme', 'data-mode', 'data-color-scheme', 'style'] };
+          const mount = document.getElementById ? document.getElementById('root') : null;
+          const targets = [document.documentElement, document.body, mount, mount && mount.firstElementChild, this.container];
+          const seen = new Set();
+          for (const el of targets) {
+            if (!el || seen.has(el)) continue;
+            seen.add(el);
+            try { this.themeObserver.observe(el, opts); } catch (_) {}
+          }
+        }
+        if (typeof window.matchMedia === 'function') {
+          try {
+            this.themeMedia = window.matchMedia('(prefers-color-scheme: dark)');
+            if (typeof this.themeMedia.addEventListener === 'function') {
+              this.themeMedia.addEventListener('change', this.onThemeChange);
+            } else if (typeof this.themeMedia.addListener === 'function') {
+              this.themeMedia.addListener(this.onThemeChange);
+            }
+          } catch (_) {
+            this.themeMedia = null;
+          }
+        }
+      }
+
+      disconnectThemeObserver() {
+        if (this.themeSyncRaf) {
+          window.clearTimeout(this.themeSyncRaf);
+          this.themeSyncRaf = 0;
+        }
+        if (this.themeObserver) { this.themeObserver.disconnect(); this.themeObserver = null; }
+        if (this.themeMedia && this.onThemeChange) {
+          try {
+            if (typeof this.themeMedia.removeEventListener === 'function') {
+              this.themeMedia.removeEventListener('change', this.onThemeChange);
+            } else if (typeof this.themeMedia.removeListener === 'function') {
+              this.themeMedia.removeListener(this.onThemeChange);
+            }
+          } catch (_) {}
+          this.themeMedia = null;
+        }
+      }
+
+      applyEngineState(st) {
+        this.hasAcc = !!st.hasAcc;
+        this.engineBusy = !!st.busy;
+        if (st.plantAttached !== undefined) this.plantAttached = st.plantAttached;
+        if (st.plantTotal !== undefined) this.plantTotal = st.plantTotal;
+        if (st.plantStorming !== undefined) this.plantStorming = !!st.plantStorming;
+        this.syncClearButtonVisibility();
       }
 
       sendToEngine(msg, transfer) {
@@ -2013,31 +5370,34 @@ window.__ModuleLoader__.load({
         }
       }
 
-      loadPlowBitmap() {
+      loadVehicleBitmaps() {
         if (typeof Image !== 'function') return;
-        const img = new Image();
-        img.onload = () => {
-          if (this.destroyed) return;
-          const w = 156, h = 88;
-          if (this.worker && typeof createImageBitmap === 'function') {
-            const off = document.createElement('canvas');
-            off.width = w; off.height = h;
-            const octx = off.getContext('2d');
-            if (octx) {
-              octx.drawImage(img, 0, 0, w, h);
-              createImageBitmap(off).then(bmp => {
-                if (this.destroyed) { bmp.close(); return; }
-                this.sendToEngine({ type: 'bitmap', name: 'plow', bitmap: bmp }, [bmp]);
-              }).catch(() => {});
+        const load = (name, svg, w, h) => {
+          const img = new Image();
+          img.onload = () => {
+            if (this.destroyed) return;
+            if (this.worker && typeof createImageBitmap === 'function') {
+              const off = document.createElement('canvas');
+              off.width = w; off.height = h;
+              const octx = off.getContext('2d');
+              if (octx) {
+                octx.drawImage(img, 0, 0, w, h);
+                createImageBitmap(off).then(bmp => {
+                  if (this.destroyed) { bmp.close(); return; }
+                  this.sendToEngine({ type: 'bitmap', name, bitmap: bmp }, [bmp]);
+                }).catch(() => {});
+              }
+            } else if (this.localEngine) {
+              const off = document.createElement('canvas');
+              off.width = w; off.height = h;
+              const octx = off.getContext('2d');
+              if (octx) { octx.drawImage(img, 0, 0, w, h); this.sendToEngine({ type: 'bitmap', name, bitmap: off }); }
             }
-          } else if (this.localEngine) {
-            const off = document.createElement('canvas');
-            off.width = w; off.height = h;
-            const octx = off.getContext('2d');
-            if (octx) { octx.drawImage(img, 0, 0, w, h); this.sendToEngine({ type: 'bitmap', name: 'plow', bitmap: off }); }
-          }
+          };
+          img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
         };
-        img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(SNOWPLOW_SVG);
+        load('plow', SNOWPLOW_SVG, 156, 88);
+        load('wiper', WIPER_SVG, 96, 57);
       }
 
       hasHostModal() {
@@ -2064,11 +5424,9 @@ window.__ModuleLoader__.load({
         if (typeof MutationObserver !== 'function' || !document.body) return;
         this.disconnectModalObserver();
         this.modalObserver = new MutationObserver(() => this.syncHostModalState());
-        // Watch direct body portals (Settings/Onboarding/Modal overlays) and inert toggles on top-level roots
-        // with zero deep subtree overhead during chat streaming.
         this.modalObserver.observe(document.body, { childList: true });
         for (const child of Array.from(document.body.children || [])) {
-          if (child === this.canvas || child === this.clearBtn || child === this.root) continue;
+          if (child === this.canvas || child === this.clearBtn || child === this.plantBar || child === this.rainBar || child === this.root) continue;
           this.modalObserver.observe(child, { attributes: true, attributeFilter: ['inert', 'aria-hidden'] });
         }
       }
@@ -2081,12 +5439,17 @@ window.__ModuleLoader__.load({
         return this.suspendLocks.size > 0;
       }
 
+      /* Suspend animation immediately; when hideVisual is true (Config UI open),
+         completely hide the canvas and clear button so zero animation runs behind the UI. */
       suspend(reason, hideVisual = true) {
         this.suspendLocks.add(reason);
         if (this.resumeTimer) { window.clearTimeout(this.resumeTimer); this.resumeTimer = 0; }
         if (hideVisual) {
           this.pointer.active = false;
           this.btnHovered = false;
+          this.plantBarHovered = false;
+          this.rainBarHovered = false;
+          this.rainBarFocused = false;
           this.setCanvasVisible(false);
           this.syncClearButtonVisibility();
         }
@@ -2099,8 +5462,9 @@ window.__ModuleLoader__.load({
         this.scheduleResume(delayMs, false);
       }
 
-      isWinterActive() {
-        return !this.destroyed && !!config.bottomEnabled && config.bottomPreset === 'winter';
+      currentMode() {
+        if (this.destroyed || !config.bottomEnabled) return null;
+        return NATURE_PRESETS.includes(config.bottomPreset) ? config.bottomPreset : null;
       }
 
       setCanvasVisible(show) {
@@ -2123,30 +5487,112 @@ window.__ModuleLoader__.load({
           }
         });
         this.ro.observe(el);
+        // Also observe parent/main so collapsing DSH's sidebar (which shifts a max-width card horizontally) realigns immediately!
         const parent = el.parentElement;
         if (parent && parent !== el) this.ro.observe(parent);
         const main = el.closest ? el.closest('main,[role="main"]') : null;
         if (main && main !== el && main !== parent) this.ro.observe(main);
       }
 
+      isPlant() {
+        return PLANT_PRESETS.includes(this.mode);
+      }
+
       updateButtonCopy() {
         const copy = texts();
-        const label = copy.clearSnow;
+        const m = this.mode || 'winter';
+        const labelKey = m === 'rain' ? 'clearRain' : 'clearSnow';
+        const label = copy[labelKey] || copy.clearSnow;
         this.clearBtn.textContent = label;
-        this.clearBtn.setAttribute('aria-label', copy.clearSnowAria);
+        this.clearBtn.setAttribute('aria-label', copy[labelKey + 'Aria'] || copy.clearSnowAria);
         this.btnWidth = Math.max(46, Array.from(label).length * 12 + 24);
+
+        const windLabel = copy.plantWind || '起风';
+        const regrowLabel = copy.plantRegrow || '重生';
+        this.windBtnLabel.textContent = windLabel;
+        this.windBtn.setAttribute('aria-label', copy.plantWindAria || windLabel);
+        this.regrowBtnLabel.textContent = regrowLabel;
+        this.regrowBtn.setAttribute('aria-label', copy.plantRegrowAria || regrowLabel);
+        if (this.isPlant()) this.plantBar.setAttribute('data-plant', this.mode);
+        const charPx = s => Array.from(s).reduce((sum, ch) => sum + (/[\u3000-\u9fff]/.test(ch) ? 12 : 7), 0);
+        this.plantBarWidth = Math.max(114, charPx(windLabel) + charPx(regrowLabel) + 74);
+
+        const drizzleLabel = copy.rainDrizzle || '微雨';
+        const stormLabel = copy.rainStorm || '暴雨';
+        const boltLabel = copy.clearRain || '闪电';
+        this.drizzleBtnLabel.textContent = drizzleLabel;
+        this.drizzleBtn.setAttribute('aria-label', copy.rainDrizzleAria || drizzleLabel);
+        this.stormBtnLabel.textContent = stormLabel;
+        this.stormBtn.setAttribute('aria-label', copy.rainStormAria || stormLabel);
+        this.boltBtnLabel.textContent = boltLabel;
+        this.boltBtn.setAttribute('aria-label', copy.clearRainAria || boltLabel);
+        this.rainBarWidth = Math.max(158, charPx(drizzleLabel) + charPx(stormLabel) + charPx(boltLabel) + 92);
+        this.syncRainIntensityUI();
+        if (this.box) this.positionButtons(this.box);
+      }
+
+      syncRainIntensityUI() {
+        const isStorm = this.rainIntensity === 'storm';
+        if (this.drizzleBtn) this.drizzleBtn.setAttribute('aria-pressed', isStorm ? 'false' : 'true');
+        if (this.stormBtn) this.stormBtn.setAttribute('aria-pressed', isStorm ? 'true' : 'false');
+      }
+
+      setRainIntensity(next) {
+        const normalized = next === 'storm' ? 'storm' : 'drizzle';
+        this.rainIntensity = normalized;
+        this.syncRainIntensityUI();
+        this.sendToEngine({ type: 'rainIntensity', value: normalized });
+        if (config.rainIntensity !== normalized) {
+          updateConfig({ rainIntensity: normalized });
+        }
+      }
+
+      positionButtons(box) {
+        if (!box) return;
+        const vw = Math.max(1, window.innerWidth || 1);
+        const vh = Math.max(1, window.innerHeight || 1);
+        const btnW = this.btnWidth || 46;
+        const bx = clamp(Math.round(box.spanLeft + box.spanWidth - btnW), 8, Math.max(8, vw - btnW - 8));
+        const by = clamp(Math.round(box.top - 30), 8, Math.max(8, vh - 32));
+        this.clearBtn.style.transform = `translate3d(${bx}px,${by}px,0)`;
+
+        // Place the 2 FeralUI-style pills neatly just to the left of the right-side pixel plant!
+        const plantFootprint = this.mode === 'maple' ? 134 : this.mode === 'sakura' ? 114 : 98;
+        const barW = this.plantBar.offsetWidth || this.plantBarWidth || 120;
+        const px = clamp(
+          Math.round(box.spanLeft + box.spanWidth - plantFootprint - barW - 8),
+          Math.round(box.spanLeft + 4),
+          Math.max(8, vw - barW - 8),
+        );
+        const py = clamp(Math.round(box.top - 31), 8, Math.max(8, vh - 34));
+        this.plantBarLeft = px;
+        this.plantBar.style.transform = `translate3d(${px}px,${py}px,0)`;
+
+        // Place the Rain hover bar ([微雨 | 暴雨] + [⚡ 闪电]) neatly aligned at the top-right edge!
+        const rainW = this.rainBar.offsetWidth || this.rainBarWidth || 166;
+        const rx = clamp(Math.round(box.spanLeft + box.spanWidth - rainW), 8, Math.max(8, vw - rainW - 8));
+        const ry = clamp(Math.round(box.top - 31), 8, Math.max(8, vh - 34));
+        this.rainBar.style.transform = `translate3d(${rx}px,${ry}px,0)`;
       }
 
       syncState() {
-        const nextActive = this.isWinterActive();
-        const changed = nextActive !== this.active;
+        const nextMode = this.currentMode();
+        const modeChanged = nextMode !== this.mode;
+        this.mode = nextMode;
+        const nextIntensity = config.rainIntensity === 'storm' ? 'storm' : 'drizzle';
+        if (nextIntensity !== this.rainIntensity) {
+          this.rainIntensity = nextIntensity;
+          this.sendToEngine({ type: 'rainIntensity', value: nextIntensity });
+        }
         this.updateButtonCopy();
-        if (nextActive) {
+        this.syncClearButtonTheme();
+        this.syncTheme();
+        if (nextMode) {
           this.active = true;
           this.syncHostModalState();
-          if (changed) this.sendToEngine({ type: 'mode', mode: 'winter' });
+          if (modeChanged) this.sendToEngine({ type: 'mode', mode: nextMode });
           if (!this.isSuspended()) {
-            this.scheduleResume(changed ? 24 : 60, changed);
+            this.scheduleResume(modeChanged ? 24 : 60, modeChanged);
           }
         } else if (this.active) {
           this.active = false;
@@ -2157,7 +5603,7 @@ window.__ModuleLoader__.load({
 
       resolveComposerContainer() {
         let editor = this.editor && this.editor.isConnected ? this.editor : null;
-        if (!editor && typeof document.querySelectorAll === 'function') {
+        if (!editor) {
           const candidates = document.querySelectorAll('textarea,[contenteditable="true"]');
           for (const el of candidates) {
             const r = el.getBoundingClientRect();
@@ -2174,27 +5620,28 @@ window.__ModuleLoader__.load({
         if (editor === this.cachedEditor && this.container && this.container.isConnected) return this.container;
 
         // 1. Prefer DSH's exact visible rounded composer card ([data-composer-card]).
-        let container = editor.closest ? editor.closest('[data-composer-card]') : null;
+        let container = editor.closest('[data-composer-card]');
         if (!container) {
-          const main = editor.closest ? editor.closest('main,[role="main"]') : null;
+          const main = editor.closest('main,[role="main"]');
           const paneW = main ? main.getBoundingClientRect().width : window.innerWidth;
+          // 2. Fallback: walk upward to find the painted rounded card (NOT an unstyled outer <form> wrapper!).
           let cur = editor.parentElement;
           let best = null;
           for (let depth = 0; cur && depth < 7; depth++, cur = cur.parentElement) {
             if (cur === document.body || cur === main) break;
             const r = cur.getBoundingClientRect();
             if (r.height > 320 || r.width > paneW * 0.98 || r.width < 160 || r.top < 40) break;
-            const cs = typeof window.getComputedStyle === 'function' ? window.getComputedStyle(cur) : {};
+            const cs = window.getComputedStyle(cur);
             const radius = parseFloat(cs.borderTopLeftRadius) || 0;
             const hasBorder = (parseFloat(cs.borderTopWidth) || 0) > 0 && cs.borderTopStyle !== 'none';
             const hasBg = cs.backgroundColor && cs.backgroundColor !== 'rgba(0, 0, 0, 0)' && cs.backgroundColor !== 'transparent';
             if (radius >= 8 && (hasBorder || hasBg)) best = cur;
             else if (!best && (hasBorder || hasBg)) best = cur;
           }
-          container = best || (editor.closest && editor.closest('form')) || editor;
+          container = best || editor.closest('form') || editor;
         }
 
-        const cs = typeof window.getComputedStyle === 'function' ? window.getComputedStyle(container) : {};
+        const cs = window.getComputedStyle(container);
         const rTL = parseFloat(cs.borderTopLeftRadius) || 16;
         const rTR = parseFloat(cs.borderTopRightRadius) || rTL;
         const rBR = parseFloat(cs.borderBottomRightRadius) || rTL;
@@ -2216,6 +5663,7 @@ window.__ModuleLoader__.load({
         this.cachedBorder = Number.isFinite(rawBorder) ? rawBorder : 0;
         this.cachedCornerK = cornerK;
         this.observeContainer(container);
+        this.observeThemeChanges();
         return container;
       }
 
@@ -2242,6 +5690,7 @@ window.__ModuleLoader__.load({
           this.ensureWatcher();
           return false;
         }
+        this.syncTheme();
 
         const radii = this.cachedRadii || [this.cachedRadius, this.cachedRadius, this.cachedRadius, this.cachedRadius];
         const cornerK = this.cachedCornerK || 1;
@@ -2259,6 +5708,7 @@ window.__ModuleLoader__.load({
         const vw = Math.max(1, window.innerWidth || 1);
         const vh = Math.max(1, window.innerHeight || 1);
         const dpr = Math.min(2, Math.round(window.devicePixelRatio || 1));
+        // Anchor canvas directly around the full visual card [br.left - padX .. br.right + padX] for exact alignment!
         const cLeft = Math.floor(nextBox.left - this.padX);
         const cTop = Math.floor(nextBox.top - this.bandHeight);
         const cWidth = Math.ceil(nextBox.width + this.padX * 2);
@@ -2272,11 +5722,7 @@ window.__ModuleLoader__.load({
           this.canvas.style.transform = `translate3d(${cLeft}px,${cTop}px,0)`;
           this.canvasRect.left = cLeft;
           this.canvasRect.top = cTop;
-
-          const btnW = this.btnWidth || 46;
-          const bx = clamp(Math.round(nextBox.spanLeft + nextBox.spanWidth - btnW), 8, Math.max(8, vw - btnW - 8));
-          const by = clamp(Math.round(nextBox.top - 30), 8, Math.max(8, vh - 32));
-          this.clearBtn.style.transform = `translate3d(${bx}px,${by}px,0)`;
+          this.positionButtons(nextBox);
         }
 
         if (boxSizeChanged || posChanged || Math.abs(this.canvasRect.width - cWidth) > 1 || Math.abs(this.canvasRect.height - cHeight) > 1 || this.dpr !== dpr || forceReseed) {
@@ -2295,14 +5741,14 @@ window.__ModuleLoader__.load({
         }
 
         this.setCanvasVisible(true);
-        this.sendToEngine({ type: 'mode', mode: 'winter' });
+        this.sendToEngine({ type: 'mode', mode: this.mode });
         this.sendToEngine({ type: 'suspend', value: false, clearVisual: false });
         this.syncClearButtonVisibility();
         return true;
       }
 
       ensureWatcher() {
-        if (this.watchTimer || !this.active || this.destroyed || typeof window.setInterval !== 'function') return;
+        if (this.watchTimer || !this.active || this.destroyed) return;
         this.watchTimer = window.setInterval(() => {
           if (!this.active || this.destroyed || this.isSuspended()) return;
           this.measureLayout(false);
@@ -2310,7 +5756,7 @@ window.__ModuleLoader__.load({
       }
 
       stopWatcher() {
-        if (this.watchTimer && typeof window.clearInterval === 'function') { window.clearInterval(this.watchTimer); this.watchTimer = 0; }
+        if (this.watchTimer) { window.clearInterval(this.watchTimer); this.watchTimer = 0; }
       }
 
       scheduleResume(delayMs = 110, forceReseed = false) {
@@ -2326,11 +5772,40 @@ window.__ModuleLoader__.load({
         const box = this.box;
         const hoveringBox = this.pointer.active && !this.isSuspended() && box
           && this.pointer.x >= box.left - 6 && this.pointer.x <= box.left + box.width + 6
-          && this.pointer.y >= box.top - 52 && this.pointer.y <= box.top + box.height;
-        const show = this.active && !this.isSuspended() && !!box && this.canvasShown && !this.engineBusy && this.hasAcc && (hoveringBox || this.btnHovered);
-        if (show !== this.btnVisible) {
-          this.btnVisible = show;
-          if (this.clearBtn.classList) this.clearBtn.classList.toggle('visible', show);
+          && this.pointer.y >= box.top - this.bandHeight && this.pointer.y <= box.top + box.height;
+        const plantMode = this.isPlant();
+        const rainMode = this.mode === 'rain';
+
+        const showClear = !plantMode && !rainMode && this.active && !this.isSuspended() && !!box && this.canvasShown && !this.engineBusy && this.hasAcc && (hoveringBox || this.btnHovered);
+        if (showClear !== this.btnVisible) {
+          this.btnVisible = showClear;
+          this.clearBtn.classList.toggle('visible', showClear);
+        }
+
+        const showRain = rainMode && this.active && !this.isSuspended() && !!box && this.canvasShown && (hoveringBox || this.rainBarHovered || this.rainBarFocused);
+        if (showRain !== this.rainBarVisible) {
+          this.rainBarVisible = showRain;
+          this.rainBar.classList.toggle('visible', showRain);
+          if (showRain && box) this.positionButtons(box);
+        }
+
+        // Plant action buttons (起风 / 重生) ONLY appear when hovering the plant/button area (or focused).
+        const plantZoneLeft = box ? Math.min(this.plantBarLeft || (box.spanLeft + box.spanWidth - 240), box.spanLeft + box.spanWidth - 150) - 14 : 0;
+        const hoveringPlant = this.pointer.active && !this.isSuspended() && !!box
+          && this.pointer.x >= plantZoneLeft && this.pointer.x <= box.left + box.width + 14
+          && this.pointer.y >= box.top - this.bandHeight && this.pointer.y <= box.top + 22;
+        const showPlant = plantMode && this.active && !this.isSuspended() && !!box && this.canvasShown && (hoveringPlant || this.plantBarHovered || this.plantBarFocused);
+        if (showPlant !== this.plantBarVisible) {
+          this.plantBarVisible = showPlant;
+          this.plantBar.classList.toggle('visible', showPlant);
+          if (showPlant && box) this.positionButtons(box);
+        }
+        if (showPlant) {
+          const stripped = this.plantTotal > 0 && this.plantAttached <= Math.floor(this.plantTotal * 0.45);
+          const bare = this.plantTotal > 0 && this.plantAttached === 0;
+          this.regrowBtn.classList.toggle('wtt-plant-btn-primary', stripped);
+          this.windBtn.classList.toggle('wtt-plant-btn-active', this.plantStorming);
+          this.windBtn.classList.toggle('wtt-plant-btn-muted', bare && !this.plantStorming);
         }
       }
 
@@ -2345,9 +5820,14 @@ window.__ModuleLoader__.load({
       }
 
       previewBurst() {
-        if (!this.isWinterActive() || this.isSuspended()) return;
+        if (!this.currentMode() || this.isSuspended()) return;
         if (!this.box) this.measureLayout(false);
         if (!this.box) return;
+        if (this.isPlant()) {
+          if (this.plantTotal > 0 && this.plantAttached === 0) this.triggerPlantRegrow();
+          else this.triggerPlantWind();
+          return;
+        }
         this.triggerClearAction();
       }
 
@@ -2358,6 +5838,21 @@ window.__ModuleLoader__.load({
         this.sendToEngine({ type: 'clearAction' });
       }
 
+      triggerLightningAction() {
+        if (!this.active || this.isSuspended() || !this.box || this.mode !== 'rain') return;
+        this.sendToEngine({ type: 'clearAction' });
+      }
+
+      triggerPlantWind() {
+        if (!this.active || this.isSuspended() || !this.box || !this.isPlant()) return;
+        this.sendToEngine({ type: 'windAction' });
+      }
+
+      triggerPlantRegrow() {
+        if (!this.active || this.isSuspended() || !this.box || !this.isPlant()) return;
+        this.sendToEngine({ type: 'regrowAction' });
+      }
+
       onSend() {
         if (!this.active || this.isSuspended() || !this.box) return;
         this.sendToEngine({ type: 'send' });
@@ -2366,9 +5861,12 @@ window.__ModuleLoader__.load({
       onPointerMove(event) {
         if (!this.active || this.isSuspended()) return;
         const target = event.target;
-        // If pointer is inside a floating DSH dialog, menu, or autocomplete listbox above the composer,
-        // do not reveal the snow clear button.
-        if (target && target.closest && target !== this.clearBtn && !this.clearBtn.contains(target)) {
+        const inOwnControl = target && (
+          target === this.clearBtn || this.clearBtn.contains(target)
+          || target === this.plantBar || this.plantBar.contains(target)
+          || target === this.rainBar || this.rainBar.contains(target)
+        );
+        if (target && target.closest && !inOwnControl) {
           const floating = target.closest('[role="dialog"],[role="menu"],[role="listbox"],[aria-modal="true"]');
           if (floating && (!this.container || !this.container.contains(floating))) {
             this.pointer.active = false;
@@ -2378,6 +5876,7 @@ window.__ModuleLoader__.load({
         }
         this.pointer.x = event.clientX;
         this.pointer.y = event.clientY;
+        this.pointer.lastX = event.clientX;
         this.pointer.active = true;
         this.syncClearButtonVisibility();
       }
@@ -2385,9 +5884,10 @@ window.__ModuleLoader__.load({
       onClick(event) {
         if (!this.active || this.isSuspended() || !this.box) return;
         const target = event.target;
+        if (target && (target === this.clearBtn || this.clearBtn.contains(target) || target === this.plantBar || this.plantBar.contains(target) || target === this.rainBar || this.rainBar.contains(target))) return;
         if (!this.container || !target || !target.closest) return;
         const btn = target.closest('button');
-        if (!btn || btn === this.clearBtn || (btn.classList && btn.classList.contains('wtt-trigger'))) return;
+        if (!btn || btn === this.clearBtn || btn === this.windBtn || btn === this.regrowBtn || btn === this.drizzleBtn || btn === this.stormBtn || btn === this.boltBtn || btn.classList.contains('wtt-trigger')) return;
         if (!this.container.contains(btn)) return;
         const label = ((btn.getAttribute('aria-label') || '') + ' ' + (btn.getAttribute('title') || '') + ' ' + (btn.textContent || '')).trim();
         if (btn.type === 'submit' || /^(发送|send)\b/i.test(label) || /发送|send/i.test(btn.getAttribute('aria-label') || '')) {
@@ -2405,9 +5905,20 @@ window.__ModuleLoader__.load({
         this.container = null;
         this.hasAcc = false;
         this.engineBusy = false;
+        this.plantAttached = -1;
+        this.plantTotal = -1;
+        this.plantStorming = false;
         this.btnHovered = false;
         this.btnVisible = false;
-        if (this.clearBtn.classList) this.clearBtn.classList.remove('visible');
+        this.plantBarHovered = false;
+        this.plantBarFocused = false;
+        this.plantBarVisible = false;
+        this.rainBarHovered = false;
+        this.rainBarFocused = false;
+        this.rainBarVisible = false;
+        if (this.clearBtn && this.clearBtn.classList) this.clearBtn.classList.remove('visible');
+        if (this.plantBar && this.plantBar.classList) this.plantBar.classList.remove('visible');
+        if (this.rainBar && this.rainBar.classList) this.rainBar.classList.remove('visible');
         this.setCanvasVisible(false);
       }
 
@@ -2416,6 +5927,7 @@ window.__ModuleLoader__.load({
         this.active = false;
         this.clear();
         this.disconnectModalObserver();
+        this.disconnectThemeObserver();
         this.sendToEngine({ type: 'destroy' });
         if (this.worker) { try { this.worker.terminate(); } catch (_) {} this.worker = null; }
         if (this.workerUrl) { try { URL.revokeObjectURL(this.workerUrl); } catch (_) {} this.workerUrl = null; }
@@ -2429,6 +5941,8 @@ window.__ModuleLoader__.load({
         window.removeEventListener('pointerleave', this.onPointerLeave);
         window.removeEventListener('click', this.onClick, true);
         this.clearBtn.remove();
+        this.plantBar.remove();
+        this.rainBar.remove();
         this.canvas.remove();
       }
     }
@@ -2628,26 +6142,55 @@ window.__ModuleLoader__.load({
     }
 
     const SNOWFLAKE_IMAGE = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#e8f5ff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4.93 6.5l14.14 11M19.07 6.5L4.93 17.5M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5M4.5 9.5L7 12l-2.5 2.5M19.5 9.5L17 12l2.5 2.5"/></svg>') + '")';
+    const SNOWFLAKE_IMAGE_LIGHT = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#7fb0e3" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4.93 6.5l14.14 11M19.07 6.5L4.93 17.5M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5M4.5 9.5L7 12l-2.5 2.5M19.5 9.5L17 12l2.5 2.5"/></svg>') + '")';
     let lastSnowflakeAt = -Infinity;
     function burstSnowflakes(n, point, scale) {
       if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
       const now = performance.now();
       if (now - lastSnowflakeAt < 110) return;
       lastSnowflakeAt = now;
+      const light = isLightTheme(winterSnowOverlay && winterSnowOverlay.container);
+      const img = light ? SNOWFLAKE_IMAGE_LIGHT : SNOWFLAKE_IMAGE;
+      const cls = light ? 'wtt-spark wtt-snowflake wtt-snowflake-light' : 'wtt-spark wtt-snowflake';
       const count = n >= 15 ? 2 : 1;
       for (let i = 0; i < count; i++) {
         const size = (13 + Math.random() * 6) * scale;
         const dx = (Math.random() - .5) * 42, rise = 24 + Math.random() * 22;
         const angle = (Math.random() - .5) * 90;
-        make('wtt-spark wtt-snowflake', 'left:' + (point.x - size / 2) + 'px;top:' + (point.y - size) + 'px;width:' + size + 'px;height:' + size + 'px;background-image:' + SNOWFLAKE_IMAGE + ';' +
+        make(cls, 'left:' + (point.x - size / 2) + 'px;top:' + (point.y - size) + 'px;width:' + size + 'px;height:' + size + 'px;background-image:' + img + ';' +
           '--wtt-cookie-start:translate(0,0) scale(.55) rotate(0deg);--wtt-cookie-peak:translate(' + (dx * .35) + 'px,-10px) scale(1) rotate(' + (angle * .5) + 'deg);' +
           '--wtt-cookie-end:translate(' + dx + 'px,-' + rise + 'px) rotate(' + angle + 'deg) scale(.7);animation:wtt-cookie-float ' + Math.round(680 + Math.random() * 240) + 'ms ease-out ' + (i * 40) + 'ms both;');
       }
     }
 
+    const RAINDROP_IMAGE = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#9cd6ff" d="M12 2.5C12 2.5 6 10.5 6 14.8A6 6 0 0 0 18 14.8C18 10.5 12 2.5 12 2.5Z"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5" fill="none" stroke="#e8f6ff" stroke-width="1.5" stroke-linecap="round"/></svg>') + '")';
+    const PETAL_IMAGE = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#ffb7d5" d="M12 3C8 6 5 11 7 16c1.5 3.5 5 5 5 5s3.5-1.5 5-5c2-5-1-10-5-13Z"/><path fill="#ffe4f0" d="M12 5c-2 2.5-3.2 6-2 9.5 1 2.2 2 3 2 3s1-.8 2-3c1.2-3.5 0-7-2-9.5Z"/></svg>') + '")';
+    const LEAF_IMAGE = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#f27138" d="M12 2l2.2 5.4 5.3-1.4-2.8 4.9 4.3 2.7-5.4 1.3.7 4.1-3.3-2.4V22h-2v-5.4L7.7 19l.7-4.1L3 13.6l4.3-2.7L4.5 6l5.3 1.4Z"/></svg>') + '")';
+    const DANDELION_IMAGE = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#7ec23a" d="M19 4C11 4 6 9 5 18c9-1 14-6 14-14Z"/><path d="M6 17L15 8" fill="none" stroke="#c8e86c" stroke-width="1.6" stroke-linecap="round"/></svg>') + '")';
+
+    function makeNatureBurst(img, minGap, riseBase, spinRange) {
+      let lastAt = -Infinity;
+      return function(n, point, scale) {
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const now = performance.now();
+        if (now - lastAt < minGap) return;
+        lastAt = now;
+        const size = (13 + Math.random() * 5) * scale;
+        const dx = (Math.random() - .5) * 44, rise = riseBase + Math.random() * 20;
+        const angle = (Math.random() - .5) * spinRange;
+        make('wtt-spark wtt-nature-spark', 'left:' + (point.x - size / 2) + 'px;top:' + (point.y - size) + 'px;width:' + size + 'px;height:' + size + 'px;background-image:' + img + ';' +
+          '--wtt-cookie-start:translate(0,0) scale(.55) rotate(0deg);--wtt-cookie-peak:translate(' + (dx * .35) + 'px,-10px) scale(1) rotate(' + (angle * .5) + 'deg);' +
+          '--wtt-cookie-end:translate(' + dx + 'px,-' + rise + 'px) rotate(' + angle + 'deg) scale(.7);animation:wtt-cookie-float ' + Math.round(660 + Math.random() * 240) + 'ms ease-out both;');
+      };
+    }
+
     const BURSTS = {
       hearts: burstHearts,
       snowflakes: burstSnowflakes,
+      raindrops: makeNatureBurst(RAINDROP_IMAGE, 120, 20, 24),
+      petals: makeNatureBurst(PETAL_IMAGE, 110, 26, 95),
+      leaves: makeNatureBurst(LEAF_IMAGE, 115, 24, 110),
+      dandelion: makeNatureBurst(DANDELION_IMAGE, 120, 30, 50),
       particles: burstParticles,
       fireworks: burstFireworks,
       magic: burstMagic,
@@ -2740,10 +6283,10 @@ window.__ModuleLoader__.load({
       return [h * 360, s, l];
     }
 
-    function readToken(name) {
-      const roots = [document.documentElement, document.body];
+    function readToken(name, extraEl) {
       const mount = document.getElementById ? document.getElementById('root') : null;
-      if (mount && mount.firstElementChild) roots.push(mount.firstElementChild);
+      // Check innermost to outermost so scoped light/dark theme overrides take priority over :root defaults.
+      const roots = [extraEl, mount && mount.firstElementChild, mount, document.body, document.documentElement];
       for (let i = 0; i < roots.length; i += 1) {
         if (!roots[i]) continue;
         try {
@@ -2754,6 +6297,124 @@ window.__ModuleLoader__.load({
         }
       }
       return '';
+    }
+
+    function colorLuminance(raw) {
+      if (!raw || typeof raw !== 'string') return null;
+      const s = raw.trim().toLowerCase();
+      if (!s || s === 'transparent' || s === 'none' || s.startsWith('var(') || s.startsWith('light-dark(')) return null;
+
+      const hex = s.match(/^#([0-9a-f]{3}|[0-9a-f]{4}|[0-9a-f]{6}|[0-9a-f]{8})$/);
+      if (hex) {
+        const b = hex[1];
+        let r, g, bl, a = 1;
+        if (b.length <= 4) {
+          r = parseInt(b[0] + b[0], 16);
+          g = parseInt(b[1] + b[1], 16);
+          bl = parseInt(b[2] + b[2], 16);
+          if (b.length === 4) a = parseInt(b[3] + b[3], 16) / 255;
+        } else {
+          r = parseInt(b.slice(0, 2), 16);
+          g = parseInt(b.slice(2, 4), 16);
+          bl = parseInt(b.slice(4, 6), 16);
+          if (b.length === 8) a = parseInt(b.slice(6, 8), 16) / 255;
+        }
+        if (a < 0.15) return null;
+        return (0.2126 * r + 0.7152 * g + 0.0722 * bl) / 255;
+      }
+
+      const alphaSlash = s.match(/\/\s*([0-9.]+)(%?)/);
+      if (alphaSlash) {
+        const aVal = parseFloat(alphaSlash[1]) / (alphaSlash[2] === '%' ? 100 : 1);
+        if (aVal < 0.15) return null;
+      }
+
+      if (s.startsWith('rgb')) {
+        const m = s.match(/rgba?\(\s*([0-9.]+)(%?)[,\s]+([0-9.]+)(%?)[,\s]+([0-9.]+)(%?)(?:[,\s/]+([0-9.]+)(%?))?/);
+        if (!m) return null;
+        if (m[7] !== undefined) {
+          const a = parseFloat(m[7]) / (m[8] === '%' ? 100 : 1);
+          if (a < 0.15) return null;
+        }
+        const r = parseFloat(m[1]) * (m[2] === '%' ? 2.55 : 1);
+        const g = parseFloat(m[3]) * (m[4] === '%' ? 2.55 : 1);
+        const bl = parseFloat(m[5]) * (m[6] === '%' ? 2.55 : 1);
+        return (0.2126 * r + 0.7152 * g + 0.0722 * bl) / 255;
+      }
+
+      if (s.startsWith('color(')) {
+        const m = s.match(/color\(\s*[a-z0-9-]+\s+([0-9.]+)(%?)\s+([0-9.]+)(%?)\s+([0-9.]+)(%?)/);
+        if (!m) return null;
+        const r = parseFloat(m[1]) / (m[2] === '%' ? 100 : 1);
+        const g = parseFloat(m[3]) / (m[4] === '%' ? 100 : 1);
+        const bl = parseFloat(m[5]) / (m[6] === '%' ? 100 : 1);
+        return 0.2126 * r + 0.7152 * g + 0.0722 * bl;
+      }
+
+      if (s.startsWith('hsl')) {
+        const m = s.match(/hsla?\(\s*[0-9.]+(?:deg|rad|turn)?[,\s]+([0-9.]+)%?[,\s]+([0-9.]+)%?(?:[,\s/]+([0-9.]+)(%?))?/);
+        if (!m) return null;
+        if (m[3] !== undefined) {
+          const a = parseFloat(m[3]) / (m[4] === '%' ? 100 : 1);
+          if (a < 0.15) return null;
+        }
+        return parseFloat(m[2]) / 100;
+      }
+
+      if (s.startsWith('oklch(') || s.startsWith('oklab(')) {
+        const m = s.match(/ok(?:lch|lab)\(\s*([0-9.]+)(%?)/);
+        if (!m) return null;
+        return parseFloat(m[1]) / (m[2] === '%' ? 100 : 1);
+      }
+
+      if (s.startsWith('lab(') || s.startsWith('lch(')) {
+        const m = s.match(/(?:lab|lch)\(\s*([0-9.]+)%?/);
+        if (!m) return null;
+        return parseFloat(m[1]) / 100;
+      }
+
+      return null;
+    }
+
+    function isLightTheme(containerEl) {
+      try {
+        // 1. Prefer DSH's own theme base surface token (--dsw-alias-bg-base).
+        const tokenLum = colorLuminance(readToken('--dsw-alias-bg-base', containerEl));
+        if (tokenLum !== null) return tokenLum > 0.5;
+
+        // 2. Fallback to the first opaque painted background color on composer card / app shell / body / html.
+        const mount = document.getElementById ? document.getElementById('root') : null;
+        const els = [containerEl, mount && mount.firstElementChild, mount, document.body, document.documentElement];
+        for (let i = 0; i < els.length; i += 1) {
+          const el = els[i];
+          if (!el) continue;
+          try {
+            const bgLum = colorLuminance(window.getComputedStyle(el).backgroundColor);
+            if (bgLum !== null) return bgLum > 0.5;
+          } catch (_) {}
+        }
+
+        // 3. Fallback to explicit theme attribute / class markers or CSS color-scheme.
+        for (let i = 0; i < els.length; i += 1) {
+          const el = els[i];
+          if (!el || typeof el.getAttribute !== 'function') continue;
+          const marker = [
+            el.getAttribute('data-theme') || '',
+            el.getAttribute('data-mode') || '',
+            el.getAttribute('data-color-scheme') || '',
+            typeof el.className === 'string' ? el.className : '',
+          ].join(' ');
+          if (/\blight\b/i.test(marker) && !/\bdark\b/i.test(marker)) return true;
+          if (/\bdark\b/i.test(marker) && !/\blight\b/i.test(marker)) return false;
+        }
+
+        if (document.documentElement) {
+          const scheme = (window.getComputedStyle(document.documentElement).colorScheme || '').trim().toLowerCase();
+          if (scheme === 'light') return true;
+          if (scheme === 'dark') return false;
+        }
+      } catch (_) {}
+      return false;
     }
 
     /* The brand accent is near-white in the dark theme, so pick the most
@@ -2780,9 +6441,9 @@ window.__ModuleLoader__.load({
     }
 
     function themeBaseLuminance() {
-      const rgb = parseColor(readToken('--dsw-alias-bg-base'));
-      if (!rgb) return 0.2;
-      return (0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2]) / 255;
+      const lum = colorLuminance(readToken('--dsw-alias-bg-base'));
+      if (lum !== null) return lum;
+      return isLightTheme() ? 0.95 : 0.2;
     }
 
     function themeTint() {
@@ -2957,7 +6618,7 @@ window.__ModuleLoader__.load({
       play(scene, keyX = .5, preview = false, keyCode = null) {
         if (this.disposed || !config.soundEnabled || document.hidden) return;
         const now = performance.now();
-        const isPiano = !['whale', 'whaleGirl', 'matrix', 'flow', 'winter'].includes(scene);
+        const isPiano = !['whale', 'whaleGirl', 'matrix', 'flow', 'winter', 'rain', 'sakura', 'maple', 'meadow'].includes(scene);
         if (!isPiano && now - this.lastAt < 28) return;
         try {
           const ctx = this.ensureContext();
@@ -3003,6 +6664,30 @@ window.__ModuleLoader__.load({
             const note = notes[Math.min(notes.length - 1, Math.floor(clamp(keyX, 0, 1) * notes.length))];
             this.tone(voice, 'sine', note * vary, null, .24, .034);
             this.tone(voice, 'triangle', note * 2, null, .09, .008, .005);
+          } else if (scene === 'rain') {
+            // Soft water-drop marimba plink.
+            const notes = [523.25, 659.25, 783.99, 987.77, 1174.66];
+            const note = notes[Math.min(notes.length - 1, Math.floor(clamp(keyX, 0, 1) * notes.length))];
+            this.tone(voice, 'sine', note * 0.92 * vary, note * 1.12 * vary, .14, .038);
+            this.tone(voice, 'sine', note * 2, null, .06, .006, .01);
+          } else if (scene === 'sakura') {
+            // Gentle Japanese pentatonic spring pluck.
+            const notes = [587.33, 659.25, 783.99, 880, 1174.66];
+            const note = notes[Math.min(notes.length - 1, Math.floor(clamp(keyX, 0, 1) * notes.length))];
+            this.tone(voice, 'triangle', note * vary, null, .22, .032);
+            this.tone(voice, 'sine', note * 2, null, .10, .009);
+          } else if (scene === 'maple') {
+            // Warm wooden autumn chime.
+            const notes = [440, 523.25, 587.33, 659.25, 783.99];
+            const note = notes[Math.min(notes.length - 1, Math.floor(clamp(keyX, 0, 1) * notes.length))];
+            this.tone(voice, 'triangle', note * vary, note * 0.98 * vary, .18, .036);
+            this.tone(voice, 'sine', note * 1.5, null, .08, .008);
+          } else if (scene === 'meadow') {
+            // Airy pastoral harp breeze.
+            const notes = [523.25, 587.33, 659.25, 783.99, 880];
+            const note = notes[Math.min(notes.length - 1, Math.floor(clamp(keyX, 0, 1) * notes.length))];
+            this.tone(voice, 'sine', note * vary, null, .26, .03);
+            this.tone(voice, 'sine', note * 2, null, .11, .007, .008);
           } else if (scene === 'flow') {
             // A soft arcade laser: biu, with a faint bright overtone.
             this.tone(voice, 'triangle', 1500 * vary, 230 * vary, .10, .042);
@@ -3432,7 +7117,7 @@ window.__ModuleLoader__.load({
         }
         this.box.className = 'wtt-combo' + (girl ? ' wtt-combo-whaleGirl' : heat ? ' wtt-combo-heat' : cute ? ' wtt-combo-cute' : water ? ' wtt-combo-deepseek' : '') + (pixelBar ? ' wtt-combo-pixel' : '');
         if (this.comboLabel) this.comboLabel.textContent = 'COMBO';
-        if (!config.combo || this.combo < 2 || (config.bottomEnabled && config.bottomPreset === 'winter')) {
+        if (!config.combo || this.combo < 2 || (config.bottomEnabled && NATURE_PRESETS.includes(config.bottomPreset))) {
           // Combo counting still expires at 1 second; let the original 1.35-second
           // artwork finish its exit rather than cutting off the last 350ms.
           if (config.combo && this.combo === 0 && !this.reduced && ((heat && this.heatAnim) || (cute && this.cuteAnim) || (water && this.waterAnim))) return;
@@ -3749,7 +7434,7 @@ window.__ModuleLoader__.load({
         if (event.repeat || event.metaKey || event.ctrlKey || event.altKey || document.hidden) return;
         const editor = event.target;
         if (!isEditor(editor)) return;
-        if (event.key === 'Enter' && !event.shiftKey && !event.isComposing && config.bottomEnabled && config.bottomPreset === 'winter' && this.winterSnow) {
+        if (event.key === 'Enter' && !event.shiftKey && !event.isComposing && config.bottomEnabled && NATURE_PRESETS.includes(config.bottomPreset) && this.winterSnow) {
           this.winterSnow.onSend();
         }
         const x = physicalKeyX(event.code);
@@ -3760,7 +7445,7 @@ window.__ModuleLoader__.load({
         if (config.bottomPreset === 'buddies') this.pets.hit(x, editor);
         else if (config.bottomPreset === 'whale') this.whale.hit(x, editor);
         else if (config.bottomPreset === 'whaleGirl') this.whaleGirl.hit(x, editor);
-        else if (config.bottomPreset === 'winter') this.winterSnow.hit(x, editor);
+        else if (NATURE_PRESETS.includes(config.bottomPreset)) this.winterSnow.hit(x, editor);
         else if (EDGE_PRESETS.includes(config.bottomPreset)) this.spectrum.hit(x, editor);
       }
 
@@ -3835,6 +7520,14 @@ window.__ModuleLoader__.load({
         magic: 'm5 20 11-11 3 3L8 23M14 3v3m-1.5-1.5h3M5 7v4m-2-2h4M20 17v4m-2-2h4',
         winter: 'M12 2v20M4.93 6.5l14.14 11M19.07 6.5L4.93 17.5M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5',
         snowflakes: 'M12 2v20M4.93 6.5l14.14 11M19.07 6.5L4.93 17.5M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5',
+        rain: 'M8 15l-2 4m6-4-2 4m6-4-2 4M7 13a4 4 0 0 1 .6-7.9A5 5 0 0 1 17 7a3.5 3.5 0 0 1-.5 6H7Z',
+        raindrops: 'M12 3s5 6.5 5 10a5 5 0 0 1-10 0c0-3.5 5-10 5-10Z',
+        sakura: 'M12 12c-2-5 2-9 0-9s2 4 0 9Zm0 0c5-2 9 2 9 0s-4 2-9 0Zm0 0c2 5-2 9 0 9s-2-4 0-9Zm0 0c-5 2-9-2-9 0s4-2 9 0Z',
+        petals: 'M12 3c-4 3-6 8-4 13 1.5 3 4 5 4 5s2.5-2 4-5c2-5 0-10-4-13Z',
+        maple: 'M12 2l2 5 5-1-3 5 4 2-5 2 1 4-4-2v4m0-4-4 2 1-4-5-2 4-2-3-5 5 1 2-5Z',
+        leaves: 'M12 2l2 5 5-1-3 5 4 2-5 2 1 4-4-2v4m0-4-4 2 1-4-5-2 4-2-3-5 5 1 2-5Z',
+        meadow: 'M5 18h14M6 18a4 4 0 0 1 1-7.5 5 5 0 0 1 9.6-1A4.2 4.2 0 0 1 18 18',
+        dandelion: 'M18 5C11 5 7 9 6 18c9-1 12-5 12-13Zm-12 13 8-8',
       };
       return h('svg', { viewBox: '0 0 24 24', width: 20, height: 20, fill: 'none',
         stroke: 'currentColor', strokeWidth: 1.5, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true },
@@ -3842,47 +7535,48 @@ window.__ModuleLoader__.load({
     }
 
 
+    // Pre-cropped 96x96 pet thumbnails & 3x Retina (240x152) ambient scene WebP thumbnails (~37KB total vs 5.6MB PNG atlases + 5 SVG docs!).
+    const THEME_THUMBS = {"cat":"data:image/webp;base64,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","dog":"data:image/webp;base64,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","winter":"data:image/webp;base64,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","rain":"data:image/webp;base64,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","sakura":"data:image/webp;base64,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","meadow":"data:image/webp;base64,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","maple":"data:image/webp;base64,UklGRswQAABXRUJQVlA4WAoAAAAgAAAA7wAAlwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg3g4AALBDAJ0BKvAAmAA+KRSIQyGhISCjdglwMAUJY27f9c+ALw6QRrm0wQPPRuD9+/HH9P9vHoN0/5kPN3/F+6r4deon86/8X3A/0k/4H9f65fmF/Y/9h/eq/tnqz/xnqAf0L/E///sCfQA/bH04/2z+EP+tf8D9qvZ5/+HsAb8ezP/M9KX649os5H9+Pznlr3r8AL8b/l3+Y36MAH51/V/+Vxm+IBwMNAD+Yf3r0b89H1j7Bn8z/tXWc9DEbd7q4cV6BAbx7RfpQLaQUJvauIyXgKQ+OP04ZpjLRiNUpgNPaysQx/YHTAKHVZHOkZWCsdMYJOQFtJJxOmrmS1wWIrzNWApO22B/HWlO44iKzBBvSS4SEKJ6EjXzuO9gtgjWPUyW2bE+DZE4krHhHR4BGmYrYW4m8f+0Ge1t9+KCG/8jM9UTpCLe64YsOZPY7UOBhWEtBfE5PAHcA5vAPuLKaxZ3FcNqLNhioBCwgBritxwDR1V/O5VuJqu8S9U21rh6Shge4SC1QZT/+66s9sh8uS3yX5mwMS1rV2b03////cLXeG1AHzOz36yxSgAM61p9bnuPU89Mz8Ghxfyl2+W9xyCu7iE6sojCWqtFgz8+K5ESzumCelQQeR4eR5AteJ9gjS6xvAzhILftQquP+rch92VUeXWjWDf+Xq3f+vvM8m89zFLCcWt3iP5hRGFEYURhLuKCXoqnXuFecz2/PZMHp7WryIzBRgSaUAAA/v64JzXXs4dzLRf2/ANeRgrDSZHYWRv/+a+uHhNDp0sxE/p3FubguTMXAkKOsCuDRsf3d3slpttkMDXrTPPKw5sEDdRzIjmo1A7S3zES3EkoLzh45AR2rnYUPff24ZiRD6rRyh3JNfGezpK/UMxgTXRrfF/V8GiLJOgSXsRxUMjIvM6yStyGieT9bno5iZJNWQ1tLPeGKscPoVVVq0e5WBa0bmdBmpmWt6moHjdeng5P3u1Tkd9TTqKH2l1d98PQTSSNp6v7C9ognnKr6g33XvxluhXWOwBnrbaAsX/hTtsXMPM16I/ceKTpTTAl+qU+fO8cHL55ilznMyMo5hp+xGcLP+qp3hx9gE6vy180ddA85AK/e6tX42I/Una4L2sZr8G0wOfz6yIj8uXNHWxNM4922Ns3FdsTxJrpNO2aUyppJIvRf6js3sCex7ZzUPSZtbQ1cPOI+XpZyf/fDD4fGZSp+evu3/2IZ7a7T2SJ8UsJwHHEGELWsuajBsBv/maMUbscaI3ixJOBnNF29Tum7M/Ycvia4lDTfNcMHs7qWsvzeVxvr+FoFeesNXa6wPUdglUtQOHoWqEy+lvhvsQ+4pWvCTjRsMapuq5KLoudg8bbaz8uZnlxRj1UzXuhGTk6/2mT7noxArVPiaoZjdbvIX0incC9XoS6d/Cr5NdaZqtZ7pFXE3YtfSsbsSeaXQsCkZkvU0BKevMt/4CL6SVsfhRVNQGjZfTE/cGirFZ+WqM0Hh5wwRLzyq/h7jNkZr/WvsPV4eqAke35+fXfouZ5Euz/P1sN7sX7VdxiUJHV1Kw8K/8aq2O+zHZZMlP+6D/OPylT1NZJxQKQ/nzCDdjhhvjVf+42j/jfVhmlFEZGLu1wIE0IP+anbZtTpozx1Da4oYzfwzp18439W48fl6hmQ2xOv93rKGmtiVOaSpkz5jNw4LfAt/Xott0+lVGsU6MFZwpuj6qybynqg5MEgFJcfvroHmJSQ5QLZQrppxOmTxPTM0MrqSDOYCjy20wqKwd9+Se33D38666whOBytyH9eAPZTBws23WV2vAisy1WI9MMePJfcMVjiTtXVzx+ddmawmmLfUOXw6dDbyhWBI6faQoZI9A8UYOL5l2S5cG7flaJk9DkJWuaCeR/5o4VAl8bbkm7X4xV76xj3kF8DfA+nAgiDhXn28NMPJEc7xu/gt/hjpIQ4sNUvmc2F8ikKZEe9hyM8lAq4oKsDjWyEsO+QWz1HitfT+s1t9KdveQBxeH4aX5zF7HFJHus70SoGfJ63f+j+e+ePIYDYzPF3Mne94l7qOTV/bu1PvX/JJHqR3vEIHANkMchWwTa6trm4XD+JdTF364gf7sOzRBStz7Hbpu3aEIQcBgm3vKFdH6PvfryqdyqwWwVynlXHDK3vGk3xnr9zj3jr/wKVvqi6q+sQU0Jq74rIvc9pr8Ou+3lPPxhAkw/Rah3xKZijhaNXzfL7B6PVQmBle0g9yzZCEmMbBCKEaXQBlZArdBo7/V91xERnQez2XQ9UtHg7j9F5vsU2TdfRNyVh1tq5Hy7LokXz8zmonHa6NqnhYTGz0lmmnCKDWy1HG63bN8Lr60y2fpZaxPyLKjuYfGH2c3VfPl5Rgcg1fzwtg3lSfMynyc+i18bEA1mUOPcFwZFEPBYo+Ho2ok1kgAzS4scW+u/Qt5cbjDmnV8sCXHSfhVGWvpdQJQHE9VDP4t49mNGIUJZjVZWeDdzJewn+xyu3CtcEAdjayCMdlnsob01fM6Mvu4jfqvi9Gp7DgjOzTf7R+bzFcfklG1UrX+YFdDv6QtiZf+2ltTc2UUbhe63W8T3KwuizeAK/f4hIxBIdjcHd09l/AwUhuVmrhDEMxSLEhDouiXjB5pRGjslh3d2nuXq668JJWwws8oMUbZdoAbQ6X4o40FGix4AH7dr3RXg9bNUAU159T5aKChoINr6lXUMf7hjx6GliSh1mQ0nkn2wnoBkhzuvgqHw6FsmoEdzbf2LDSLCl25YouaXRzSUNVUx1PKyfQBhLTv4pjxYV25/z1k+UYWqJBju+Zpn6qK+IjHjzlEwIBdU24dkoiAO5OQiyPxBbJT6aYfELbxWsZZnWwQRb7Dn4EcZEg+r/CoQFcJJGA/+S+i8IBibYZuU1RloM2Rvj3BUutDuLUO6KOMA50qv/kPGts0n7f25RyD2G3WVVJeN4BpklWjUlWDuE+La10O1BC+6vb0PZeRaZHxlJiB04BJnGI2Ddncut89MKeJ5PIHcuSVhwyEm6851FhNVrqSjE1Njd4v2Wr8a/Byh5O6+f+o+CW6iaspVkJxhB9SE94EOYPlgs8yrr6YckP2qsEdv6JXLUuV2je9yGQBe+tlVQhinKP5dy63Eox1RxXDsrIGYhDST5kn7iOXR6/MYo86UwAPEQkSRwoVX7ZdfeY4pP1Se9YExhmlTNDs5KRkTdeUQAPuDittx1kkWeMhWfxwtRbos+wXJs5ZrdVO5seMxs1Xm9wGBILRspxpcPG1kUrFQQwxPWWbApIQuA9cGge0awxTK61kXtLrj31Yg03Ob7Bb/7Cll0oCiUfwHHdYfNMr85QWiuysw7xdLd4OiXQv6i0d/VkNTr1laXdS4P2ja/f+27+ju/Hn/l64a6nYz5PQd7pHDQwuJQ5lmFDuuysZoEmZdx66RHjUjAeGT7YdtPUdvd5Rek0y/zICPHxmZ8qHbjsLh3AZqYHdmmyAGDPI52/WjZVb6D7zW9TDhMrjqKfP97xgsgv6+/o+/LqIJFThyV91+Zyd6JPRF2QmZzXQ0ZPEm5hYg485C2N/z31gIMDO7NXLQ3EyCnTSrxvYKkN8qFGQEYDIVU/iz30iNpgdeZDopwjrQ7MMgUFzP9AfM5kLzI5z5CtSSGr7LYIUIVfVCC4BHW6rkvzGK8Envy2Hfaddqj5GAKduakEpyNmRMdVhHLbiAXa1xTlTMN+dKNfbh2xHkttDhBgC6mJ7Pe5uWM7VhSqgJGS+GfoPgI7lFteW7S/O/EXdGgb5Ik2aM7P/HLa+52kdiEtVbKheWC8KH3Um0lvPAZA6BDpr0IJFo4ytfZpr8t73yeruEy+rhYX07bXbnGN+PfJ7OuhGQ0ICGGty8Wbu9pdTF0fYWM7wzSaF+gARv/Qn/XfeVjv+iSZPRadzOeUPW/cfi3v9EAPByy8jhjk8Mg7oPOHjlTzctkf6qufrvBKnCrm9d+HwFpCR6s/Q0/OLH861zrfJrSUmNbynvGtRPYCQGPZtL8AzvOxOaWnn+xCtHw9YsW6SIVS2uqouiGkLW484Y78y/k0ZwJ3Ac8VKwueghOS55Xi3yQnK8WC9olyhQXM5dmVHL54nAZ7HhwsDmOo1gFL/bB7+4nGZEJhpVXGlB+BUmrja0ufpDur6kMhZ1L4mpK3yjYxUYcI9L3gBuiHTWCKP3+8j/IaIVb9+O7eD9iheft2mCYDilASeY+awWM6GGb8MMjQ/LrbLr3dDhvtUxkXaY1T5vtyTgXcrtb/AKP51UdDX3b+kJpC45Qn4gukzjl6bFZV69JwYtveAJaEKSKNPyjWAI7LvfC+r5lLzr+zVuwmfK0Qg9dzN+4vYEv/HGbJbzgHeeWnURmhWrfZ9fW0P9cIFyqez+LzojtCH/NySrxPHzvqT4ovieTqfkpTDX86U6cdGre7yq+Ypztplj4w2niXsdF1eRigwg4tswrznwnMBlCkm1GPmXANv6A1FHMkpuGpukwI5ehmf7Om4nH55peHNbaZUEmGtk/7dmSK12neOVWHgsGuJRboSazSMRHFV/79K3l/4kP8oGJnPSARZIBvpKoKAyej7mGhh9/obEX76/WPfL6MtLD1d7kQgWWOTuCCGiq+MBhAuYEka74g3W9vdBf74F8zWdiRLfQPSA/HjBthcfDB3ip6iEkiF58FqVio1XH/QXJWQwQo3oVgjA6IF9GsXcRLYk7LeyImzxCeL4fcxerk5UKfJp2kLD77Rl4ZjK7Ye6mxpOo851mVNGf6BCNMwWITJ2fBOlaZQR9kGaqPe9tOwLiDbPav9mL0dn+H4vw+8Ra3KqgN4E/RBdq8gAAAAU2QSjtq37/A5eZYa0T7ZSsmHTfnflBt1U30XSgOrvu6FDeu3yXhmStyF8x/pzzlHV/0CP8el7EXhkCKm4BHiOcaEXQ+5QesTER7hC/NS4q8NaqtVdRn3ZjiOQu3sqVKDwih5RwzaM6ef0R0Io6moe0kET4BCYA2zKzwd8pMyyss2h2PClnmqaNIhdm4w/FVKskcwTFojg/FREQPsIxTSOB5beYGeM7CzLY0QOdPmWj1e9cEouBsGD2me5ueAAAAAAAAAAAAAA"};
     let themeArtImages = null;
-    function dataUriToBlobUrl(uri) {
-      if (typeof atob !== 'function' || typeof Blob !== 'function' || typeof URL === 'undefined' || typeof URL.createObjectURL !== 'function') {
-        return uri;
-      }
-      try {
-        const comma = uri.indexOf(',');
-        if (comma === -1) return uri;
-        const meta = uri.slice(5, comma);
-        const isBase64 = meta.endsWith(';base64');
-        const mime = (isBase64 ? meta.slice(0, -7) : meta) || 'application/octet-stream';
-        if (isBase64) {
-          const bin = atob(uri.slice(comma + 1));
-          const bytes = new Uint8Array(bin.length);
-          for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-          return URL.createObjectURL(new Blob([bytes], { type: mime }));
-        }
-        return URL.createObjectURL(new Blob([decodeURIComponent(uri.slice(comma + 1))], { type: mime }));
-      } catch (_) {
-        return uri;
-      }
-    }
+    let themeArtPreloaded = null;
     function ensureThemeArtImages() {
       if (themeArtImages) return themeArtImages;
       const svgPath = commands => commands.map(c => c[0] === 'C' ? 'C' + c.slice(3).join(' ') + ' ' + c[1] + ' ' + c[2] : c[0] + c.slice(1).join(' ')).join(' ');
-      const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 27 23"><path fill="#4d6bfe" d="' + svgPath(WHALE_OUTLINE) + '"/><path fill="#fff" d="' + svgPath(WHALE_BELLY) + '"/></svg>';
-      const svgUrl = text => 'url("' + dataUriToBlobUrl('data:image/svg+xml,' + encodeURIComponent(text)) + '")';
+      const whaleSvg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 27 23"><path fill="#4d6bfe" d="' + svgPath(WHALE_OUTLINE) + '"/><path fill="#fff" d="' + svgPath(WHALE_BELLY) + '"/></svg>';
       themeArtImages = {
-        cat: 'url("' + dataUriToBlobUrl(PET_ATLASES[0]) + '")',
-        dog: 'url("' + dataUriToBlobUrl(PET_ATLASES[1]) + '")',
-        girlIdle: 'url("' + dataUriToBlobUrl(WHALE_GIRL_ART.idle) + '")',
-        whale: svgUrl(svg),
+        cat: 'url("' + THEME_THUMBS.cat + '")',
+        dog: 'url("' + THEME_THUMBS.dog + '")',
+        girlIdle: 'url("' + WHALE_GIRL_ART.idle + '")',
+        whale: 'url("data:image/svg+xml,' + encodeURIComponent(whaleSvg) + '")',
+        sceneWinter: 'url("' + THEME_THUMBS.winter + '")',
+        sceneRain: 'url("' + THEME_THUMBS.rain + '")',
+        sceneSakura: 'url("' + THEME_THUMBS.sakura + '")',
+        sceneMeadow: 'url("' + THEME_THUMBS.meadow + '")',
+        sceneMaple: 'url("' + THEME_THUMBS.maple + '")',
       };
       return themeArtImages;
     }
-    if (typeof window !== 'undefined' && typeof Blob === 'function' && typeof URL !== 'undefined' && typeof URL.createObjectURL === 'function') {
-      // Pre-convert large base64 preview images to tiny blob: URLs while idle so first popover open is instant.
+    function warmThemeArtImages() {
+      if (themeArtPreloaded || typeof Image !== 'function') return;
+      ensureThemeArtImages();
+      const urls = [
+        THEME_THUMBS.winter, THEME_THUMBS.rain, THEME_THUMBS.sakura, THEME_THUMBS.meadow, THEME_THUMBS.maple,
+        THEME_THUMBS.cat, THEME_THUMBS.dog, WHALE_GIRL_ART.idle,
+      ];
+      // Decode tiny WebP thumbnails off the main paint thread during idle so first Settings open is 0ms instant!
+      themeArtPreloaded = urls.map(src => {
+        const img = new Image();
+        img.decoding = 'async';
+        img.src = src;
+        if (typeof img.decode === 'function') img.decode().catch(() => {});
+        return img;
+      });
+    }
+    if (typeof window !== 'undefined') {
       if (typeof window.requestIdleCallback === 'function') {
-        window.requestIdleCallback(() => { try { ensureThemeArtImages(); } catch (_) {} }, { timeout: 1500 });
+        window.requestIdleCallback(() => { try { warmThemeArtImages(); } catch (_) {} }, { timeout: 1200 });
       } else if (typeof window.setTimeout === 'function') {
-        window.setTimeout(() => { try { ensureThemeArtImages(); } catch (_) {} }, 1200);
+        window.setTimeout(() => { try { warmThemeArtImages(); } catch (_) {} }, 400);
       }
     }
     function themeArtwork(id, checked) {
@@ -3898,11 +7592,11 @@ window.__ModuleLoader__.load({
         ...[0, 1, 2].map(i => h('i', { key: 'bubble' + i, className: 'wtt-art-bubble wtt-art-bubble-' + i })),
       ];
       else if (id === 'whaleGirl') content = h('i', { className: 'wtt-art-girl', style: { backgroundImage: themeArtImages.girlIdle } });
-      else if (id === 'winter') content = [
-        ...[0, 1, 2, 3].map(i => h('i', { key: 'dot' + i, className: 'wtt-art-winter-dot wtt-art-winter-dot-' + i })),
-        h('i', { key: 'drift', className: 'wtt-art-winter-drift' }),
-        h('i', { key: 'bar', className: 'wtt-art-winter-bar' }),
-      ];
+      else if (id === 'winter') content = h('i', { className: 'wtt-art-scene', style: { backgroundImage: themeArtImages.sceneWinter } });
+      else if (id === 'rain') content = h('i', { className: 'wtt-art-scene', style: { backgroundImage: themeArtImages.sceneRain } });
+      else if (id === 'sakura') content = h('i', { className: 'wtt-art-scene', style: { backgroundImage: themeArtImages.sceneSakura } });
+      else if (id === 'meadow') content = h('i', { className: 'wtt-art-scene', style: { backgroundImage: themeArtImages.sceneMeadow } });
+      else if (id === 'maple') content = h('i', { className: 'wtt-art-scene', style: { backgroundImage: themeArtImages.sceneMaple } });
       else if (id === 'flow') content = [0, 1, 2].map(i => h('i', { key: i, className: 'wtt-art-star wtt-art-star-' + i }));
       else content = h('span', { className: 'wtt-art-leds' }, [2, 4, 6, 5, 8, 6, 4, 3, 5, 7, 4, 2].map((height, i) =>
         h('i', { key: i, style: { height: height * 6 + 'px', '--wtt-led-color': ['#89dfc6', '#62c9d0', '#8daddd'][i % 3] } })));
@@ -3922,6 +7616,7 @@ window.__ModuleLoader__.load({
           if (winterSnowOverlay) winterSnowOverlay.resume('config-ui', 90);
         };
       }, []);
+      const isAmbient = NATURE_PRESETS.includes(state.bottomPreset);
       const preview = event => {
         const rect = event.currentTarget.getBoundingClientRect();
         const point = { x: rect.left + rect.width / 2, y: rect.top + rect.height / 2 };
@@ -3931,12 +7626,12 @@ window.__ModuleLoader__.load({
           if (state.bottomPreset === 'buddies' && petOverlay) petOverlay.hit(x, null);
           else if (state.bottomPreset === 'whale' && whaleOverlay) whaleOverlay.hit(x, null);
           else if (state.bottomPreset === 'whaleGirl' && whaleGirlOverlay) whaleGirlOverlay.hit(x, null);
-          else if (state.bottomPreset === 'winter' && winterSnowOverlay) winterSnowOverlay.previewBurst();
+          else if (NATURE_PRESETS.includes(state.bottomPreset) && winterSnowOverlay) winterSnowOverlay.previewBurst();
           else if (EDGE_PRESETS.includes(state.bottomPreset) && spectrumOverlay) spectrumOverlay.hit(x, null);
         }
         if (state.soundEnabled && soundPreview) soundPreview();
         if (state.fullscreenEnabled && fullscreenPreview) fullscreenPreview();
-        if (state.combo && comboPreview) comboPreview();
+        if (!isAmbient && state.combo && comboPreview) comboPreview();
       };
       const toggle = (key, label) => h('input', {
         type: 'checkbox', role: 'switch', className: 'wtt-switch', checked: state[key],
@@ -3953,6 +7648,19 @@ window.__ModuleLoader__.load({
             key: code, type: 'button', 'aria-pressed': (state.lang === 'auto' ? (ZH ? 'zh' : 'en') : state.lang) === code,
             onClick: () => updateConfig({ lang: code }),
           }, code === 'zh' ? '中文' : 'EN'))));
+      const renderThemeSection = (title, hint, ids) => h('div', { className: 'wtt-theme-section' },
+        h('div', { className: 'wtt-theme-section-head' },
+          h('span', { className: 'wtt-theme-section-title' }, title),
+          h('span', { className: 'wtt-theme-section-hint' }, hint)),
+        h('div', { className: 'wtt-themes' }, ids.map(id => h('button', {
+          key: id, type: 'button', className: 'wtt-theme wtt-theme-' + id,
+          'aria-pressed': state.theme === id, onClick: () => updateConfig({ theme: id }),
+        }, themeArtwork(id, state.theme === id),
+          h('span', { className: 'wtt-theme-name' }, texts()[THEME_COPY[id][0]])))));
+      // Ambient scenes (winter/rain/sakura/maple/bush) do not have combo counter or bottom companion toggles.
+      const visibleParts = isAmbient
+        ? [['typing', PART_GROUPS.typing], ['fullscreen', PART_GROUPS.fullscreen]]
+        : Object.entries(PART_GROUPS);
       return h('section', { className: 'wtt-controls' + (compact ? ' wtt-controls-compact' : ' wtt-controls-settings'), 'aria-label': texts().settingsTitle },
         h('div', { className: 'wtt-heading' }, h('h3', null, texts().settingsTitle),
           h('div', { className: 'wtt-header-actions' },
@@ -3960,13 +7668,10 @@ window.__ModuleLoader__.load({
             h('svg', { viewBox: '0 0 16 16', width: 12, height: 12, fill: 'currentColor', 'aria-hidden': true },
               h('path', { d: 'M5 3.4c0-.6.6-.9 1.1-.6l6.1 4.6c.4.3.4.9 0 1.2l-6.1 4.6c-.5.3-1.1 0-1.1-.6Z' })), texts().preview))),
         h('div', { className: 'wtt-theme-picker', role: 'group', 'aria-label': texts().themeTitle },
-          h('div', { className: 'wtt-themes' }, THEME_IDS.map(id => h('button', {
-            key: id, type: 'button', className: 'wtt-theme wtt-theme-' + id,
-            'aria-pressed': state.theme === id, onClick: () => updateConfig({ theme: id }),
-          }, themeArtwork(id, state.theme === id),
-            h('span', { className: 'wtt-theme-name' }, texts()[THEME_COPY[id][0]])))),
-          h('div', { className: 'wtt-quick-switches', role: 'group', 'aria-label': texts().settingsTitle },
-            Object.entries(PART_GROUPS).map(([part, keys]) => h('label', { key: part, className: 'wtt-quick-switch wtt-switch-row' },
+          renderThemeSection(texts().ambientSection, texts().ambientSectionHint, AMBIENT_THEME_IDS),
+          renderThemeSection(texts().typingSection, texts().typingSectionHint, TYPING_THEME_IDS),
+          h('div', { className: 'wtt-quick-switches' + (isAmbient ? ' wtt-quick-switches-ambient' : ''), role: 'group', 'aria-label': texts().settingsTitle },
+            visibleParts.map(([part, keys]) => h('label', { key: part, className: 'wtt-quick-switch wtt-switch-row' },
               h('span', { className: 'wtt-quick-copy' + (part === 'fullscreen' ? ' wtt-fullscreen-copy' : '') }, texts()[part + 'Short'],
                 part === 'fullscreen' ? h('span', {
                   className: 'wtt-fullscreen-help', role: 'img', tabIndex: 0,
@@ -3999,7 +7704,7 @@ window.__ModuleLoader__.load({
       return node;
     }
 
-    const PANEL_WIDTH = 328;
+    const PANEL_WIDTH = 336;
 
     function ComposerButton() {
       const [state, setState] = React.useState({ open: false, anchor: null });
@@ -4036,6 +7741,7 @@ window.__ModuleLoader__.load({
           title: texts().tab,
           'aria-label': texts().tab,
           'aria-expanded': state.open ? 'true' : 'false',
+          onPointerEnter: () => warmThemeArtImages(),
           onClick: (event) => {
             event.preventDefault();
             event.stopPropagation();

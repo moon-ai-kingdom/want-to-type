@@ -24,10 +24,11 @@ function createMockCtx(canvas) {
     lineTo: (x, y) => ops.push(['lineTo', x, y]),
     quadraticCurveTo: (...a) => ops.push(['qCurve', ...a]),
     arc: (...a) => ops.push(['arc', ...a]),
+    ellipse: (...a) => ops.push(['ellipse', ...a]),
     clip: () => ops.push(['clip']),
     fill: () => ops.push(['fill', ctx.fillStyle]),
     stroke: () => ops.push(['stroke', ctx.strokeStyle, ctx.lineWidth]),
-    save: noop, restore: noop, translate: noop, rotate: noop,
+    save: noop, restore: noop, translate: noop, rotate: noop, scale: noop,
     drawImage: (...a) => ops.push(['drawImage', ...a]),
     createLinearGradient: () => grad,
     createRadialGradient: () => grad,
@@ -45,19 +46,19 @@ class MockOffscreenCanvas {
 }
 
 test('winter Worker engine builds localized 1px snow mounds, aligns superellipse(1.5) frost, and clears cleanly', () => {
-  const fnStart = CLIENT_SRC.indexOf('function createWinterEngine(');
+  const fnStart = CLIENT_SRC.indexOf('function createNatureEngine(');
   const clsIdx = CLIENT_SRC.indexOf('class TypingWinterSnow', fnStart);
   assert.ok(fnStart !== -1 && clsIdx > fnStart);
   const fnSlice = CLIENT_SRC.slice(fnStart, clsIdx);
   const engineFnCode = fnSlice.slice(0, fnSlice.lastIndexOf('}') + 1);
 
   const workerSrc =
-    'const createWinterEngine = ' + engineFnCode + ';\n' +
+    'const createNatureEngine = ' + engineFnCode + ';\n' +
     'let engine = null;\n' +
     'self.onmessage = e => {\n' +
     '  const d = e.data;\n' +
     '  if (d.type === "canvas") {\n' +
-    '    engine = createWinterEngine(d.canvas, (w, h) => new OffscreenCanvas(w, h), st => self.postMessage(st));\n' +
+    '    engine = createNatureEngine(d.canvas, (w, h) => new OffscreenCanvas(w, h), st => self.postMessage(st));\n' +
     '    engine.handle({ type: "init", reduced: d.reduced });\n' +
     '    return;\n' +
     '  }\n' +
@@ -162,7 +163,8 @@ test('winter overlay uses safe z-index below host modals/menus and auto-suspends
   assert.ok(btnCss && /z-index:11;/.test(btnCss[0]), 'clear button must use z-index:11');
 
   const events = new Map();
-  let observerCb = null;
+  const observerCbs = [];
+  const fireObservers = () => observerCbs.forEach(fn => fn());
   let hasModal = false;
   let appInert = false;
 
@@ -234,7 +236,7 @@ test('winter overlay uses safe z-index below host modals/menus and auto-suspends
     __ModuleLoader__: { load(m) { m.factory(n => n === 'react' ? { Component: class {}, createElement() {}, useState: v => [v, () => {}], useEffect() {} } : {}); } },
   };
   class MockMutationObserver {
-    constructor(cb) { observerCb = cb; }
+    constructor(cb) { observerCbs.push(cb); }
     observe() {}
     disconnect() {}
   }
@@ -266,26 +268,26 @@ test('winter overlay uses safe z-index below host modals/menus and auto-suspends
 
   // Opening a DSH Settings modal (aria-modal="true") suspends and hides the snow layer immediately.
   hasModal = true;
-  observerCb();
+  fireObservers();
   assert.equal(snow.suspendLocks.has('host-modal'), true);
   assert.equal(snow.canvas.style.display, 'none');
 
   // Closing the modal resumes cleanly once the debounce timer fires.
   hasModal = false;
-  observerCb();
+  fireObservers();
   assert.equal(snow.suspendLocks.has('host-modal'), false);
   for (const fn of [...timers.values()]) fn();
   assert.equal(snow.canvas.style.display, 'block');
 
   // Marking the app root inert also suspends and hides the snow layer.
   appInert = true;
-  observerCb();
+  fireObservers();
   assert.equal(snow.suspendLocks.has('host-modal'), true);
   assert.equal(snow.canvas.style.display, 'none');
 
   // Hovering a floating DSH menu above the composer hides the snow clear button.
   appInert = false;
-  observerCb();
+  fireObservers();
   for (const fn of [...timers.values()]) fn();
   snow.hasAcc = true;
   snow.onPointerMove({ clientX: 500, clientY: 620, target: editorEl });
@@ -295,4 +297,49 @@ test('winter overlay uses safe z-index below host modals/menus and auto-suspends
   assert.equal(snow.btnVisible, false);
 
   snow.destroy();
+});
+
+test('nature Worker engine supports light snow, rain drizzle/storm + glass droplets + lightning, and right-side plants', () => {
+  const fnStart = CLIENT_SRC.indexOf('function createNatureEngine(');
+  const clsIdx = CLIENT_SRC.indexOf('class TypingWinterSnow', fnStart);
+  const fnSlice = CLIENT_SRC.slice(fnStart, clsIdx);
+  const engineFnCode = fnSlice.slice(0, fnSlice.lastIndexOf('}') + 1);
+  const sandbox = {
+    OffscreenCanvas: MockOffscreenCanvas,
+    performance: { now: () => Date.now() },
+    Math, Float32Array, Uint8Array, Uint32Array, Int32Array, Array, Number, Object, Set, Map,
+    setTimeout: () => 1, clearTimeout: () => {},
+  };
+  vm.runInNewContext('this.createNatureEngine = ' + engineFnCode + ';', sandbox);
+
+  const canvas = new MockOffscreenCanvas(988, 240);
+  const eng = sandbox.createNatureEngine(canvas, (w, h) => new MockOffscreenCanvas(w, h), () => {});
+  const resizeMsg = {
+    type: 'resize', width: 988, height: 240, dpr: 2,
+    spanWidth: 860, spanOffsetX: 64, boxOffsetX: 64, boxOffsetY: 124,
+    boxW: 860, boxH: 96, boxRadii: [28, 28, 28, 28], boxBorder: 1, cornerK: 1.5, reseed: true,
+  };
+
+  eng.handle({ type: 'init', reduced: false, light: false, rainIntensity: 'drizzle' });
+  eng.handle({ type: 'mode', mode: 'rain' });
+  eng.handle(resizeMsg);
+  for (let i = 0; i < 40; i++) eng.handle({ type: 'step', dt: 0.016 });
+  const glassDraws = canvas._ctx.ops.filter(op => op[0] === 'drawImage' && op[1].width === 32 && op[1].height === 32);
+  assert.ok(glassDraws.length > 0, 'rain mode must render 3D glass droplets inside card');
+
+  eng.handle({ type: 'rainIntensity', value: 'storm' });
+  eng.handle({ type: 'clearAction' });
+  for (let i = 0; i < 20; i++) eng.handle({ type: 'step', dt: 0.016 });
+
+  for (const mode of ['winter', 'sakura', 'meadow', 'maple']) {
+    for (const light of [false, true]) {
+      eng.handle({ type: 'theme', light });
+      eng.handle({ type: 'mode', mode });
+      eng.handle(resizeMsg);
+      eng.handle({ type: 'step', dt: 0.016 });
+      eng.handle({ type: 'hit', x: 0.5 });
+      eng.handle({ type: 'step', dt: 0.016 });
+    }
+  }
+  eng.handle({ type: 'destroy' });
 });
